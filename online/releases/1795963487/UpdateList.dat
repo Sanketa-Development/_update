@@ -23,15 +23,15 @@
       "sha256": "abd3418a7a94d96e43a03f26644cff63da698634a6d429bcfddd782d12d1fb4f"
     },
     {
-      "bytes": 10357248,
+      "bytes": 11807232,
       "path": "client/Sanketa.exe",
       "payload": {
-        "bytes": 5237140,
+        "bytes": 6082245,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "8889d0ea2050dcc434f79084ba45f97253f1e6b3882673d3d47d6a083fb91a1e"
+        "sha256": "f9b07dbb55c225cbf1d17c5f82264f5a4b3673f0fdce4840de51d321597fa87c"
       },
-      "sha256": "a9f66b8f6109021f3de1382be56e03808c3eb2820b48e277973eaa96e8bce6ee"
+      "sha256": "829e9586447a277930dec25bd939b6b7de61a1f1d5a313948d9d39eea1230e5f"
     },
     {
       "bytes": 238592,
@@ -43,6 +43,17 @@
         "sha256": "c439bab4139ec55bbd4827f50ec3fef70f73699beb200dd52cf794c0802c4b5c"
       },
       "sha256": "f2cff0a75a9f97d3d83ec38655256ac994a0bf77070bf681a6b9a47ffa1f799a"
+    },
+    {
+      "bytes": 5502976,
+      "path": "client/SanketaGpuProbe.exe",
+      "payload": {
+        "bytes": 2723149,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "ade7a601ce1368416dc7490f5e5321648c58e2e1cfca63cc5e94838c11a6a43a"
+      },
+      "sha256": "ee1182005bb4fb9a3219334e9f553643ffea619e28a25400b5c2771b85d158a4"
     },
     {
       "bytes": 109552,
@@ -144,6 +155,28 @@
       "sha256": "c9ed86760090fdc98d9f488df6c878b39e21e76b8a5d2c94b5b3586b61d03855"
     },
     {
+      "bytes": 141344,
+      "path": "client/resource/UI/MAINUI/UI_Box19_Expanded.bmp",
+      "payload": {
+        "bytes": 48608,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "09b224d2ae90368f8954a2e3571988c75f6ad4fe888a11546cf5d4ea4fa8f4f6"
+      },
+      "sha256": "90bb2dcea6bd71e82b056bf784a6647c1d4c8de7e4f76b7622a12e825228c595"
+    },
+    {
+      "bytes": 3128,
+      "path": "client/resource/UI/MAINUI/icon_costume_all.bmp",
+      "payload": {
+        "bytes": 3240,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "ec047d58d3ee71819a1d87cb19caf148378797ec4dd0efcf831dfd89c424cf1a"
+      },
+      "sha256": "e322ed90b3f8fb0d8e6bbe496099832b15e5729c4a3eeb44add5f73d91dba204"
+    },
+    {
       "bytes": 323675,
       "path": "client/resource/UI/MainUIInfo.sys",
       "payload": {
@@ -164,6 +197,314 @@
         "sha256": "b9ea8706be421db80bc800f03d1423c7d50b130ee301012b04a9166ee6403dd0"
       },
       "sha256": "9a766ae5f6405cb2f25a3bdf8c8946ed319e5ed154aa71edf340c880a1b7c6a8"
+    },
+    {
+      "bytes": 53226,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAP1NagaK4.txl",
+      "payload": {
+        "bytes": 2907,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "bee42e2401e92d52ca7de61c5ab54da0d2b7beca64404ebc70db32cb15f5578b"
+      },
+      "sha256": "b716518e859716014ccde822145fefb73bd0468ba3988fbeb04fc8caa04f079a"
+    },
+    {
+      "bytes": 36838,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPArenaDurga.txl",
+      "payload": {
+        "bytes": 2243,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "29f7c0d782c3a6641d58558ca785d18b200f3cb1f2fead3c0ab80948bc5771b4"
+      },
+      "sha256": "da7cfcd9b6c43f6f1ec8f4f03fee245c2ad43cd6aca3ac3eab7e08ff0374a791"
+    },
+    {
+      "bytes": 29194,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPArenaDurga050731.txl",
+      "payload": {
+        "bytes": 1696,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "287721a90abf32a426493f977aae54282f7a1902994d75ad48736f1f17cc6dcc"
+      },
+      "sha256": "bb1433bf8f29d257cbcca3ea74ef677885c5190bdc9ced283335202393dd6473"
+    },
+    {
+      "bytes": 7237,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPIntro.txl",
+      "payload": {
+        "bytes": 798,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "aadeada357c5d3032e87162dbf8540b99af73b0a1e0b718656bc15ffeee64a92"
+      },
+      "sha256": "9f22d0bdd737906e1f0f09d607d09a5d2b29c574cb90bad9de4d117902dfb076"
+    },
+    {
+      "bytes": 37146,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPJina1st.txl",
+      "payload": {
+        "bytes": 2050,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "eb4a8f5c308116f4baf2bb6e3fbabfd4ffaff0dbf154e5e0a1c083c8252f9175"
+      },
+      "sha256": "fbfd84c75d0fb5c5a95631dbd738100940068895480fda92fd3107493f452ff5"
+    },
+    {
+      "bytes": 32438,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPJina2nd.txl",
+      "payload": {
+        "bytes": 1782,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "c633e5b60f33d0688328c8fcb78a58b5442d7d60642e2a77b4e25a67101dcb32"
+      },
+      "sha256": "30ef1201baa8ca0074c9c0f1e92126e7bf0e8f00ab4ec681bcc61dbbaf60e1c8"
+    },
+    {
+      "bytes": 33934,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPJina3rd.txl",
+      "payload": {
+        "bytes": 1846,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "85ded1ccda46df4ab4d9a4fdb6769ec248fd22ae64913c7fe010bb617937ea82"
+      },
+      "sha256": "c1c281bfc958dcec82382fb8d431f2a71e4dc4bb8bd4fe7af60969d35a0b278d"
+    },
+    {
+      "bytes": 32182,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPJina4th.txl",
+      "payload": {
+        "bytes": 1843,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "50d162af5a06fd81eb2a9ef1542cdb7bfccad00e427cc9aa30d5954eb3cabcfd"
+      },
+      "sha256": "9e272623bc656ec615ef1ca6ab684618e0b300060979e5fa8bea322b992a7281"
+    },
+    {
+      "bytes": 30746,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPJina5th.txl",
+      "payload": {
+        "bytes": 1738,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "34345587b8e1757068702cdb78ef10e93cb599a267c3fac239e6714daa1837f3"
+      },
+      "sha256": "1732e92ec9133c2b5093fb78286b7356d2167bdff2a0f8022c8b645c99699593"
+    },
+    {
+      "bytes": 47958,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPJina7thCave.txl",
+      "payload": {
+        "bytes": 2826,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "96858eeda3d7db1551f205c2e0db240d9286b857e944a01de93341cb41b6109d"
+      },
+      "sha256": "ca487a88c205200965ee829fc5dbf3dbabcf1c8c42cdd18a02466886566cdfa0"
+    },
+    {
+      "bytes": 19509,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPJina8thCave.txl",
+      "payload": {
+        "bytes": 1155,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "611de0353ae228e96bc3070e33a1f34bf92f0ace293a2c760fae8f1e3e2a28b1"
+      },
+      "sha256": "be6a14385292b5a6b55b991999310ef5ae57fde4a4abba8ddf5effe68e885f30"
+    },
+    {
+      "bytes": 44634,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPK4Cave.txl",
+      "payload": {
+        "bytes": 2651,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "6fbdc40ec4c1d28c82ebfb3b6894aaa7951d1eeac6bdb093590cea3247dc1e24"
+      },
+      "sha256": "d2aacbf98239d58276b2c7b7ef8d523f31ac0c53e986923fda261b37f1b91665"
+    },
+    {
+      "bytes": 37390,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPMandara1st.txl",
+      "payload": {
+        "bytes": 2016,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "6acc1171781e816b69b7305ef169ae998678b6969f8c052e5d42335f4c5027b0"
+      },
+      "sha256": "5215e0a34cbee60d6220a9faca7d0032d64b4a274cd841e4b331d6a00afa0a32"
+    },
+    {
+      "bytes": 34342,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPMandara2nd.txl",
+      "payload": {
+        "bytes": 1915,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "3e91137f3a8dc0ba22b26152a3ce453b94b3600dc5aeb098ccf6388d645f2571"
+      },
+      "sha256": "8e1aa89123825025280d6bbd07338541f3c9593bd5a45acdb3e285c8dace0c75"
+    },
+    {
+      "bytes": 24970,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPMandaraCave1st.txl",
+      "payload": {
+        "bytes": 1378,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "93610793d165a82c2abec4707bf5d23faef077e471316ba507004f70085cf5e9"
+      },
+      "sha256": "0e69bfe00a5132e9d545f28e95f7536c5e5b80759f97e02115c93f77aebf104d"
+    },
+    {
+      "bytes": 27390,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPMandaraCave2nd.txl",
+      "payload": {
+        "bytes": 1473,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "3247fab6b70ee103ba2d48580ded0b214ec0454a77869f475cad8d2ebe1ac730"
+      },
+      "sha256": "cc8a9d069b1b7a323cf190dbab49f651ab285df4bbb671c784e6ff752ed996c8"
+    },
+    {
+      "bytes": 29586,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPMandaraCave3rd.txl",
+      "payload": {
+        "bytes": 1573,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "d1505e3ed4a31b9bf6557ddf68792f5baec2a1452c820e0d8509f778aed0d96c"
+      },
+      "sha256": "d4883b1494a082012756a1e7c3d6f82d7e3bd3a472c1fd33ed8a863da13f8133"
+    },
+    {
+      "bytes": 26354,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPMandaraCave4th.txl",
+      "payload": {
+        "bytes": 1430,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "f10a600d3f25b3464dad1831e41517dae6b38bd6aa613da6d70e101659fe4c8f"
+      },
+      "sha256": "c243d95047d6571f35004693ab13c5d7233f8edf69b277e0d8edbf8d9f0b4472"
+    },
+    {
+      "bytes": 46890,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPMarana.txl",
+      "payload": {
+        "bytes": 3174,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "4653102c7a65355a42c51ebfdc4bd554882ad7205a5a476b90b822a7a90cb035"
+      },
+      "sha256": "3b170cdf306121a82aba7663f1a62a7c3049d8749c4584593c9c2c6695620222"
+    },
+    {
+      "bytes": 47886,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPNaga.txl",
+      "payload": {
+        "bytes": 2389,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "d9c998c49b4787f83e35040a39572a77e26ed976cea3a4740842319ce8e95a19"
+      },
+      "sha256": "ac62c98ccde3f732e9ce1e64dc1db0fc5f12e984b10d72677136d91b2fe360b8"
+    },
+    {
+      "bytes": 45330,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPParoksya.txl",
+      "payload": {
+        "bytes": 2626,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "140336494bd84bca7d42028eb891e9d5bc2af81394bd5a83f6f80fd018b9bfc1"
+      },
+      "sha256": "ca8a7d9188fe13aa41604b59f2eb110d439dc7efddc05a43a8bbc63c93321619"
+    },
+    {
+      "bytes": 50006,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPParoksya2.txl",
+      "payload": {
+        "bytes": 3023,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "ca399d4b6909725b0fe734ff5ef78a0e9d1825e03a40ed290a74ad61ba040c05"
+      },
+      "sha256": "3f065c91b86e41ebbc3418f9c964c232a203a57d86ea37c6a4ce354d688f0150"
+    },
+    {
+      "bytes": 59894,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPRuin.txl",
+      "payload": {
+        "bytes": 3571,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "360e2f2dfe72a703ec27163876818ab8e8276d6bb355de2c5d42e8eae14595f5"
+      },
+      "sha256": "c197b934ad9044a139cb1526664849ffc769e721d92001503483e09626f892fd"
+    },
+    {
+      "bytes": 42258,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMAPnewIntro.txl",
+      "payload": {
+        "bytes": 2291,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "e4ad4fabc026b78d55db685ed1d98c7ce98ffb062ffc5977d9ef912e234e4729"
+      },
+      "sha256": "0470dde519f8604a3c2c1c95f4e79f161682a77b55723e6dc40364d12649eab1"
+    },
+    {
+      "bytes": 48758,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMapBiryuCastle.txl",
+      "payload": {
+        "bytes": 2937,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "9e943a9b7dcc707516b0ab7ad5b9544736e9cb76a5075b72886fb3357443f4c4"
+      },
+      "sha256": "5d5e60b20fabba38abe9ed5e983ff6c81fc0d5dae241812b1e8794e871335e0d"
+    },
+    {
+      "bytes": 53870,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMapmForge.txl",
+      "payload": {
+        "bytes": 3105,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "020915179c48173d685f1da1454876ff26d8c303d63c97f88f18fa0d4e6cc42f"
+      },
+      "sha256": "ef74e71d3023a5edc4331c1eb101ff0565cd8af301d952d2206a08b133295ff2"
+    },
+    {
+      "bytes": 45438,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxMapmUDha.txl",
+      "payload": {
+        "bytes": 2794,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "f2ceceb258824e4ef0f811c14e424f080f737b9bb219ba949be4b4d25dc66c5a"
+      },
+      "sha256": "88db1b079021dc8f6aa6d1f74a11f4f545e4b1813980ccaba9e09389afdfdaa3"
+    },
+    {
+      "bytes": 452922,
+      "path": "client/resource/_backup/fx_all/FXTXL/fxPC_old.txl",
+      "payload": {
+        "bytes": 20584,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "e020fb17569cee0bdcbe51223431897b10ee426e952b2ea63a3df8ef639d5a29"
+      },
+      "sha256": "03afa5a844447f3b53909c8f671ba521933e8c06de195bfff5e70c2b076567ba"
     },
     {
       "bytes": 543,
@@ -188,6 +529,17 @@
       "sha256": "127298063a47195fca8750cfadacf6e25fcf411ee372c03f38fc591231c170c1"
     },
     {
+      "bytes": 128786,
+      "path": "client/resource/fx/fxMAPArenaDurgaTexture.atlas.zigg",
+      "payload": {
+        "bytes": 128398,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "28b51dffd6dbd21103d274067b6aeaaf5f13e954a7a6992f49e3fe7137e104f1"
+      },
+      "sha256": "75f941a529d4cbebb8fdaa23e709d2d677f38722877c6de03a417a347a5d4af6"
+    },
+    {
       "bytes": 7773,
       "path": "client/resource/fx/fxMAPIntro.txl",
       "payload": {
@@ -197,6 +549,17 @@
         "sha256": "61a7fac44a60c257c49b2a73de17efb764064ffae73893d12ccba20955eb91e4"
       },
       "sha256": "8d65dfdb69ec8e4a6b1d28505ec37557ad6deec0730e198a4d74738ae77655d9"
+    },
+    {
+      "bytes": 91500,
+      "path": "client/resource/fx/fxMAPIntroTexture.atlas.zigg",
+      "payload": {
+        "bytes": 90189,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "eb05a8ec7aba7e5ec67b78b504d35412b5c2c0b5d9d87166e8f7d4b1c6232975"
+      },
+      "sha256": "11d4a3f1fb0c56ce8d03cf156a013e9b2d16034f08fa521de59ec60927e7a9e0"
     },
     {
       "bytes": 38822,
@@ -210,6 +573,17 @@
       "sha256": "20875e6e638c8330c662cea9d86e4a7b6ff25c78706a8997d0d1389b93a097c2"
     },
     {
+      "bytes": 114532,
+      "path": "client/resource/fx/fxMAPJina1stTexture.atlas.zigg",
+      "payload": {
+        "bytes": 113526,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "f208c669b7e20d3df6d43d221ed5dc90ce56563b2536ddd440fc2817b731b848"
+      },
+      "sha256": "e934c14e0012a02bd26c9acce716b8f9fe3a42637fef69f5881e8df15dc129a2"
+    },
+    {
       "bytes": 49970,
       "path": "client/resource/fx/fxMAPJina2nd.txl",
       "payload": {
@@ -219,6 +593,17 @@
         "sha256": "b12b7a2c2542ff1f752b09c132157bb91f3099728e6109f2f2264498e6521dde"
       },
       "sha256": "c234d9959c897f5ec11dcfff07aaca527b808a5a3cc221a3e826e7ad0c05d71f"
+    },
+    {
+      "bytes": 246652,
+      "path": "client/resource/fx/fxMAPJina2ndTexture.atlas.zigg",
+      "payload": {
+        "bytes": 244243,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "4411991bf9a34e2db504a31347a20787aca9bdfa587076bfafa5142820f57867"
+      },
+      "sha256": "f976924db55fefbf10832077d062d46fec9e2971ebbadb8779b06d9f92d8b01b"
     },
     {
       "bytes": 35514,
@@ -232,6 +617,17 @@
       "sha256": "5450659bda904ec1cb77faee3fde36899425d680951015921600b94d96e85dc0"
     },
     {
+      "bytes": 145364,
+      "path": "client/resource/fx/fxMAPJina3rdTexture.atlas.zigg",
+      "payload": {
+        "bytes": 142804,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "142aa4e402ba2a148627f98dc10573c666dd5f35758ff0485796ea2af8e466b8"
+      },
+      "sha256": "28ebec83108df6ba303d47a33e09010c1a979b10a7b2615a5c4a1d5fdd240ece"
+    },
+    {
       "bytes": 38666,
       "path": "client/resource/fx/fxMAPJina4th.txl",
       "payload": {
@@ -241,6 +637,17 @@
         "sha256": "be083574f4e80b3e654e965fa491c3bb97af0e517a0f6c0b70dfe890a1ff987e"
       },
       "sha256": "d66605646606f576abfe70a262f4c959dc02e83d0e9e281c8f902303c4e976d0"
+    },
+    {
+      "bytes": 146633,
+      "path": "client/resource/fx/fxMAPJina4thTexture.atlas.zigg",
+      "payload": {
+        "bytes": 146199,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "5eed7b4ac97de54904ac801d155e8f8eaefa385cad40512792f9c7194e0d72ce"
+      },
+      "sha256": "b711159a432264121a0c88aa013ae59b9c6150040c010ebac7709bc7482d6f85"
     },
     {
       "bytes": 35078,
@@ -254,6 +661,17 @@
       "sha256": "f6585c7919ee929df01d81d125fb504468b84d481861aae5d713e1c9797c1faf"
     },
     {
+      "bytes": 74798,
+      "path": "client/resource/fx/fxMAPJina5thTexture.atlas.zigg",
+      "payload": {
+        "bytes": 74878,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "c0b3cdc94574d4e98e226c996886996d8aa8e4a8f2aa76e207c2aa3bd795c2fc"
+      },
+      "sha256": "e550a362fb3c9c7bc9efec21f5bb7b04fcb541f542a1795564e56fe446d9c797"
+    },
+    {
       "bytes": 45182,
       "path": "client/resource/fx/fxMAPJina7thCave.txl",
       "payload": {
@@ -265,6 +683,17 @@
       "sha256": "23cbf5081418aec2a3b32e54989e2cea6385f3fc276c8d67ec522a902cb4f547"
     },
     {
+      "bytes": 77909,
+      "path": "client/resource/fx/fxMAPJina7thCaveTexture.atlas.zigg",
+      "payload": {
+        "bytes": 75457,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "8cd3194ea9cda8eea90fe1008345e1320fa1dd9ccfdce9f51193eb91e8045672"
+      },
+      "sha256": "422799bd082d1e2057dadb28d8d80afb4da69585d7ed8cbb26624aaeaa22ecec"
+    },
+    {
       "bytes": 24822,
       "path": "client/resource/fx/fxMAPJina8thCave.txl",
       "payload": {
@@ -274,6 +703,17 @@
         "sha256": "c867485b8961a868f6129bf49243e199e06f62ae75b1393190558f60c1197290"
       },
       "sha256": "78ba64941942921a5ec508f35cfc7be657c52e8d0a4b3e80a0f78a806c48313f"
+    },
+    {
+      "bytes": 87755,
+      "path": "client/resource/fx/fxMAPJina8thCaveTexture.atlas.zigg",
+      "payload": {
+        "bytes": 86610,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "7cbad1c999eae6547a5a959bed96eb9ca239a6ac7fc3e1a69d6a6a1bd9cb39d6"
+      },
+      "sha256": "eb01c67815e389cfcf0c1ef02fd6ebe7cc7ff41f2e107f62148603d8fefbba6d"
     },
     {
       "bytes": 45442,
@@ -309,6 +749,17 @@
       "sha256": "b203104be4bc5a09ada6efc894be53372b9828d5816677193d51e9a98757d63b"
     },
     {
+      "bytes": 122968,
+      "path": "client/resource/fx/fxMAPMandara1stTexture.atlas.zigg",
+      "payload": {
+        "bytes": 121855,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "e0ff184c37bbb150f49218f7c86efb7a43c288d5a9e93fd211d013d516f046c2"
+      },
+      "sha256": "64308cc67d76a46f8f12038f23a0182060f4b2d5c8143032e419b31c2aad9935"
+    },
+    {
       "bytes": 545968,
       "path": "client/resource/fx/fxMAPMandara1stTexture.hpk",
       "payload": {
@@ -329,6 +780,17 @@
         "sha256": "6b6051bf22fc6584148a699b136e4f6ecefa89fca9b82f9d170d838896e69252"
       },
       "sha256": "6da5365f3d8e5f14707f4f3af82ec8cc936c350820210ded64e8b21760745080"
+    },
+    {
+      "bytes": 16438,
+      "path": "client/resource/fx/fxMAPMandara2ndTexture.atlas.zigg",
+      "payload": {
+        "bytes": 16123,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "e75a5c0bbf57b06f26e2b937c907e84180af3a4178194dd13e0f10f10fb475b2"
+      },
+      "sha256": "fccb593e1cc6947abd258c69ba7f7b1fbde2cc69b5480709572b32493665a6ca"
     },
     {
       "bytes": 26550,
@@ -364,6 +826,17 @@
       "sha256": "e3dd10c754ff16ff3593721504a145eea6e119c6624d44da3da8ca4dd627c17f"
     },
     {
+      "bytes": 54564,
+      "path": "client/resource/fx/fxMAPMandaraCave3rdTexture.atlas.zigg",
+      "payload": {
+        "bytes": 54165,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "52687d5f46158366dc4322369dec7faada63423868db98836cc183a35e77eba9"
+      },
+      "sha256": "c2a366bab58cc73a2f35c6d8adf3e70adfa40f5a5ad424157455e1626d43e93a"
+    },
+    {
       "bytes": 27934,
       "path": "client/resource/fx/fxMAPMandaraCave4th.txl",
       "payload": {
@@ -373,6 +846,17 @@
         "sha256": "929518a99eb8b604cd83ac2a874e24636565ccde2339e928d3647274435ff321"
       },
       "sha256": "4a99974e50a0ef4124c7f01209aa1a7a2ba1aaf85c10cfdb3de77d201e7acaef"
+    },
+    {
+      "bytes": 54768,
+      "path": "client/resource/fx/fxMAPMandaraCave4thTexture.atlas.zigg",
+      "payload": {
+        "bytes": 54880,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "bd33c7aaa0e24bc1b62441c2cede751c37762421754c0227698719bfbad8b792"
+      },
+      "sha256": "aa8e2d880405d0c5f6a7b07b1aabdb2885cc202ba844c845d39130f8851af605"
     },
     {
       "bytes": 50006,
@@ -397,6 +881,17 @@
       "sha256": "e67ce41ac915f35c270533f10795b8578f246c086fae7144fe0924a790ebe0c8"
     },
     {
+      "bytes": 94325,
+      "path": "client/resource/fx/fxMapBiryuCastleTexture.atlas.zigg",
+      "payload": {
+        "bytes": 94369,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "e866c9270e64bcb87b0545bb07763e4c57a7f093e206d3fad025bb0bb0385d5d"
+      },
+      "sha256": "f9d5927c1899d94d6524e2e9ab3a36e223b50e0df3c3300b62051f83239e9fe6"
+    },
+    {
       "bytes": 523390,
       "path": "client/resource/fx/fxPC.txl",
       "payload": {
@@ -408,48 +903,15 @@
       "sha256": "e1992e5a8690efa00247e02abe11b0aa79c5388f03c619f76f5ba7c3daeb9216"
     },
     {
-      "bytes": 46890,
-      "path": "client/resource/fx/versions/Global/fxMAPMarana.txl",
+      "bytes": 1119589,
+      "path": "client/resource/fx/fxPCTexture.atlas.zigg",
       "payload": {
-        "bytes": 3174,
+        "bytes": 1116303,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "4653102c7a65355a42c51ebfdc4bd554882ad7205a5a476b90b822a7a90cb035"
+        "sha256": "21a34c6576aaef6c3e0035642476dd01cf92fb8beb8bd769464f31b045d642be"
       },
-      "sha256": "3b170cdf306121a82aba7663f1a62a7c3049d8749c4584593c9c2c6695620222"
-    },
-    {
-      "bytes": 529278,
-      "path": "client/resource/fx/versions/Global/fxPC.txl",
-      "payload": {
-        "bytes": 27454,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "8ef332a3f5993d5f2f9f30018d83974038533d2056f606b5cb4233abb7a2da06"
-      },
-      "sha256": "671841eb465997d0edffb4bcd5245ff2342bc630a72f74bdbcabc7434a728608"
-    },
-    {
-      "bytes": 397670,
-      "path": "client/resource/fx/versions/K2/fxPC.txl",
-      "payload": {
-        "bytes": 18791,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "ea404d5db5790ea3dc2ad071873e49ae8cafb08c7aa5ba20eb68a83f9c6ad90d"
-      },
-      "sha256": "775d616f629e2f90efa5de4627ad568c29ed5fa5aa2915fb52dab0c41c04d2ee"
-    },
-    {
-      "bytes": 452922,
-      "path": "client/resource/fx/versions/K3/fxPC.txl",
-      "payload": {
-        "bytes": 22559,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "3af763365a454fdad88723f618c99341f969ccd767b2f826dc903065dcbf7bb7"
-      },
-      "sha256": "2d9ac2d42b23febf24be1186414ea0447a94045b0b01215a9eeef24ba7fe4c3c"
+      "sha256": "bcf531208e55633f09239348aae09ad2ac11c0eb3895681b713fe7846b4ca12a"
     },
     {
       "bytes": 928671,
@@ -4368,15 +4830,15 @@
       "sha256": "ede523e60e04d43c6541f8a8f9a58b2bbaa2b1339b7dba93104aa380618a4fe6"
     },
     {
-      "bytes": 1157120,
+      "bytes": 1214464,
       "path": "client/runtime/bootstrap/Update.exe",
       "payload": {
-        "bytes": 735331,
+        "bytes": 766579,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "2e24bfcea8ac703f2ff49fd5fb05895c50b680df68353b2ad502de42f971b5f2"
+        "sha256": "e02e89a45bcff61b238f5e183fc43ec9147a74ceb2023d38c4113c86b634d1d2"
       },
-      "sha256": "9c6e8a7a9192751a1f828754e8c92cb2278e7e0e0a879fdef69ab0f115cfa532"
+      "sha256": "5803df4639da9aa597487caf1ab860ccea68fcd4239ee6a15512b0a55f5cc1f2"
     },
     {
       "bytes": 13084,
@@ -4487,17 +4949,6 @@
         "sha256": "41c689082746e3b569b9fb7f48bddc974b60b05fe48fae8b5c7d84250acdfe75"
       },
       "sha256": "7604874101a1263523a87a63e2959cedfe67cca23e5db65829e24bdcf2fe617c"
-    },
-    {
-      "bytes": 927,
-      "path": "client/runtime/data/offline-zones/Zone17/Data/Route.txt",
-      "payload": {
-        "bytes": 734,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "c7498114d60661a2635def2f55b8f12e152fc6f8269184e7c860d01438692790"
-      },
-      "sha256": "0cfc82442f6768fa0e2dda3078de8d592d277364cf0e17ebb2f5f6e3add9d029"
     },
     {
       "bytes": 2044,
@@ -4698,6 +5149,17 @@
       "sha256": "65c6f63f35aebeb96ce93b3562414e94b8816fcecba06fdb35305741babefe75"
     },
     {
+      "bytes": 9407,
+      "path": "client/runtime/data/rules/world-gameplay/Portal-K3.tsv",
+      "payload": {
+        "bytes": 3190,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "4e8e01b2b606ada9d1df831d6e7facbd467181083afda3dc5d95d530f0be4fc1"
+      },
+      "sha256": "a99abd753da2d849c70950c94d5f1003380fa9baa94e407d9ab2f289c1bea717"
+    },
+    {
       "bytes": 2852,
       "path": "client/runtime/data/zone-profiles.json",
       "payload": {
@@ -4885,15 +5347,26 @@
       "sha256": "2cf71d098c608c56e07f4655855a886c3102553f648df88458df616b26fd612f"
     },
     {
-      "bytes": 11727,
-      "path": "client/runtime/shaders/graphics/d3d12/fs_native.bin",
+      "bytes": 10922,
+      "path": "client/runtime/shaders/graphics/d3d12/fs_genesis_sky.bin",
       "payload": {
-        "bytes": 9144,
+        "bytes": 8922,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "ed24a3a4e32a64166f5e66562ba9827b92da8d151ba649c40097edc4169b16ad"
+        "sha256": "a06de95a283b93ce7329363aa9937831ad5ee3b3bc571edeea99b5ff11a42e30"
       },
-      "sha256": "97df661c82a87129cabceea79e9ee5cd24083fa7ee7a87b45a545aa957ecad4f"
+      "sha256": "40bf10828a6d1b74610d52fa1cb3986a05773416970455d1ec16b5e4ff140a8e"
+    },
+    {
+      "bytes": 10731,
+      "path": "client/runtime/shaders/graphics/d3d12/fs_native.bin",
+      "payload": {
+        "bytes": 8391,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "a19456ba4ba51393b388d19559ecbc627836ddaef4da5e2fd7e823f604198adc"
+      },
+      "sha256": "5d69e3109f3591a3fa2668a8f4b8e995f5afbcff6724bdd97f3ccf3265161220"
     },
     {
       "bytes": 2710,
@@ -4924,9 +5397,9 @@
         "bytes": 178,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "5964a2cc2b712ee770c11dd31d28f86e40efbfeefc8052b1582d401a67b01480"
+        "sha256": "fbd1b5925cd6c868d5aaff21966499249fc41fff2ae407d770d3a240255bcc3c"
       },
-      "sha256": "0493161b6a5e5649c76d028269d0bf90ef9c5f71de561cacdf9bb920fff60394"
+      "sha256": "739608c3fe80854f556e62c96ba072da7e04d07721165bf59720f4e8779c7db0"
     },
     {
       "bytes": 8892,
@@ -4940,6 +5413,17 @@
       "sha256": "262bb194d5bad19139272e532b0c485bafb01e3e4b7f0e5458153aa3ef2aa259"
     },
     {
+      "bytes": 3104,
+      "path": "client/runtime/shaders/graphics/d3d12/vs_genesis_sky.bin",
+      "payload": {
+        "bytes": 2228,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "d420c7344015f99d3d8c1bf4dadbdf43e23399b900cda2f8d6856279af990f9f"
+      },
+      "sha256": "6cae56babe5cd239982690095a077da6a46b81632b8f29e35e384dc2a9bd2c30"
+    },
+    {
       "bytes": 5632,
       "path": "client/runtime/shaders/graphics/d3d12/vs_instanced.bin",
       "payload": {
@@ -4951,15 +5435,15 @@
       "sha256": "9987a50132a13b405b74e3a0a4f85fb20250c1af6e78b1729ffbaff468abda63"
     },
     {
-      "bytes": 5366,
+      "bytes": 5298,
       "path": "client/runtime/shaders/graphics/d3d12/vs_native.bin",
       "payload": {
-        "bytes": 4096,
+        "bytes": 4040,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "ec56c43aea90e956f9a2fbef8554c3645cc9f4bea1e6414bc0df36b92023b46b"
+        "sha256": "31036abbcfc4c32b23608e2e2cfef01bc7681636f08cc4d7c6dbb696f22832a7"
       },
-      "sha256": "08f6a9362760f9bd8c6deb121766eb531ebe76f6b4baf6a7368491903f8f98ac"
+      "sha256": "3dabc1d7788d5c480a7420eb3a5a9c6d3d5071b752f38fdd3e3c91790ec0da27"
     },
     {
       "bytes": 3937,
@@ -5028,15 +5512,37 @@
       "sha256": "abf957c689cc0bffc4dd5482f512f5b949a9ce29e8b2c31d7af449daa1bf79b1"
     },
     {
-      "bytes": 14235,
-      "path": "client/runtime/shaders/graphics/fs_native.bin",
+      "bytes": 23574,
+      "path": "client/runtime/shaders/graphics/fs_genesis_sky.bin",
       "payload": {
-        "bytes": 4314,
+        "bytes": 6051,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "9cc519f7fdbe0f314451d766d842babe3961906a82d8daa1b2553a34040961f1"
+        "sha256": "a245353ec0948ecdea5af170a3f54e46c1b1f8e153ad13eeebc056a4f595a764"
       },
-      "sha256": "50a401c357e04cead4011dff5e17d5c870f6bdc63d923cc55d561ff64b4193e8"
+      "sha256": "707d2bfcdbccdedcd2d6ea69b3f65c16ccfcdf015ff53ed04a00a316397767b7"
+    },
+    {
+      "bytes": 12195,
+      "path": "client/runtime/shaders/graphics/fs_native.bin",
+      "payload": {
+        "bytes": 3820,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "01577776e5bb83edc8c9c2e21a20be2afec05cb6cf53315073c0858d4df06975"
+      },
+      "sha256": "7a5dfcc219b692c96a36a2b2cfc14d985f5f56d83ab7d1ecbc8ef759982238da"
+    },
+    {
+      "bytes": 11452,
+      "path": "client/runtime/shaders/graphics/fs_refinement.bin",
+      "payload": {
+        "bytes": 2680,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "a081320b053037e582d5816346d5316cd05bbc3cc7aeae8dd5ba4e8be4c068a5"
+      },
+      "sha256": "c746a5a656697f0dc5b899819527ee5d03ead6703f545ed3fb417dc48b8fedd1"
     },
     {
       "bytes": 618,
@@ -5061,15 +5567,37 @@
       "sha256": "7f70b02426a6fc25ff4ee0865b9aad8db251a7c5a5ce87290692f9f48e35076f"
     },
     {
-      "bytes": 13859,
-      "path": "client/runtime/shaders/graphics/opengl/fs_native.bin",
+      "bytes": 16250,
+      "path": "client/runtime/shaders/graphics/opengl/fs_genesis_sky.bin",
       "payload": {
-        "bytes": 4588,
+        "bytes": 4731,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "484b67802670ac9da40ec8973dca566060a7a5e37264b325a8130f8bb7672737"
+        "sha256": "815766ddafafe6ef6beea3527501dfece99a3b17ef19198e65819390fbf5e09b"
       },
-      "sha256": "4fa57661437405410943929c088b568f8794ceeb9ae1d85e9f50e68dc934e642"
+      "sha256": "dd8e09ae6e6e0746b9577737f7b9c22496240bc001fc581686c042228d7346e5"
+    },
+    {
+      "bytes": 12240,
+      "path": "client/runtime/shaders/graphics/opengl/fs_native.bin",
+      "payload": {
+        "bytes": 4058,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "da22c84e5b56bd6c8374d2c999e74c61aff7ec4aba744ecd97bc618e0c9adb33"
+      },
+      "sha256": "3317c6f5ade42c67f6484ef3078e4bf4e288ba6cea15e9518966004d72704df7"
+    },
+    {
+      "bytes": 4974,
+      "path": "client/runtime/shaders/graphics/opengl/fs_refinement.bin",
+      "payload": {
+        "bytes": 1782,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "f4213ed585259c07f658215b8e033c60f44d6b7d0d326c9ec562e89dfbcc7183"
+      },
+      "sha256": "810147341262febf976256f7dbab5fe72d63a891d94b65a6b8bd39e3614fa789"
     },
     {
       "bytes": 373,
@@ -5100,9 +5628,9 @@
         "bytes": 178,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "31d6c0f70636a3444fe51dcb33ee11dc7bff8d41223df02a82363443c6e7aa7b"
+        "sha256": "b89c8b8d2288f29d47ca9d08bf7a25046bc18e8127b11b8573be4e5bb0cb139d"
       },
-      "sha256": "505bbcd7f38fc7ed4ad9d3751d676ecedcf9fddcfb04dc6690532bd7bd07086c"
+      "sha256": "8250d5f59cfc5faac842cd51fbdba2a5c95799d5be1ba56f1fc69808b838fa05"
     },
     {
       "bytes": 3294,
@@ -5116,6 +5644,17 @@
       "sha256": "914985b1c144ee440debdc4497bcb6a4074cc8446f7b565ee8bc5b4cb129e7cb"
     },
     {
+      "bytes": 211,
+      "path": "client/runtime/shaders/graphics/opengl/vs_genesis_sky.bin",
+      "payload": {
+        "bytes": 323,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "10d1071c29290582e4dda2f2bc6708c511acfd8d50fbd1585b9d4817c6ba3f39"
+      },
+      "sha256": "2b022382ed1088430253d5285651613b8f2a671419ffb8b9657dca4e13fa960c"
+    },
+    {
       "bytes": 1755,
       "path": "client/runtime/shaders/graphics/opengl/vs_instanced.bin",
       "payload": {
@@ -5127,15 +5666,15 @@
       "sha256": "4bf5f0e4f846f57309d528bb45481bc62022d2f15962054186ee1d167b224691"
     },
     {
-      "bytes": 1800,
+      "bytes": 1708,
       "path": "client/runtime/shaders/graphics/opengl/vs_native.bin",
       "payload": {
-        "bytes": 1069,
+        "bytes": 1035,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "fcc47f501c103c1a92ab889bb865b5c6f3c72caf9b0e192769c94a2860019b3d"
+        "sha256": "e6f33cd2e60ced3dd31b7b43f3fd125547bb362cb9b8a11d5052c6f5c95ba3bc"
       },
-      "sha256": "635fef83b7b74ced07e59b932422cf627b745e91df6b2ed6fe37b199b8233b98"
+      "sha256": "465fbcd9334eefdd0e21b731a0387ab8b2b6798d4fa5f2b9524c3767668134b4"
     },
     {
       "bytes": 885,
@@ -5210,9 +5749,9 @@
         "bytes": 178,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "a78ef7a39806efc1b5c5ec5115dc5de14c0610b624d9f28955589245fe29f01a"
+        "sha256": "86f6095cd3793d44f0eb357fc26f620bdbf7096bd59307233e371d5e1a8ce177"
       },
-      "sha256": "801824f97ed79a18b012d87baf6599f28d45bef2bd5e433f54be5f40faa622ce"
+      "sha256": "f0ff3b34fab9fb1404b1209c22d43d67dd44a0db5e350f68d5676275e3d1fa80"
     },
     {
       "bytes": 6892,
@@ -5226,6 +5765,17 @@
       "sha256": "c0651861a8f67b20d9e000bd9e7ae07d79bf32544af0885af366d84899275fe4"
     },
     {
+      "bytes": 400,
+      "path": "client/runtime/shaders/graphics/vs_genesis_sky.bin",
+      "payload": {
+        "bytes": 512,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "80ae0ab4d8b62c7d064b79dff712f625f364cba815c1d535bb4df171f30b4c16"
+      },
+      "sha256": "e034c8caa0e1747899f20d1c396f4665edaf49129808ed5e135e97b7864e1259"
+    },
+    {
       "bytes": 3160,
       "path": "client/runtime/shaders/graphics/vs_instanced.bin",
       "payload": {
@@ -5237,15 +5787,15 @@
       "sha256": "b27d6226934d31715592b39cfb0d6f26cbce0c5404736c78348b566eba3a8512"
     },
     {
-      "bytes": 3250,
+      "bytes": 3154,
       "path": "client/runtime/shaders/graphics/vs_native.bin",
       "payload": {
-        "bytes": 1432,
+        "bytes": 1402,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "53ddceb643bfabd8d2f7a4be2599b7d3bcdb2b33ac0db94f5c581aeabe3dcc4f"
+        "sha256": "728683c07a3d72af9262bb778fd74206976ebb116e7113d3abaedb4d0001a9dc"
       },
-      "sha256": "f38489afbea08bae3c91290145e1770b155891cbf999520c3cb6f3bcee17fe27"
+      "sha256": "48ce5cb9accac3ce9a20499986000bc4c9de4a84b4bc63884e5cdbbac2324884"
     },
     {
       "bytes": 1433,
@@ -5314,15 +5864,37 @@
       "sha256": "133e6b4a4e6cdf891d1eb5e8e5de0d731e61928a08b887c2656444fe1424b917"
     },
     {
-      "bytes": 18671,
-      "path": "client/runtime/shaders/graphics/vulkan/fs_native.bin",
+      "bytes": 18874,
+      "path": "client/runtime/shaders/graphics/vulkan/fs_genesis_sky.bin",
       "payload": {
-        "bytes": 7309,
+        "bytes": 7122,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "63ea72a5c1eb2ab0f77cb3db53a3dfd32c7cae65a3a995551389bae62457de91"
+        "sha256": "adc285b60e9cdc144c37495c84a69c8d89ab036dcd3c1f6150f0580bf354f641"
       },
-      "sha256": "a5ca51f85b3ed952bfac4939cc685c1de0461a45c72c71d7cb391e49f26aeb4d"
+      "sha256": "293405dddfc4db52260104a64e15ea3e8c75d5b0d45fc55e44ee2a268814455e"
+    },
+    {
+      "bytes": 16979,
+      "path": "client/runtime/shaders/graphics/vulkan/fs_native.bin",
+      "payload": {
+        "bytes": 6643,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "159d6339c7c84b49cfd3b8e0bc77503ab6c8b4ef7700d4b0c1355f9e3fa72dbd"
+      },
+      "sha256": "f2437177eb1e61f5cae411bab41ab4900c4aa23d9d305a309348932c04f13af1"
+    },
+    {
+      "bytes": 7032,
+      "path": "client/runtime/shaders/graphics/vulkan/fs_refinement.bin",
+      "payload": {
+        "bytes": 2937,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "b6bb32f7764b3c7e8438c8e9bfcd33259a08520ac03bb9349e7c565e302890bb"
+      },
+      "sha256": "94288f4e7a298438ee7daf8e4bc1976c3125f562327433658da62c1ee159f5f0"
     },
     {
       "bytes": 1354,
@@ -5353,9 +5925,9 @@
         "bytes": 178,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "86ac6df47af65cacd5a37d29b7e71275881e446176701409cc0c65340e750d43"
+        "sha256": "43b828f70c1672f5897e83c62d4877db8d54f08581f0a3e35cd6dbdceae621ff"
       },
-      "sha256": "10dda508f1a207c1aad668f3c03e7266567ead710aa2c523e97c27f2b2538bfc"
+      "sha256": "58f3a3f08a3d25192ea83309818d04e3dc4b22b0af273f99ddeb89605898a31d"
     },
     {
       "bytes": 6514,
@@ -5369,6 +5941,17 @@
       "sha256": "854b93a1eeee6274b7cd0326855db3871ac2c6b2bf26a3dd7c9ff01fd0814d2e"
     },
     {
+      "bytes": 684,
+      "path": "client/runtime/shaders/graphics/vulkan/vs_genesis_sky.bin",
+      "payload": {
+        "bytes": 673,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "3d5532ddd689546e303867567e01d97314ac785f8ceeb5a75ffdb35c451bba86"
+      },
+      "sha256": "814a3a162b555e3d325ee45f72a477c83a1682cd2e0f6fa5dcd68107b420d598"
+    },
+    {
       "bytes": 4148,
       "path": "client/runtime/shaders/graphics/vulkan/vs_instanced.bin",
       "payload": {
@@ -5380,15 +5963,15 @@
       "sha256": "387e384ce9565d14a34985331a63dc1cadd0f095bf88d631270beec77c0047a1"
     },
     {
-      "bytes": 4506,
+      "bytes": 4314,
       "path": "client/runtime/shaders/graphics/vulkan/vs_native.bin",
       "payload": {
-        "bytes": 2088,
+        "bytes": 2004,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "1085c5a1715a41cea6c21f09281d9451f42bb1196afb9fa10ccce38a0f1927d8"
+        "sha256": "ce29030e64761dd34fd36b239aa4807dd75b23a524c3846b740c3a212be5643b"
       },
-      "sha256": "5bb5480c350776a1c86e8c8863abb6e997d12fb7affc99dc109039eb2a2c9f59"
+      "sha256": "bc0556a24a02b9c1a1873149c36699f5ac334965f16b77c51438e8de395c5d5c"
     },
     {
       "bytes": 2563,
@@ -5512,15 +6095,15 @@
       "sha256": "328f3320b15f9802552955ebeba887cba7a1e6b0ae8c73e9879cda8a40f96b3a"
     },
     {
-      "bytes": 1376079,
+      "bytes": 1376327,
       "path": "client/system/ClientRes.txl",
       "payload": {
-        "bytes": 165832,
+        "bytes": 166206,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "95e00d82e80c07ca635a111a69e7cedebfb676c5cdc7011f1a24638143c5d0c2"
+        "sha256": "b6dfd36a0c9a5c290cd413b4d2c465fe726bd529f037f59e07202d5f8f4d1c37"
       },
-      "sha256": "e60f8615bd4623f49b3c5196bb4ea83df2af4e4bc34629c8706942767c8850f1"
+      "sha256": "4fb566c4ccf3e4a6a5694864729f3c2a6387494deec9598f573cde1188a8883f"
     },
     {
       "bytes": 25475,
@@ -5655,15 +6238,15 @@
       "sha256": "1260d5d09f19d03190aec7a947e2915789b3d492a908d5592cd2ea9067cda8da"
     },
     {
-      "bytes": 951833,
+      "bytes": 951838,
       "path": "client/system/NPC.zigg",
       "payload": {
-        "bytes": 148519,
+        "bytes": 148585,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "a8ffad57ebb72c6348c061c8792f43d83d46cf82639a77439cd7c15c80a1a5d4"
+        "sha256": "6ba7801196307491a89d1df0f25c765425dc7a0932a519748b6e68b46196cdc1"
       },
-      "sha256": "d145381e4a9928c74c1b10d387cea7722a758dea7e0f11391fc7551265057334"
+      "sha256": "4f247a7cd487df974635029cf7348647be27def3c1b3adaf9812768b1924eba2"
     },
     {
       "bytes": 13280,
@@ -5699,15 +6282,15 @@
       "sha256": "c5f77de50dc8d0c673e4849140b4ec07cf042abe29231f65e2f04799f7b78169"
     },
     {
-      "bytes": 1293404,
+      "bytes": 1293680,
       "path": "client/system/TantraParam.tpa",
       "payload": {
-        "bytes": 155908,
+        "bytes": 155953,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "16c3178372ab86145e9b5be8eecf813e112453a2b126791f041d8c1bd69374a7"
+        "sha256": "78d068bc3f794b3944982fda20d30165e25aba0cca5202089072cffa5f8087f2"
       },
-      "sha256": "3f168be9df831e8898a01e6414f558dc5436fe9fc17bfc4fb478dc947ed432bc"
+      "sha256": "9d7650c80760aa01da7ff533ae32d60fa06dfcd51907cc31b21623c44e60a4d6"
     },
     {
       "bytes": 56390,
@@ -5722,5 +6305,5 @@
     }
   ],
   "schema": 2,
-  "version": 1795378881
+  "version": 1795963487
 }
