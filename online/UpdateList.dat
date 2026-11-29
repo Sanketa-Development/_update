@@ -23,15 +23,15 @@
       "sha256": "abd3418a7a94d96e43a03f26644cff63da698634a6d429bcfddd782d12d1fb4f"
     },
     {
-      "bytes": 11876352,
+      "bytes": 11874304,
       "path": "client/Sanketa.exe",
       "payload": {
-        "bytes": 6115767,
+        "bytes": 6115408,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "49f9c4efc3ba4afbee7dd0325beec583ba3b46a796dc013bc3d861bb44db1ca6"
+        "sha256": "c950264daa2153abf13335bdf523a654cd4a839508eee51428171b46bd9e921f"
       },
-      "sha256": "868a36802bb9c62294985b313955ae2ce49c5e56e064ebfd2d126b14c393c81d"
+      "sha256": "d6b1b417682fc7ae50a50f4a12b29e35a69c14324f7afae699c0d812e6c7bb63"
     },
     {
       "bytes": 238592,
@@ -6282,15 +6282,15 @@
       "sha256": "1260d5d09f19d03190aec7a947e2915789b3d492a908d5592cd2ea9067cda8da"
     },
     {
-      "bytes": 951838,
+      "bytes": 951833,
       "path": "client/system/NPC.zigg",
       "payload": {
-        "bytes": 148585,
+        "bytes": 148519,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "6ba7801196307491a89d1df0f25c765425dc7a0932a519748b6e68b46196cdc1"
+        "sha256": "7523e3d7acdd1ee197aa44e858eccaa688ed5aef4654975c98696fd338da97b4"
       },
-      "sha256": "4f247a7cd487df974635029cf7348647be27def3c1b3adaf9812768b1924eba2"
+      "sha256": "d145381e4a9928c74c1b10d387cea7722a758dea7e0f11391fc7551265057334"
     },
     {
       "bytes": 13280,
@@ -6349,5 +6349,5 @@
     }
   ],
   "schema": 2,
-  "version": 1795986345
+  "version": 1795987108
 }
