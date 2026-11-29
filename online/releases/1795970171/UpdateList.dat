@@ -23,15 +23,15 @@
       "sha256": "abd3418a7a94d96e43a03f26644cff63da698634a6d429bcfddd782d12d1fb4f"
     },
     {
-      "bytes": 11814400,
+      "bytes": 11814912,
       "path": "client/Sanketa.exe",
       "payload": {
-        "bytes": 6085857,
+        "bytes": 6086637,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "0191d409e3409672e3f296eed33b46869ff0885549240c7b006f7cc2e37e092b"
+        "sha256": "6d086daf3e1098875f6f56a38a91c94cc85fbb240843a20f05b32a51cf3eddf5"
       },
-      "sha256": "7a6444fc296a777d56d93375ec624030895e673a2babd1149fbcb9ec8e23367d"
+      "sha256": "1f6ffeb5877a7150c5b88f7c9a95e6534d909493b3d61c5073189511170e3fe8"
     },
     {
       "bytes": 238592,
@@ -43,17 +43,6 @@
         "sha256": "c439bab4139ec55bbd4827f50ec3fef70f73699beb200dd52cf794c0802c4b5c"
       },
       "sha256": "f2cff0a75a9f97d3d83ec38655256ac994a0bf77070bf681a6b9a47ffa1f799a"
-    },
-    {
-      "bytes": 5502976,
-      "path": "client/SanketaGpuProbe.exe",
-      "payload": {
-        "bytes": 2723149,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "ade7a601ce1368416dc7490f5e5321648c58e2e1cfca63cc5e94838c11a6a43a"
-      },
-      "sha256": "ee1182005bb4fb9a3219334e9f553643ffea619e28a25400b5c2771b85d158a4"
     },
     {
       "bytes": 109552,
@@ -4830,6 +4819,50 @@
       "sha256": "ede523e60e04d43c6541f8a8f9a58b2bbaa2b1339b7dba93104aa380618a4fe6"
     },
     {
+      "bytes": 564712,
+      "path": "client/runtime/MSVCP140.dll",
+      "payload": {
+        "bytes": 209921,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "e3682f5c8aeb519d547a43af577c9884b76d7029a24673c06772c82468847d56"
+      },
+      "sha256": "3951e6bda389b85585ccac8d36ddcb6658270cf674e8e55aa0d77302e59d803c"
+    },
+    {
+      "bytes": 39408,
+      "path": "client/runtime/MSVCP140_ATOMIC_WAIT.dll",
+      "payload": {
+        "bytes": 22555,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "b5fc4a65d6133811e1dd3149527b22e6b5f805cc9cecc0fd55bf24487184222c"
+      },
+      "sha256": "abd3418a7a94d96e43a03f26644cff63da698634a6d429bcfddd782d12d1fb4f"
+    },
+    {
+      "bytes": 109552,
+      "path": "client/runtime/VCRUNTIME140.dll",
+      "payload": {
+        "bytes": 59853,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "be390ff5b3670e2f37a2ee3cb2bb28b9f1e83e9f242f25f4530a05ffb45b85d4"
+      },
+      "sha256": "cfd58d2573a2f3c7b7ff256aacca833f9da863fa86d058ba458d4c16b3cc9342"
+    },
+    {
+      "bytes": 38384,
+      "path": "client/runtime/VCRUNTIME140_1.dll",
+      "payload": {
+        "bytes": 22763,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "8c96b2d89846dd25810f9343195550b4b700a279d95de8609114c623dd20c2ba"
+      },
+      "sha256": "2e9d5bcb36c6fc292dd51aa4136f2a53d43bce00ad58029ca26bdd799ba50f3d"
+    },
+    {
       "bytes": 1214464,
       "path": "client/runtime/bootstrap/Update.exe",
       "payload": {
@@ -6040,6 +6073,17 @@
       "sha256": "e1dfe55d782814c1ce0599e9a929149b8f29b28c1e3f43226f8ea15f2c33ddf5"
     },
     {
+      "bytes": 5502976,
+      "path": "client/runtime/splash.exe",
+      "payload": {
+        "bytes": 2723128,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "869d6e2619dde6d2fa704a5d179835c13eba37012b382f7551131475000ebbc2"
+      },
+      "sha256": "31200cc7d60d7ccb2b3eb06e85a2b61caa0f66a212fc16a1995cfe50735cbf0a"
+    },
+    {
       "bytes": 2391316,
       "path": "client/runtime/textures/water/normal-0.png",
       "payload": {
@@ -6305,5 +6349,5 @@
     }
   ],
   "schema": 2,
-  "version": 1795964020
+  "version": 1795970171
 }
