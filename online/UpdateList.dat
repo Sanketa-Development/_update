@@ -1519,28 +1519,6 @@
       "sha256": "8c7d7dff8228ddfd125410afcf9e6f4ff2dea6b36c42b93b986e918cb33d7273"
     },
     {
-      "bytes": 13084,
-      "path": "client/runtime/data/NpcPatrolRoutes.json",
-      "payload": {
-        "bytes": 1048,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "940359559cbe92237890784c754404558a4666786711b681fcda6ac9053bb696"
-      },
-      "sha256": "97beee0ceab297b982844d4e6a2644db7ad68d38b057a0ad8d99bff9bff941a9"
-    },
-    {
-      "bytes": 465,
-      "path": "client/runtime/data/english.json",
-      "payload": {
-        "bytes": 577,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "a2805de50c2e09ce2d573ccbb3b43db7cebfef17f4478e864db7595285a0fbc0"
-      },
-      "sha256": "f1a6b45a0c432fc6824745414fc0162dbebe30010470b48dfb324890de4bfe04"
-    },
-    {
       "bytes": 751241,
       "path": "client/runtime/data/english.tsv",
       "payload": {
@@ -1629,28 +1607,6 @@
       "sha256": "7604874101a1263523a87a63e2959cedfe67cca23e5db65829e24bdcf2fe617c"
     },
     {
-      "bytes": 2044,
-      "path": "client/runtime/data/rules/ai/PROVENANCE.json",
-      "payload": {
-        "bytes": 1162,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "5e92df27b17009bcb47880c7605b3551eb9fa6bdb739bf8882da93e12e9e5286"
-      },
-      "sha256": "f07103af971fb7d94bd99babdb120a580b9d21da66f00e342445390701faa17e"
-    },
-    {
-      "bytes": 152295,
-      "path": "client/runtime/data/rules/ai/ai.json",
-      "payload": {
-        "bytes": 10281,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "c070b7dfc50bf37c2e39abefe42ae03f6280714a5ccbe9bf1ecb96231cb7af36"
-      },
-      "sha256": "5e9b2db40548cd66b6d0a5f4f0135cfbd711f0e1939e76dfe8469261947c24bd"
-    },
-    {
       "bytes": 1281,
       "path": "client/runtime/data/rules/character-stats/Coefficient.tsv",
       "payload": {
@@ -1682,17 +1638,6 @@
         "sha256": "52cf40512637dfc39776667afdd751037812347af733b7001394121ff1803a2c"
       },
       "sha256": "58aad9cb49143138ea11a2a99f83f9628f5527e37ca68c3e15381ca288771dbc"
-    },
-    {
-      "bytes": 1915,
-      "path": "client/runtime/data/rules/character-stats/PROVENANCE.json",
-      "payload": {
-        "bytes": 1161,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "2b265accd44d44702fc6b3e125b2c7a1ea3141b60d23167e62af74a871fca826"
-      },
-      "sha256": "3b15fdad01582f991de491f2adb300d9404eba3fdc00592e5b2d73f707859ba0"
     },
     {
       "bytes": 350235,
@@ -1728,103 +1673,15 @@
       "sha256": "fca465ed024eb9ed560b9b01b2977ccad52d5f4b7b0970a0eb1f267f5c4a36f3"
     },
     {
-      "bytes": 14979,
-      "path": "client/runtime/data/rules/gameplay-parameters/PROVENANCE.json",
-      "payload": {
-        "bytes": 3962,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "401f4be2190adc6790b380b89b3ede9e343555430b7295d59c295d00357d5917"
-      },
-      "sha256": "2e4daf76d74065ab4fce4118aa83fb6e10e0e4c0a1c8eeda48003112809c0a60"
-    },
-    {
-      "bytes": 219,
-      "path": "client/runtime/data/rules/items/MagicLamp.txt",
-      "payload": {
-        "bytes": 331,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "0e1f66de4c90e3d838134e770b289caf428c8dd76bd31778c34861449450975c"
-      },
-      "sha256": "c9a79fc35249e5fe243052bb74d59ee8536facf7a00684a6f4a6078d5251daea"
-    },
-    {
-      "bytes": 148,
-      "path": "client/runtime/data/rules/items/MagicLamp2.txt",
-      "payload": {
-        "bytes": 260,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "50af6e630c02b7fe19cbe52b58a8e88d25ab8ec161bb488b0f1ff1905b5251dd"
-      },
-      "sha256": "823000e1bad74e87c1dfbed1c56d79b26a6d60446272d8a3821706b2a61bf532"
-    },
-    {
-      "bytes": 148,
-      "path": "client/runtime/data/rules/items/MagicLamp3.txt",
-      "payload": {
-        "bytes": 260,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "7dc3a81306cc0959fe44e2648f48f1afabe927c86c0c36c13654f9f339ac9889"
-      },
-      "sha256": "fc62c591ebc4f044828a10758439b80b00ff779ec77fbe476fc721220d49c051"
-    },
-    {
-      "bytes": 148,
-      "path": "client/runtime/data/rules/items/MagicLamp4.txt",
-      "payload": {
-        "bytes": 260,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "7dc3a81306cc0959fe44e2648f48f1afabe927c86c0c36c13654f9f339ac9889"
-      },
-      "sha256": "fc62c591ebc4f044828a10758439b80b00ff779ec77fbe476fc721220d49c051"
-    },
-    {
-      "bytes": 148,
-      "path": "client/runtime/data/rules/items/MagicLamp5.txt",
-      "payload": {
-        "bytes": 260,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "7dc3a81306cc0959fe44e2648f48f1afabe927c86c0c36c13654f9f339ac9889"
-      },
-      "sha256": "fc62c591ebc4f044828a10758439b80b00ff779ec77fbe476fc721220d49c051"
-    },
-    {
-      "bytes": 1552,
-      "path": "client/runtime/data/rules/items/MagicLamps-PROVENANCE.json",
-      "payload": {
-        "bytes": 770,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "71f8b227e6c2841a6551769438831700d3e60ac73f50679463d89b6f0b4cb9d1"
-      },
-      "sha256": "7bf1242a68fa746bb2bd2f557a06499fcecff5f19f6dbbc7d80db262d3592a86"
-    },
-    {
-      "bytes": 73490,
+      "bytes": 35871,
       "path": "client/runtime/data/rules/npc-services/Item.tsv",
       "payload": {
-        "bytes": 14845,
+        "bytes": 8610,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "89b7734ce9ff682aa691160db999ceff61ce8607757898a5937035d4314b392e"
+        "sha256": "44421922866d30fa20e9ce6156ddb9e7428bde8eb81bc073e2ddcfdb1add9aac"
       },
-      "sha256": "3fe0f05bdf87a7590a33299964f6a4a6fe0dc57b5fd81e39ef0faa16db00fd19"
-    },
-    {
-      "bytes": 3219,
-      "path": "client/runtime/data/rules/npc-services/PROVENANCE.json",
-      "payload": {
-        "bytes": 1519,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "e93b639e0179484575dbae0273574c105f5aa19ebeb4b08e1f7f55f2cadf6465"
-      },
-      "sha256": "65c6f63f35aebeb96ce93b3562414e94b8816fcecba06fdb35305741babefe75"
+      "sha256": "f35836b3c5c1ae4eb89c6a0dd749f043e2b0571ce145ab9cb50e5f0f0ebdcf5a"
     },
     {
       "bytes": 9407,
@@ -2961,5 +2818,5 @@
     }
   ],
   "schema": 2,
-  "version": 1796075175
+  "version": 1796076261
 }
