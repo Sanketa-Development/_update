@@ -23,15 +23,15 @@
       "sha256": "abd3418a7a94d96e43a03f26644cff63da698634a6d429bcfddd782d12d1fb4f"
     },
     {
-      "bytes": 11927040,
+      "bytes": 11921920,
       "path": "client/Sanketa.exe",
       "payload": {
-        "bytes": 6145608,
+        "bytes": 6141837,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "bc53b385f9d92f082cb1c983cd27b53b7276efa45419ccbd42b23bc587b5d299"
+        "sha256": "ff3c3e0ea38a2de215ee71d6801871e81fd9ea0592369f6b68fc18801c370f55"
       },
-      "sha256": "22849f29375fe15121b3f30c743793e8b821b80a610d9354f5a656e0d0f9a93c"
+      "sha256": "9e852f38fd9f7f858190484d24904c038797939bbac6c56c7a4dae590f460671"
     },
     {
       "bytes": 238592,
@@ -1176,6 +1176,226 @@
         "sha256": "dfc6bb2b69860eb87ea2add2549c7929e753ced5d46b48d1594a827d25120871"
       },
       "sha256": "654ea5a19dd18f1db26e0cb3ac6c8d7b07b27b653d469ac5b09dd077824cb960"
+    },
+    {
+      "bytes": 87516,
+      "path": "client/resource/object/Mandara1stObjTex/k01_re_xmas_01_01_TGA.dds",
+      "payload": {
+        "bytes": 32767,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "3ba3117c0389e66fe0954be4d0c2bf445b0e14e375439f3696d7eb5581184fef"
+      },
+      "sha256": "d9d448237873451f9cf2bc464ecdff8b6e248073e68bf799816ec60cb218a99c"
+    },
+    {
+      "bytes": 87516,
+      "path": "client/resource/object/Mandara1stObjTex/k01_re_xmas_02_01_TGA.dds",
+      "payload": {
+        "bytes": 33139,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "cdaa8266e6a8652a46ce4d19be227abb5b04a26d032fc6848b5d680e400bc4fd"
+      },
+      "sha256": "5ecf1dc726d945ba207d57c5a48cc7ee27b9a662def719f7c2d7e432bc6817c2"
+    },
+    {
+      "bytes": 87508,
+      "path": "client/resource/object/Mandara1stObjTex/k01_re_xmas_04_TGA.dds",
+      "payload": {
+        "bytes": 20580,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "9bce5811210a78f80e0dc467d6dac35c48efee7db01dd6d94fed734f2be4f67c"
+      },
+      "sha256": "43b4bcf37660e3535e5adf25295c02c76429a8781b624b55a44217d3d547b5c4"
+    },
+    {
+      "bytes": 21972,
+      "path": "client/resource/object/Mandara1stObjTex/k01_re_xmas_05_TGA.dds",
+      "payload": {
+        "bytes": 10826,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "ff65c1920d11c013b708377f3e775a35fb412b236407adbd0651117e06564cbe"
+      },
+      "sha256": "c63be82f77616992d751c60a1de830c6cdc6efd6456ad9230dec39653fefa4f8"
+    },
+    {
+      "bytes": 11064,
+      "path": "client/resource/object/Mandara1stObjTex/r01_01_basic_01.dds",
+      "payload": {
+        "bytes": 9832,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "c10afa8fa778ff06efc071acd5e838949c413f4c91c41cb9346726a4ae7efe8c"
+      },
+      "sha256": "5e3ec496851d13c5b02ca74712800e9f6238cb88d2f0780adf57b60e9b4e4a07"
+    },
+    {
+      "bytes": 5608,
+      "path": "client/resource/object/Mandara1stObjTex/r01_01_s_01.dds",
+      "payload": {
+        "bytes": 5276,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "c20cd979c1b29f744105b8a849fa9dda258aa9814d8c57b702b0d8f89daf8f4c"
+      },
+      "sha256": "c3082e3ec115c9a0c85d7bce2d8f5e5feb33800edda2ee7b787998702d632d1a"
+    },
+    {
+      "bytes": 2888,
+      "path": "client/resource/object/Mandara1stObjTex/r01_01_ss_03.dds",
+      "payload": {
+        "bytes": 2896,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "a11b56992b01a4d678d8a7fec8b07991c4da5fad0cbd9e14900bfb8af82914cb"
+      },
+      "sha256": "e8de1a82ef7debc9c9cbe20eb84dd3bd3e2fa298ba4d96b67f55d83dcac9320e"
+    },
+    {
+      "bytes": 11064,
+      "path": "client/resource/object/Mandara1stObjTex/r01_01_stairs_01.dds",
+      "payload": {
+        "bytes": 10240,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "ce14b4d39859592620d2e1337632dd064696b3e05c092b25a39887cefbc66f8a"
+      },
+      "sha256": "8d89d2e6bd27d979da1a1c718824a851233bf8d81762554f60df35d42c8da123"
+    },
+    {
+      "bytes": 11064,
+      "path": "client/resource/object/Mandara1stObjTex/r01_02_basic_01.dds",
+      "payload": {
+        "bytes": 9978,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "b8a3bb725b0709fdea739c1ed34c924f2839de1cb78ed4b70fc8705ea5f1b5c5"
+      },
+      "sha256": "c1cc53fdb1ce02e50a2096db57a4d35bc5f91461e42964147dca3415f50587c7"
+    },
+    {
+      "bytes": 11064,
+      "path": "client/resource/object/Mandara1stObjTex/r01_02_blck_10.dds",
+      "payload": {
+        "bytes": 10676,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "ba924da53b69546931d1c90c712bceb67545c10eb44e916be283ae95fd9e8ba5"
+      },
+      "sha256": "b1b1d76a4804697ba3fc6e378592e14c7505da468ffc4da39f67f2606662a177"
+    },
+    {
+      "bytes": 2888,
+      "path": "client/resource/object/Mandara1stObjTex/r01_03_ss_02.dds",
+      "payload": {
+        "bytes": 2550,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "765df8e1bfcb1c2bd735ffc9e47a30eb5d84f8441c7c16a3638e3932e401fa13"
+      },
+      "sha256": "1be562bedc2c55c55fb1847afb390612a01bf5712fd612034f31d52aefc8a894"
+    },
+    {
+      "bytes": 43832,
+      "path": "client/resource/object/Mandara1stObjTex/r01_man_brahmatree01.dds",
+      "payload": {
+        "bytes": 41292,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "e883d0473453d75e656c9803163a2f028aafc35b46ad4e46a8ea0454cdf354fc"
+      },
+      "sha256": "f63a9d9e9bc08f29619080135b131a36719b3826f5efa49815096009a2c18186"
+    },
+    {
+      "bytes": 174890,
+      "path": "client/resource/object/Mandara1stObjTex/r01_man_brahmatree01_TGA.dds",
+      "payload": {
+        "bytes": 103122,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "b566abf9822ecd4002d446161c97878f05d084322567114e997eab95c3ca2137"
+      },
+      "sha256": "d5d1bfa1c7c92c3835d5e7771fff355fef5b15f90dd10478593d5efdf192ad37"
+    },
+    {
+      "bytes": 43832,
+      "path": "client/resource/object/Mandara1stObjTex/r01_man_brahmatree02.dds",
+      "payload": {
+        "bytes": 40826,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "b94b3fd39cdd3219e67386e4ff5f83eb8ad40ef36d821dbdd5e9dcf16aa79852"
+      },
+      "sha256": "1e5346e4ecd4d7d3b2223723091cbe0b143a8ddc7afd7a9c80d7a3139abe261e"
+    },
+    {
+      "bytes": 174890,
+      "path": "client/resource/object/Mandara1stObjTex/r01_mandarafix02_TGA.dds",
+      "payload": {
+        "bytes": 54202,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "980b31c95a13cfb554bbc0a4a0fcd2dbf16f1f76ba463c8ab2bb03e5c6972754"
+      },
+      "sha256": "093c48c20231bb3dbf16d065c1bbcbd6ff934b5b5b00491304f9946d8ff98ca5"
+    },
+    {
+      "bytes": 349660,
+      "path": "client/resource/object/Mandara1stObjTex/santa_tree_01_TGA.dds",
+      "payload": {
+        "bytes": 136790,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "de68775dc272e22d03b5d10ff3f4950727a59a293d0b1b593047e157d4f24f6f"
+      },
+      "sha256": "17ae225df2b1449e43c9dc3b3ee1f03c20e7c324adfc33cf3ced333db6e4ddbe"
+    },
+    {
+      "bytes": 349660,
+      "path": "client/resource/object/Mandara1stObjTex/santa_tree_02_TGA.dds",
+      "payload": {
+        "bytes": 134347,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "be1ac43d87a231b7cf94b2301f6f9701ba5c3ffc59158617e9a851836cfc89f3"
+      },
+      "sha256": "956dd40dfcdca9cf76ebc7f7c7e345473a56cd24ca06fc893a3f398dd8312260"
+    },
+    {
+      "bytes": 699180,
+      "path": "client/resource/object/Mandara1stObjTex/santa_tree_03_TGA.dds",
+      "payload": {
+        "bytes": 229233,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "1918a422eeddb9dd12dcc31b2323be9ccc3c432e0d900a1f368d571a513e249e"
+      },
+      "sha256": "9242d9f45721c09599834f95c5cd76406801ba1a36d1db2af5879f33ec4d270d"
+    },
+    {
+      "bytes": 699180,
+      "path": "client/resource/object/Mandara1stObjTex/santa_tree_04_TGA.dds",
+      "payload": {
+        "bytes": 233225,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "1c37b27a4ea9ff5ab0595958dda8d0f822c8b74b3f721a8fe74d27a2a2d03e0e"
+      },
+      "sha256": "6c4623e6f0290db1fd2ef6f58ce5f301f4d9ed62691458f139088e20cc08163a"
+    },
+    {
+      "bytes": 514604,
+      "path": "client/resource/object/Mandara1stObjTmb/r01_Env_man_brahmatree.tmb",
+      "payload": {
+        "bytes": 214525,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "9acf32eba99e9e242a5953103033b0b84cfaddf8d04148545c1c7859fc38f47c"
+      },
+      "sha256": "a8f685d6b30b7807fbeb34b70aafa7300c4f43843812371468da4e84f32865eb"
     },
     {
       "bytes": 41704,
@@ -2741,5 +2961,5 @@
     }
   ],
   "schema": 2,
-  "version": 1796072795
+  "version": 1796075175
 }
