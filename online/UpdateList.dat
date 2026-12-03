@@ -2661,8 +2661,52 @@
         "sha256": "3939ff08d45d7860001b7b0e3458d18ee906d225a5286158891d6b6b5d9d515a"
       },
       "sha256": "092758796074beff2a31cc87b493b941f131a18d91e4a47ad44fc95cd5e87c3a"
+    },
+    {
+      "bytes": 26996,
+      "path": "client/resource/object/Item/Mesh/WPN_Womanfighter_BOW.tmb",
+      "payload": {
+        "bytes": 9616,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "d939c408bbed7ad87a24492e36c6f84a10667959a52d87e906aa0c5a0bf9090a"
+      },
+      "sha256": "b583b9f9da111dc1e256b1e97b23188271ad2da3425c6943409c6948b1a18e83"
+    },
+    {
+      "bytes": 20892,
+      "path": "client/resource/object/Item/Mesh/WPN_Womanfighter_SPE.tmb",
+      "payload": {
+        "bytes": 9481,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "3d710b3bd07db68901f149ff08b7af7193dcebf9ce25e9048a52c549b8570ace"
+      },
+      "sha256": "05759682be5f46868191215b1f1a8ffd6add2f42eebd47bdedec5a23e229efb1"
+    },
+    {
+      "bytes": 43832,
+      "path": "client/resource/object/Item/ItemTex/WPN_Bow.dds",
+      "payload": {
+        "bytes": 18823,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "ec717d58231252c0b2efa891f99ccbc104c3e1c569c93fbff4616dc55827bfd0"
+      },
+      "sha256": "4e087b6868489266c56c5c23ca40f18d3647032bb69edce643e26481161a1516"
+    },
+    {
+      "bytes": 43832,
+      "path": "client/resource/object/Item/ItemTex/WPN_Spear.dds",
+      "payload": {
+        "bytes": 21635,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "22c662cd0525e0f69aa48c8162affc440e4df49fd7cf8d5ffbf0c87215c3b914"
+      },
+      "sha256": "9a6ccf754e10b9a4a881b75029ba6554b4dbd7970ad586f93e2a470f89403a44"
     }
   ],
   "schema": 2,
-  "version": 1796293298
+  "version": 1796298367
 }
