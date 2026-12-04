@@ -1,0 +1,7 @@
+Launcher
+- Releases now use Semantic Versioning.
+- Patch notes are shown when checking for updates.
+
+Included fixes
+- Restored the original Womanfighter guard bow and spear.
+- An unavailable guard weapon no longer stops the scene.

@@ -1189,15 +1189,15 @@
       "sha256": "2e9d5bcb36c6fc292dd51aa4136f2a53d43bce00ad58029ca26bdd799ba50f3d"
     },
     {
-      "bytes": 1180160,
+      "bytes": 1232384,
       "path": "client/runtime/bootstrap/Update.exe",
       "payload": {
-        "bytes": 749000,
+        "bytes": 777762,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "d86203c6e1d2057af78e916b0c217b7e0a81d3e05c3ebf6b6c68a9827c648931"
+        "sha256": "4224fec816afb5601abed122efaafcf43881caf2b242d03171827430d7141e78"
       },
-      "sha256": "8c7d7dff8228ddfd125410afcf9e6f4ff2dea6b36c42b93b986e918cb33d7273"
+      "sha256": "ea995f363644116ff69e8b6e50958c7331c0c39c5d5c0f1c41430f8471e2c3ec"
     },
     {
       "bytes": 2784,
@@ -2465,6 +2465,7 @@
       "sha256": "8e2e17e4ff3fccc022faccf1110d507708d71cb504ad4ffa5d8ab6de49b5595f"
     }
   ],
+  "release_version": "0.1.0",
   "schema": 2,
-  "version": 1796333548
+  "version": 1796370136
 }

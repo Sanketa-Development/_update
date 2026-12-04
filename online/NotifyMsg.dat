@@ -1,3 +1,7 @@
-TANTRA
+Launcher
+- Releases now use Semantic Versioning.
+- Patch notes are shown when checking for updates.
 
-Restored the Womanfighter guard weapon assets. The guard now stays visible if an equipped weapon asset is missing.
+Included fixes
+- Restored the original Womanfighter guard bow and spear.
+- An unavailable guard weapon no longer stops the scene.
