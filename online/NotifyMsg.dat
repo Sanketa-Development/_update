@@ -1,4 +1,3 @@
-Text editing
-- The blinking cursor follows the typing position in login, character names and chat.
-- Left and Right move one character. Home and End jump to either end.
-- Backspace and Delete edit around the cursor.
+Quest journal
+- Scenario quests now use public SQ numbers across all three chapters.
+- Class-change quests now use public CQ numbers.

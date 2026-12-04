@@ -2234,15 +2234,15 @@
       "sha256": "472d56a95c1fb97a52f8a1092a60bff07c8529a33dab8583ce013151a7879c80"
     },
     {
-      "bytes": 5357273,
+      "bytes": 5357955,
       "path": "client/system/Quest.zigg",
       "payload": {
-        "bytes": 744793,
+        "bytes": 744750,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "a6efb24232a1e61b4f59368ea847bed3a423ae92f0a959e59487471deec9f85a"
+        "sha256": "864a663d08bc8462aa77649e3d2b8b2b44191377f47747a16d640a991c593e75"
       },
-      "sha256": "c5f77de50dc8d0c673e4849140b4ec07cf042abe29231f65e2f04799f7b78169"
+      "sha256": "89716557703ebba521b1b1c3cfd07628ad3f16b8e45cacfb6f31b4377b714297"
     },
     {
       "bytes": 1293680,
@@ -2311,15 +2311,15 @@
       "sha256": "9a6ccf754e10b9a4a881b75029ba6554b4dbd7970ad586f93e2a470f89403a44"
     },
     {
-      "bytes": 12119040,
+      "bytes": 12120576,
       "path": "client/Sanketa.exe",
       "payload": {
-        "bytes": 6247956,
+        "bytes": 6248553,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "35a2cd4e0aed787ec6004fa17f98febda3730d6fa240f1ed745ed21145bb8d06"
+        "sha256": "8067467929384bc1fa0d031b8ea331857a4891bed61b37fb1b62ab62b3ae2aae"
       },
-      "sha256": "f4c8dda88e8841967e346dfab386d64c49793e5a04863ac8fcf46e7640195b28"
+      "sha256": "e22d662ded8c83bae24c59f0173de2829d4185b8c7f5f1adb81c5ccff3d49bd7"
     },
     {
       "bytes": 5520384,
@@ -2465,7 +2465,7 @@
       "sha256": "8e2e17e4ff3fccc022faccf1110d507708d71cb504ad4ffa5d8ab6de49b5595f"
     }
   ],
-  "release_version": "0.1.1",
+  "release_version": "0.1.2",
   "schema": 2,
-  "version": 1796373573
+  "version": 1796380472
 }
