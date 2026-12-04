@@ -1,7 +1,0 @@
-Client fixes
-- Restored eight missing premium item icons.
-- Party, Trade, and Duel now use their own targeting cursors.
-- Defeated monsters remain visible before dissolving.
-
-Requires the matching server update
-- Portal, premium item, character rename, and area-skill fixes.
