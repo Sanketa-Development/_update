@@ -1,3 +1,5 @@
 Quest journal
-- Scenario quests now use public SQ numbers across all three chapters.
-- Class-change quests now use public CQ numbers.
+- Tutorial, scenario and class quests show their public code before the title.
+
+Apvas
+- Increase a Level shows the current and required levels. After levelling up, it tells you to return to Apvas.
