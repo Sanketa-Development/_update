@@ -1,5 +1,7 @@
-Quests
-- The Quest Tracker now uses the in-game HUD. Use Show Quest Tracker in the Quest Log (U) to control visibility. Click a tracked quest title to open its journal entry.
+Client fixes
+- Restored eight missing premium item icons.
+- Party, Trade, and Duel now use their own targeting cursors.
+- Defeated monsters remain visible before dissolving.
 
-Performance
-- The expanded performance panel shows live gameplay download and upload rates and total data used during the session.
+Requires the matching server update
+- Portal, premium item, character rename, and area-skill fixes.

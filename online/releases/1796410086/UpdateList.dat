@@ -23,6 +23,17 @@
       "sha256": "abd3418a7a94d96e43a03f26644cff63da698634a6d429bcfddd782d12d1fb4f"
     },
     {
+      "bytes": 12175872,
+      "path": "client/Sanketa.exe",
+      "payload": {
+        "bytes": 6269998,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "22ae26ae9e65f6258131e338c30f19658769b5f888a53f3d09fcbdea1d90eabf"
+      },
+      "sha256": "b784e70158ef48814d205b0f1806deb25719847d58e4af242aaf31c635adc790"
+    },
+    {
       "bytes": 238592,
       "path": "client/SanketaCrashReporter.exe",
       "payload": {
@@ -166,15 +177,15 @@
       "sha256": "493515412e665ecfffcddcb77f7d906a5baab8fc4b774b7e2038811aa3ed4889"
     },
     {
-      "bytes": 17858058,
+      "bytes": 17883722,
       "path": "client/resource/UI/UI.zigg",
       "payload": {
-        "bytes": 5797337,
+        "bytes": 5822175,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "b9ea8706be421db80bc800f03d1423c7d50b130ee301012b04a9166ee6403dd0"
+        "sha256": "c7dc073e2f3692757f299fc9bd1f36c122fb8019a92505a56f7e87a89a70b389"
       },
-      "sha256": "9a766ae5f6405cb2f25a3bdf8c8946ed319e5ed154aa71edf340c880a1b7c6a8"
+      "sha256": "ab0e083a30dac9952fdeef81c28f58ceffa6c25200496f71152b70c138344f25"
     },
     {
       "bytes": 543,
@@ -826,6 +837,28 @@
       "sha256": "a669d3e01a99d22e6068cde37ca32563ef3e59b8e3e1472b320442d39e327943"
     },
     {
+      "bytes": 43832,
+      "path": "client/resource/object/Item/ItemTex/WPN_Bow.dds",
+      "payload": {
+        "bytes": 18823,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "ec717d58231252c0b2efa891f99ccbc104c3e1c569c93fbff4616dc55827bfd0"
+      },
+      "sha256": "4e087b6868489266c56c5c23ca40f18d3647032bb69edce643e26481161a1516"
+    },
+    {
+      "bytes": 43832,
+      "path": "client/resource/object/Item/ItemTex/WPN_Spear.dds",
+      "payload": {
+        "bytes": 21635,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "22c662cd0525e0f69aa48c8162affc440e4df49fd7cf8d5ffbf0c87215c3b914"
+      },
+      "sha256": "9a6ccf754e10b9a4a881b75029ba6554b4dbd7970ad586f93e2a470f89403a44"
+    },
+    {
       "bytes": 13460,
       "path": "client/resource/object/Item/Mesh/ITEM_Hat_01.tmb",
       "payload": {
@@ -857,6 +890,28 @@
         "sha256": "dfc6bb2b69860eb87ea2add2549c7929e753ced5d46b48d1594a827d25120871"
       },
       "sha256": "654ea5a19dd18f1db26e0cb3ac6c8d7b07b27b653d469ac5b09dd077824cb960"
+    },
+    {
+      "bytes": 26996,
+      "path": "client/resource/object/Item/Mesh/WPN_Womanfighter_BOW.tmb",
+      "payload": {
+        "bytes": 9616,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "d939c408bbed7ad87a24492e36c6f84a10667959a52d87e906aa0c5a0bf9090a"
+      },
+      "sha256": "b583b9f9da111dc1e256b1e97b23188271ad2da3425c6943409c6948b1a18e83"
+    },
+    {
+      "bytes": 20892,
+      "path": "client/resource/object/Item/Mesh/WPN_Womanfighter_SPE.tmb",
+      "payload": {
+        "bytes": 9481,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "3d710b3bd07db68901f149ff08b7af7193dcebf9ce25e9048a52c549b8570ace"
+      },
+      "sha256": "05759682be5f46868191215b1f1a8ffd6add2f42eebd47bdedec5a23e229efb1"
     },
     {
       "bytes": 87516,
@@ -1585,6 +1640,28 @@
       "sha256": "76e662de2d27c2c0343e7ca09604318a0b80539b42a36e782299c86aa40b2b6d"
     },
     {
+      "bytes": 23642,
+      "path": "client/runtime/shaders/graphics/fs_water.bin",
+      "payload": {
+        "bytes": 5834,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "87a6ee8075318e545357c14d02937128dba91c6122bc67d77637087887ea3762"
+      },
+      "sha256": "5da686ad775837c439be2e69b3d154f96604998a7dc47fe8973ecdcb46d86059"
+    },
+    {
+      "bytes": 2484,
+      "path": "client/runtime/shaders/graphics/fs_water_ripple.bin",
+      "payload": {
+        "bytes": 1150,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "4f832ec39b87c2a22c13001ff5da9a5046a3df8438ba5518262d1fa333f28cf3"
+      },
+      "sha256": "2ca67ae83d4c8717dfe1e78eb729c75d200ad66b52f3501c623b99aa6fa883a7"
+    },
+    {
       "bytes": 16250,
       "path": "client/runtime/shaders/graphics/opengl/fs_genesis_sky.bin",
       "payload": {
@@ -1627,6 +1704,39 @@
         "sha256": "633d185e6c05621dd88617076268013c8de1179c69b4fd7d03ede08eacdd1c1e"
       },
       "sha256": "b35f195e502951626d9bd902369dc5301531242265169e464b71cd3ed7555f35"
+    },
+    {
+      "bytes": 16227,
+      "path": "client/runtime/shaders/graphics/opengl/fs_water.bin",
+      "payload": {
+        "bytes": 5128,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "531973a0be4b046acf50ab34efa0fa8844fde8a08cf690564ffea810cee0eb20"
+      },
+      "sha256": "f3f6efe4db946701567822a76428e8b463019a78f41766dbe576c78f0a3621ae"
+    },
+    {
+      "bytes": 1368,
+      "path": "client/runtime/shaders/graphics/opengl/fs_water_ripple.bin",
+      "payload": {
+        "bytes": 917,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "f0bba5ad1643631c68254de3ef0c8f3c6b5caba84688429e3754d92674e74d19"
+      },
+      "sha256": "a40f9980c367dbcf73268d8a2af1233f6c19eb142eedeb033a0b8e6bcf9dc247"
+    },
+    {
+      "bytes": 66,
+      "path": "client/runtime/shaders/graphics/opengl/shader-cache.key",
+      "payload": {
+        "bytes": 178,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "ac35833b9c704530940380f2a1d83a93345be181ee952f9419f60c6481e8189a"
+      },
+      "sha256": "8e2e17e4ff3fccc022faccf1110d507708d71cb504ad4ffa5d8ab6de49b5595f"
     },
     {
       "bytes": 3294,
@@ -1739,6 +1849,28 @@
       "sha256": "039b7f590d5774dde8d197acc183101fb13d316f0b3a13d86049785e0fd36f45"
     },
     {
+      "bytes": 223,
+      "path": "client/runtime/shaders/graphics/opengl/vs_water_ripple.bin",
+      "payload": {
+        "bytes": 335,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "4f9b74b48472a8ad8fc706b994a4712b3cb6d0d003d836a1de32c6c2ddc9df9f"
+      },
+      "sha256": "5e1033b635a29a467f1dbb4f4a95573ec3c28282cf0b268baaf0e75eac9ba1c3"
+    },
+    {
+      "bytes": 66,
+      "path": "client/runtime/shaders/graphics/shader-cache.key",
+      "payload": {
+        "bytes": 178,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "347ca379d5a935a8307597e2dab12aad7b1a09e0599b7af0562951a73a73500e"
+      },
+      "sha256": "f64de4a17513c8571ccf03d7a773f7da41dc212c287d769f273c1ec7c594bc0c"
+    },
+    {
       "bytes": 6892,
       "path": "client/runtime/shaders/graphics/vs_crowd_instanced.bin",
       "payload": {
@@ -1849,6 +1981,17 @@
       "sha256": "133e6b4a4e6cdf891d1eb5e8e5de0d731e61928a08b887c2656444fe1424b917"
     },
     {
+      "bytes": 434,
+      "path": "client/runtime/shaders/graphics/vs_water_ripple.bin",
+      "payload": {
+        "bytes": 546,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "7b4ae9775cafe90777d770db227e2353bba785f4bf58da5c6afdb86c847c8bc3"
+      },
+      "sha256": "a86e147d53bcb7b1b4ecf875984e445ccc4ad610612bca25edb42deb397325af"
+    },
+    {
       "bytes": 18874,
       "path": "client/runtime/shaders/graphics/vulkan/fs_genesis_sky.bin",
       "payload": {
@@ -1891,6 +2034,39 @@
         "sha256": "2eca9c8ac03fe6490aba6c28b754dd8dd21c1aec19fc1d4c95a9a3afce314a14"
       },
       "sha256": "8623acfd6510a8fa7801141d03dd6a81ea0167d078a2d3bdcef64152f8a72de2"
+    },
+    {
+      "bytes": 23238,
+      "path": "client/runtime/shaders/graphics/vulkan/fs_water.bin",
+      "payload": {
+        "bytes": 8625,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "55a552e9cb8598b13d812d0bfac80c64007cf324bbbe54115196ea636814fe20"
+      },
+      "sha256": "b4c454afb9ad04cbf5fd0d6e803360c95c274e8aebc80768e7aa9cd9b899a274"
+    },
+    {
+      "bytes": 2820,
+      "path": "client/runtime/shaders/graphics/vulkan/fs_water_ripple.bin",
+      "payload": {
+        "bytes": 1490,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "7240232b973e2a400d3ee1a55a9e97c0cb0806d8b236286b187a6ef1897296ec"
+      },
+      "sha256": "74738a93ff7081ccb9353386868c2b1702072d19c6a40bd4de8ea5128796997a"
+    },
+    {
+      "bytes": 66,
+      "path": "client/runtime/shaders/graphics/vulkan/shader-cache.key",
+      "payload": {
+        "bytes": 178,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "0980f539bfbeff0ae2712325371547f867cff13fb7f9922372df74c1218b2140"
+      },
+      "sha256": "e674d20bf52a0c6a8a042e2dfe12d6ad4d84c1248d7636abed18218a6bc9503c"
     },
     {
       "bytes": 6514,
@@ -2001,6 +2177,28 @@
         "sha256": "1b89e00b965abb3df9afbbc03511b8526274913feb0521aa314ae2163e9a95d9"
       },
       "sha256": "e1dfe55d782814c1ce0599e9a929149b8f29b28c1e3f43226f8ea15f2c33ddf5"
+    },
+    {
+      "bytes": 750,
+      "path": "client/runtime/shaders/graphics/vulkan/vs_water_ripple.bin",
+      "payload": {
+        "bytes": 693,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "adb731dbb0a56a1a6fd5113201836ac78c814f5a6454efff8bdd9c608006a710"
+      },
+      "sha256": "41aec7dbeccf709548dd2afbc15a3264ef668662faf9743df0650a08acfbcfb5"
+    },
+    {
+      "bytes": 5520384,
+      "path": "client/runtime/splash.exe",
+      "payload": {
+        "bytes": 2734624,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "bc6feae712e2632e0cceb74198de0a23628fe5bf25cb8a2276e50548949b06fd"
+      },
+      "sha256": "5b36cffab32c2820cbb7a667ea08e583d11700643819b655ec6f3afbe6556134"
     },
     {
       "bytes": 2391316,
@@ -2265,207 +2463,9 @@
         "sha256": "85c6567b17fce6cbb1ab8f5709710955ec09a1fbb3d488b783f569d4d0940c15"
       },
       "sha256": "092758796074beff2a31cc87b493b941f131a18d91e4a47ad44fc95cd5e87c3a"
-    },
-    {
-      "bytes": 26996,
-      "path": "client/resource/object/Item/Mesh/WPN_Womanfighter_BOW.tmb",
-      "payload": {
-        "bytes": 9616,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "d939c408bbed7ad87a24492e36c6f84a10667959a52d87e906aa0c5a0bf9090a"
-      },
-      "sha256": "b583b9f9da111dc1e256b1e97b23188271ad2da3425c6943409c6948b1a18e83"
-    },
-    {
-      "bytes": 20892,
-      "path": "client/resource/object/Item/Mesh/WPN_Womanfighter_SPE.tmb",
-      "payload": {
-        "bytes": 9481,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "3d710b3bd07db68901f149ff08b7af7193dcebf9ce25e9048a52c549b8570ace"
-      },
-      "sha256": "05759682be5f46868191215b1f1a8ffd6add2f42eebd47bdedec5a23e229efb1"
-    },
-    {
-      "bytes": 43832,
-      "path": "client/resource/object/Item/ItemTex/WPN_Bow.dds",
-      "payload": {
-        "bytes": 18823,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "ec717d58231252c0b2efa891f99ccbc104c3e1c569c93fbff4616dc55827bfd0"
-      },
-      "sha256": "4e087b6868489266c56c5c23ca40f18d3647032bb69edce643e26481161a1516"
-    },
-    {
-      "bytes": 43832,
-      "path": "client/resource/object/Item/ItemTex/WPN_Spear.dds",
-      "payload": {
-        "bytes": 21635,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "22c662cd0525e0f69aa48c8162affc440e4df49fd7cf8d5ffbf0c87215c3b914"
-      },
-      "sha256": "9a6ccf754e10b9a4a881b75029ba6554b4dbd7970ad586f93e2a470f89403a44"
-    },
-    {
-      "bytes": 12134400,
-      "path": "client/Sanketa.exe",
-      "payload": {
-        "bytes": 6257947,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "db37e0a994df7c80934d50923ccdf4093d4cb6bd4110f458e0dfceccf68956ea"
-      },
-      "sha256": "49638938c571ba616458987237a54c13d36e968979431d30a0b8d844ce47718c"
-    },
-    {
-      "bytes": 5520384,
-      "path": "client/runtime/splash.exe",
-      "payload": {
-        "bytes": 2734624,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "bc6feae712e2632e0cceb74198de0a23628fe5bf25cb8a2276e50548949b06fd"
-      },
-      "sha256": "5b36cffab32c2820cbb7a667ea08e583d11700643819b655ec6f3afbe6556134"
-    },
-    {
-      "bytes": 23642,
-      "path": "client/runtime/shaders/graphics/fs_water.bin",
-      "payload": {
-        "bytes": 5834,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "87a6ee8075318e545357c14d02937128dba91c6122bc67d77637087887ea3762"
-      },
-      "sha256": "5da686ad775837c439be2e69b3d154f96604998a7dc47fe8973ecdcb46d86059"
-    },
-    {
-      "bytes": 434,
-      "path": "client/runtime/shaders/graphics/vs_water_ripple.bin",
-      "payload": {
-        "bytes": 546,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "7b4ae9775cafe90777d770db227e2353bba785f4bf58da5c6afdb86c847c8bc3"
-      },
-      "sha256": "a86e147d53bcb7b1b4ecf875984e445ccc4ad610612bca25edb42deb397325af"
-    },
-    {
-      "bytes": 2484,
-      "path": "client/runtime/shaders/graphics/fs_water_ripple.bin",
-      "payload": {
-        "bytes": 1150,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "4f832ec39b87c2a22c13001ff5da9a5046a3df8438ba5518262d1fa333f28cf3"
-      },
-      "sha256": "2ca67ae83d4c8717dfe1e78eb729c75d200ad66b52f3501c623b99aa6fa883a7"
-    },
-    {
-      "bytes": 66,
-      "path": "client/runtime/shaders/graphics/shader-cache.key",
-      "payload": {
-        "bytes": 178,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "347ca379d5a935a8307597e2dab12aad7b1a09e0599b7af0562951a73a73500e"
-      },
-      "sha256": "f64de4a17513c8571ccf03d7a773f7da41dc212c287d769f273c1ec7c594bc0c"
-    },
-    {
-      "bytes": 23238,
-      "path": "client/runtime/shaders/graphics/vulkan/fs_water.bin",
-      "payload": {
-        "bytes": 8625,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "55a552e9cb8598b13d812d0bfac80c64007cf324bbbe54115196ea636814fe20"
-      },
-      "sha256": "b4c454afb9ad04cbf5fd0d6e803360c95c274e8aebc80768e7aa9cd9b899a274"
-    },
-    {
-      "bytes": 750,
-      "path": "client/runtime/shaders/graphics/vulkan/vs_water_ripple.bin",
-      "payload": {
-        "bytes": 693,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "adb731dbb0a56a1a6fd5113201836ac78c814f5a6454efff8bdd9c608006a710"
-      },
-      "sha256": "41aec7dbeccf709548dd2afbc15a3264ef668662faf9743df0650a08acfbcfb5"
-    },
-    {
-      "bytes": 2820,
-      "path": "client/runtime/shaders/graphics/vulkan/fs_water_ripple.bin",
-      "payload": {
-        "bytes": 1490,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "7240232b973e2a400d3ee1a55a9e97c0cb0806d8b236286b187a6ef1897296ec"
-      },
-      "sha256": "74738a93ff7081ccb9353386868c2b1702072d19c6a40bd4de8ea5128796997a"
-    },
-    {
-      "bytes": 66,
-      "path": "client/runtime/shaders/graphics/vulkan/shader-cache.key",
-      "payload": {
-        "bytes": 178,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "0980f539bfbeff0ae2712325371547f867cff13fb7f9922372df74c1218b2140"
-      },
-      "sha256": "e674d20bf52a0c6a8a042e2dfe12d6ad4d84c1248d7636abed18218a6bc9503c"
-    },
-    {
-      "bytes": 16227,
-      "path": "client/runtime/shaders/graphics/opengl/fs_water.bin",
-      "payload": {
-        "bytes": 5128,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "531973a0be4b046acf50ab34efa0fa8844fde8a08cf690564ffea810cee0eb20"
-      },
-      "sha256": "f3f6efe4db946701567822a76428e8b463019a78f41766dbe576c78f0a3621ae"
-    },
-    {
-      "bytes": 223,
-      "path": "client/runtime/shaders/graphics/opengl/vs_water_ripple.bin",
-      "payload": {
-        "bytes": 335,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "4f9b74b48472a8ad8fc706b994a4712b3cb6d0d003d836a1de32c6c2ddc9df9f"
-      },
-      "sha256": "5e1033b635a29a467f1dbb4f4a95573ec3c28282cf0b268baaf0e75eac9ba1c3"
-    },
-    {
-      "bytes": 1368,
-      "path": "client/runtime/shaders/graphics/opengl/fs_water_ripple.bin",
-      "payload": {
-        "bytes": 917,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "f0bba5ad1643631c68254de3ef0c8f3c6b5caba84688429e3754d92674e74d19"
-      },
-      "sha256": "a40f9980c367dbcf73268d8a2af1233f6c19eb142eedeb033a0b8e6bcf9dc247"
-    },
-    {
-      "bytes": 66,
-      "path": "client/runtime/shaders/graphics/opengl/shader-cache.key",
-      "payload": {
-        "bytes": 178,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "ac35833b9c704530940380f2a1d83a93345be181ee952f9419f60c6481e8189a"
-      },
-      "sha256": "8e2e17e4ff3fccc022faccf1110d507708d71cb504ad4ffa5d8ab6de49b5595f"
     }
   ],
-  "release_version": "0.1.6",
+  "release_version": "0.1.7",
   "schema": 2,
-  "version": 1796393589
+  "version": 1796410086
 }
