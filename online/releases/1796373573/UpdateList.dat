@@ -2311,15 +2311,15 @@
       "sha256": "9a6ccf754e10b9a4a881b75029ba6554b4dbd7970ad586f93e2a470f89403a44"
     },
     {
-      "bytes": 12107264,
+      "bytes": 12119040,
       "path": "client/Sanketa.exe",
       "payload": {
-        "bytes": 6238046,
+        "bytes": 6247956,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "61e981f6f473a791818a23aa804eb75d7ee79b0a8025190fa84a769ae7a1d8cc"
+        "sha256": "35a2cd4e0aed787ec6004fa17f98febda3730d6fa240f1ed745ed21145bb8d06"
       },
-      "sha256": "efffb0d8387bd8017fc3d1e3ef14d09feb876d9b941a7ed21cb2aa36baae735a"
+      "sha256": "f4c8dda88e8841967e346dfab386d64c49793e5a04863ac8fcf46e7640195b28"
     },
     {
       "bytes": 5520384,
@@ -2465,7 +2465,7 @@
       "sha256": "8e2e17e4ff3fccc022faccf1110d507708d71cb504ad4ffa5d8ab6de49b5595f"
     }
   ],
-  "release_version": "0.1.0",
+  "release_version": "0.1.1",
   "schema": 2,
-  "version": 1796370136
+  "version": 1796373573
 }
