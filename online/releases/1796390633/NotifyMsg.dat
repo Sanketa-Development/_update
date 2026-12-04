@@ -1,0 +1,6 @@
+Quests
+- Quest numbers are gold in the journal and tracker.
+- The tracker shows active quests, current objectives, and progress.
+
+Performance
+- The compact panel starts in the upper right with FPS, RTT, and Loss. Select Expand to see the full panel.
