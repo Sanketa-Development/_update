@@ -1,3 +1,3 @@
 Client
 
-- The signed connection profile is now stored as system/ZFNetCode.zigg.
+- Simplified the standalone beta runtime package.
