@@ -16,7 +16,9 @@ Online uses Patcher.dat; offline uses PatcherOffline.dat. Signed setup files are
 under each feed's bootstrap folder. Game/updater EXEs are distributed with the
 client; no raw EXEs, source, keys, accounts or saves belong in this repository.
 
-The default player sources are:
+The default online player source is `https://kathana.ph/patch/online/`.
+Existing installations can migrate with the signed `bootstrap/Patcher.dat`.
+The original GitHub raw URLs remain available for existing configurations.
 
 - https://raw.githubusercontent.com/Sanketa-Development/_update/main/online
 - https://raw.githubusercontent.com/Sanketa-Development/_update/main/offline
