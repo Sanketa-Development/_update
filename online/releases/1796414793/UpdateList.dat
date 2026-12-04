@@ -23,15 +23,15 @@
       "sha256": "abd3418a7a94d96e43a03f26644cff63da698634a6d429bcfddd782d12d1fb4f"
     },
     {
-      "bytes": 12175872,
+      "bytes": 12177920,
       "path": "client/Sanketa.exe",
       "payload": {
-        "bytes": 6269998,
+        "bytes": 6270928,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "22ae26ae9e65f6258131e338c30f19658769b5f888a53f3d09fcbdea1d90eabf"
+        "sha256": "104e3a6f17dbde201cef3c14d67806609e92b42e971db7e522c6a2a118b33d10"
       },
-      "sha256": "b784e70158ef48814d205b0f1806deb25719847d58e4af242aaf31c635adc790"
+      "sha256": "1fc4601a5183273564e051fde7d45cb57c4e9c0725c62a49bdfbdd88a58567e8"
     },
     {
       "bytes": 238592,
@@ -2223,17 +2223,6 @@
       "sha256": "8667c406b8a644407245e89e4cfb62b621f74879af11ae724f70a8f0a7b2d044"
     },
     {
-      "bytes": 36322,
-      "path": "client/serverlist.bin",
-      "payload": {
-        "bytes": 2116,
-        "format": "sanketa-seal-v2",
-        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "5310f5e88f7322529bf7e29ee04e2e49e8f8bed63e8ad1df446c6cb6b8528202"
-      },
-      "sha256": "9fd98ef22268d77a460561a613897d60d9db6480db6b5ca6fbe981a53a39409d"
-    },
-    {
       "bytes": 39302,
       "path": "client/system/AnakaKrumaObj.zigg",
       "payload": {
@@ -2463,9 +2452,20 @@
         "sha256": "85c6567b17fce6cbb1ab8f5709710955ec09a1fbb3d488b783f569d4d0940c15"
       },
       "sha256": "092758796074beff2a31cc87b493b941f131a18d91e4a47ad44fc95cd5e87c3a"
+    },
+    {
+      "bytes": 36358,
+      "path": "client/system/ZFNetCode.zigg",
+      "payload": {
+        "bytes": 36470,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "003817fce370d9508519695b5c669be755539cb03bbab9932ed77730b8845f1d"
+      },
+      "sha256": "d7b86245e92ed8095cf636ec23bf5dee4aa2f6f3465491f971403ba067f7a144"
     }
   ],
-  "release_version": "0.1.8",
+  "release_version": "0.1.9",
   "schema": 2,
-  "version": 1796412746
+  "version": 1796414793
 }
