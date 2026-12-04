@@ -1,0 +1,5 @@
+Quests
+- The Quest Tracker now uses the in-game HUD. Use Show Quest Tracker in the Quest Log (U) to control visibility. Click a tracked quest title to open its journal entry.
+
+Performance
+- The expanded performance panel shows live gameplay download and upload rates and total data used during the session.
