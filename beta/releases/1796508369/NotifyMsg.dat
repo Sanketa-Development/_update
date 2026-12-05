@@ -1,0 +1,9 @@
+Sanketa Beta 0.1.16-beta.5
+
+Heads-up display
+Restored the Sanketa reference art and control placement for Status, Inventory, Vitals, Skill, Chat and the horizontal quickbar.
+Prana progress now appears in the third bar of Vitals.
+
+Settings
+Restored the Options frame and button artwork in Advanced Video. The Basic tab shows End Game, Character Select and Help.
+The Premium menu icon is visible again. The compass clears Vitals when the two overlap.

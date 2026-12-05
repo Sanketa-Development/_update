@@ -1,11 +1,9 @@
-Sanketa Beta 0.1.16-beta.4
+Sanketa Beta 0.1.16-beta.5
 
-Dialogs
-Restored the Sanketa frames and layout for Refinery, Command, Directory, Guild, Shortcut Help and both maps.
-The quest journal now has Beginner, Scenario and Task tabs.
+Heads-up display
+Restored the Sanketa reference art and control placement for Status, Inventory, Vitals, Skill, Chat and the horizontal quickbar.
+Prana progress now appears in the third bar of Vitals.
 
-Layers
-Map markers stay within the map frame. Confirmations and warnings stay above ordinary dialogs.
-
-Character selection
-Character details are aligned with their authored rows.
+Settings
+Restored the Options frame and button artwork in Advanced Video. The Basic tab shows End Game, Character Select and Help.
+The Premium menu icon is visible again. The compass clears Vitals when the two overlap.
