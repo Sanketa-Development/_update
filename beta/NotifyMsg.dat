@@ -1,4 +1,4 @@
-Sanketa Beta 0.1.16-beta.2
+Sanketa Beta 0.1.16-beta.3
 
-Startup
-The login screen opens when the game server is unavailable and shows the connection error.
+World entry
+Fixed GPU texture exhaustion while creating the Sanketa HUD.
