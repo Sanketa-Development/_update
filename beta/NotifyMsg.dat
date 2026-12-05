@@ -1,7 +1,4 @@
-Sanketa Beta 0.1.16-beta.1
+Sanketa Beta 0.1.16-beta.2
 
-UI
-Sanketa is now the beta's only interface.
-
-Launcher
-Use File Check to repair installed files. Select Start Game when ready.
+Startup
+The login screen opens when the game server is unavailable and shows the connection error.
