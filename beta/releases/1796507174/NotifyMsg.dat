@@ -1,0 +1,11 @@
+Sanketa Beta 0.1.16-beta.4
+
+Dialogs
+Restored the Sanketa frames and layout for Refinery, Command, Directory, Guild, Shortcut Help and both maps.
+The quest journal now has Beginner, Scenario and Task tabs.
+
+Layers
+Map markers stay within the map frame. Confirmations and warnings stay above ordinary dialogs.
+
+Character selection
+Character details are aligned with their authored rows.
