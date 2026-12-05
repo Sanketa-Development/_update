@@ -1,0 +1,4 @@
+Sanketa Beta 0.1.16-beta.3
+
+World entry
+Fixed GPU texture exhaustion while creating the Sanketa HUD.
