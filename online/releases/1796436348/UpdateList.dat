@@ -1,15 +1,15 @@
 {
   "files": [
     {
-      "bytes": 12622848,
+      "bytes": 12626944,
       "path": "client/ZFLauncher.exe",
       "payload": {
-        "bytes": 6520749,
+        "bytes": 6523158,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "71cefdff186164f0eba8d01dec4a57c1b71c79d7577db0ba34c21102dd22b4eb"
+        "sha256": "12a840ab57ae22f574e3a6b47a1db7db8bf0433313dc6fec4618e78c8991e861"
       },
-      "sha256": "72f8fac02d705fab83b13b52cf93883410db3894e516d49750307020168c8416"
+      "sha256": "fc2d9eb072f032a2b782f5507fe3f321fd4b7e3ccfcc1eba9c50bb5f9f154544"
     },
     {
       "bytes": 27846,
@@ -2212,15 +2212,15 @@
       "sha256": "e136bb8c5bb503a329f9bc648a115e7562b2383a737128853baea82e57d1553f"
     },
     {
-      "bytes": 1293680,
+      "bytes": 1293956,
       "path": "client/system/TantraParam.tpa",
       "payload": {
-        "bytes": 155953,
+        "bytes": 156019,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "78d068bc3f794b3944982fda20d30165e25aba0cca5202089072cffa5f8087f2"
+        "sha256": "5e62058d9c5814d6d6f06d3646a37e137160ba55784cd75feb16c76357558346"
       },
-      "sha256": "9d7650c80760aa01da7ff533ae32d60fa06dfcd51907cc31b21623c44e60a4d6"
+      "sha256": "6eef4d433a21c4b89971021599d41ec05107ef1017834eefae36578f469f9e9a"
     },
     {
       "bytes": 56402,
@@ -2245,18 +2245,18 @@
       "sha256": "d7b86245e92ed8095cf636ec23bf5dee4aa2f6f3465491f971403ba067f7a144"
     },
     {
-      "bytes": 12622848,
+      "bytes": 12626944,
       "path": "client/Sanketa.exe",
       "payload": {
-        "bytes": 6520749,
+        "bytes": 6523158,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "71cefdff186164f0eba8d01dec4a57c1b71c79d7577db0ba34c21102dd22b4eb"
+        "sha256": "12a840ab57ae22f574e3a6b47a1db7db8bf0433313dc6fec4618e78c8991e861"
       },
-      "sha256": "72f8fac02d705fab83b13b52cf93883410db3894e516d49750307020168c8416"
+      "sha256": "fc2d9eb072f032a2b782f5507fe3f321fd4b7e3ccfcc1eba9c50bb5f9f154544"
     }
   ],
-  "release_version": "0.1.13",
+  "release_version": "0.1.14",
   "schema": 2,
-  "version": 1796432000
+  "version": 1796436348
 }
