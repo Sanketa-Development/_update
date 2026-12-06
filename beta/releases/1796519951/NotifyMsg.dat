@@ -1,0 +1,6 @@
+Sanketa Beta 0.1.16-beta.7
+
+Interface
+- Restored the Inventory, Options, Commands and expand icons on the compact menu.
+- Matched quickbar clicks to the authored slot positions.
+- Centred target names and restored the visible health fill for targets with HP data.
