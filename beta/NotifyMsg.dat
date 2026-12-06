@@ -1,10 +1,4 @@
-Sanketa Beta 0.1.16-beta.10
+Sanketa Beta 0.1.16-beta.11
 
 Intro
-Acknowledge the K2 notice to open Login.
-
-Server selection
-Configured worlds expand into their channel rows. Choose a channel to enable OK. The client uses that choice after selecting a character.
-
-HUD
-The quickbar uses the vertical layout, with additional rows displayed alongside it. Target health shows a percentage.
+Centred login fields and restored the login prompt and version display. Server and character selection now use the K2 text styles.
