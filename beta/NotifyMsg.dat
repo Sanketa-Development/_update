@@ -1,5 +1,10 @@
-Sanketa Beta 0.1.16-beta.8
+Sanketa Beta 0.1.16-beta.10
 
-Interface
-- Intro artwork is distributed from resource/UI/INTROUI.
-- File Check keeps the layout generated from IntroUIInfo.sys and no longer downloads duplicate intro folders.
+Intro
+Acknowledge the K2 notice to open Login.
+
+Server selection
+Configured worlds expand into their channel rows. Choose a channel to enable OK. The client uses that choice after selecting a character.
+
+HUD
+The quickbar uses the vertical layout, with additional rows displayed alongside it. Target health shows a percentage.
