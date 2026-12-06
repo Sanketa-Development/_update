@@ -1,5 +1,6 @@
-Sanketa Beta 0.1.16-beta.6
+Sanketa Beta 0.1.16-beta.7
 
-Login
-- The blinking underline now stays visible in the focused field and follows the insertion point.
-- ID and password text stay inside their boxes. Long input scrolls within the field.
+Interface
+- Restored the Inventory, Options, Commands and expand icons on the compact menu.
+- Matched quickbar clicks to the authored slot positions.
+- Centred target names and restored the visible health fill for targets with HP data.
