@@ -1,0 +1,5 @@
+Sanketa Beta 0.1.16-beta.8
+
+Interface
+- Intro artwork is distributed from resource/UI/INTROUI.
+- File Check keeps the layout generated from IntroUIInfo.sys and no longer downloads duplicate intro folders.
