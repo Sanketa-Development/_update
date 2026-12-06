@@ -1,4 +1,7 @@
-Sanketa Beta 0.1.16-beta.12
+Sanketa Beta 0.1.16-beta.13
+
+Assets
+Rebuilt the K3 artwork, terrain, effects and client tables from the supplied beta assets.
 
 Interface
-Restored the Kathana3 login, server selection, character interface, loading screens and in-game HUD. Select the channel under its server before choosing a character.
+The original K3 layout and controls are defined by the game.
