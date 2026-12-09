@@ -2729,20 +2729,20 @@
       "sha256": "092758796074beff2a31cc87b493b941f131a18d91e4a47ad44fc95cd5e87c3a"
     },
     {
-      "bytes": 36358,
+      "bytes": 36441,
       "path": "client/system/ZFNetCode.zigg",
       "payload": {
-        "bytes": 36470,
+        "bytes": 2122,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "003817fce370d9508519695b5c669be755539cb03bbab9932ed77730b8845f1d"
+        "sha256": "b50d5eeae051f2b5790b2ff1554ec3fa6342a1057c55a99b6aee54aa6386deee"
       },
-      "sha256": "d7b86245e92ed8095cf636ec23bf5dee4aa2f6f3465491f971403ba067f7a144"
+      "sha256": "6ef77259e9a078022d7543806494addcdf68e5d594f8d8a476ed64fbaadf0e8a"
     }
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.18",
+  "release_version": "0.1.19",
   "schema": 2,
-  "version": 1796852271
+  "version": 1796853880
 }
