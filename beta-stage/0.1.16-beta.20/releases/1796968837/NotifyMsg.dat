@@ -1,0 +1,3 @@
+Movement from overlapping NPCs
+
+A character already occupying an NPC's position can move away while all other collision checks remain active.
