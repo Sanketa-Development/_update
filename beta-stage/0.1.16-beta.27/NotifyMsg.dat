@@ -1,0 +1,3 @@
+Genesis Sky
+
+All maps now use Genesis Sky without loading the legacy sky and horizon meshes. The login scene keeps its noon lighting.
