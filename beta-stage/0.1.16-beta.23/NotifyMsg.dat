@@ -1,0 +1,10 @@
+Kathana3 intro
+
+Restored the original camera and preview positions for character creation.
+Face zoom and the character deletion camera also use the original INTRO values.
+
+World clicks
+
+Ground clicks near NPCs and monsters now require a direct visible model hit to select the actor.
+
+All 30 configured maps remain available on World 1, Channel 1.
