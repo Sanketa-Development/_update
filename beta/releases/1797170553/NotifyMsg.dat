@@ -1,0 +1,2 @@
+Maps
+- Added support for map-specific scenery textures and shader presets. Existing maps keep their original appearance unless customized.

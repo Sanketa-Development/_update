@@ -1,2 +1,2 @@
-Administration
-- Redesigned the in-game panel with searchable lists, command details and dedicated monster placement controls.
+Maps
+- Added support for map-specific scenery textures and shader presets. Existing maps keep their original appearance unless customized.
