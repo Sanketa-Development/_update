@@ -82336,15 +82336,15 @@
       "sha256": "5cef8c6972a54fbdcae36d75ad83cc16d8feb720c81c6c93881583c96fe9d97c"
     },
     {
-      "bytes": 112600,
+      "bytes": 105088,
       "path": "client/resource/object/Kathana1PopObjTmb/pop_Stru_tree_La2.tmb",
       "payload": {
-        "bytes": 44224,
+        "bytes": 40918,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "0d0e8f9417e9c8529296af56c1a0b12c01fb16df136c8507025de12d3de9eb22"
+        "sha256": "57f09201f2a671c9f3ec7d3e1d2a3c0f3d085e0d32db8c2828bf8596574bd612"
       },
-      "sha256": "f3ccec24d077e6fb1323a8faa830d5ab323d444a09af133deceb57413978a26b"
+      "sha256": "baf5c1151aa237f2dc1743446eec8628b5cdd10ff692ace0a26e75b07721177a"
     },
     {
       "bytes": 48720,
@@ -174232,7 +174232,7 @@
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.16-beta.30",
+  "release_version": "0.1.16-beta.31",
   "schema": 2,
-  "version": 1797127718
+  "version": 1797140098
 }
