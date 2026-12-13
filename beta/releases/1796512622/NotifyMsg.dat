@@ -1,5 +1,0 @@
-Sanketa Beta 0.1.16-beta.6
-
-Login
-- The blinking underline now stays visible in the focused field and follows the insertion point.
-- ID and password text stay inside their boxes. Long input scrolls within the field.
