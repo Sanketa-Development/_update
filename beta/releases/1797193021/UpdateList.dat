@@ -12,15 +12,15 @@
       "sha256": "c13514157894b73676605e26d039d83c662de41d26e621d32d62db53a5b916a2"
     },
     {
-      "bytes": 13539328,
+      "bytes": 13543424,
       "path": "client/ZFLauncher.exe",
       "payload": {
-        "bytes": 6980722,
+        "bytes": 6981355,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "cb83b6830b0be6368eb973aee28c2101aef985922cea36cc212ecb310cccac02"
+        "sha256": "85ee71aa84b8ef902f50e60bd70b357a0f2ca0d877813d01119ea7229307fdea"
       },
-      "sha256": "605082b1b8c25f6448b64e6044a34155de41ba244474b5afddf3de0c5f2bca27"
+      "sha256": "a4d1147d2cac4ec5abfe2d1f3802a2fc58e67f8d72f59fd7876fbe3882d87143"
     },
     {
       "bytes": 771736,
@@ -173086,15 +173086,15 @@
       "sha256": "950fd043bc4975e885deabdc8cbd1c179b440b4f70a4de3767261f8cc988d8d2"
     },
     {
-      "bytes": 11061,
+      "bytes": 11153,
       "path": "client/runtime/shaders/graphics/d3d12/fs_native.bin",
       "payload": {
-        "bytes": 8626,
+        "bytes": 8693,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "75674a20151578a4b44083f24a733ae7c3874d4f93ef375cc6a6215c6aa5367f"
+        "sha256": "ca7542c92776255b48f92176dc637b08e58e16963ffee01e4f67e32d8cfef596"
       },
-      "sha256": "71aac1ea08652d578d53cbd31dc54a334fd158e6876ff322ec56e731ed096144"
+      "sha256": "f203a0634c33a84c7a92e380a7e4b1f4d73b5770d50cbcd7cc4742a297ced3af"
     },
     {
       "bytes": 5804,
@@ -173147,9 +173147,9 @@
         "bytes": 178,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "b2cc398a5af083846ed034e73dbd5c4d6eaf96ab4cd52f4f1a5a071e43a46e67"
+        "sha256": "3b887c1ead8723a16b3c90f510ab27c1334d2b84a9adad8c1a43a40987a1e5a4"
       },
-      "sha256": "690179bda4e563a9f66b100a9abb5824dc90d552acf371c0aba788a5cd66f817"
+      "sha256": "59d6086426600c2ca051f017d6fb1b4d002501d858d3fafd8d0a1c2c0f9d4ba9"
     },
     {
       "bytes": 8892,
@@ -173306,15 +173306,15 @@
       "sha256": "471527fb22cc9452bc90d7ddda2753d47a92bb926d05328e065a4ebe36e14f0b"
     },
     {
-      "bytes": 12557,
+      "bytes": 12713,
       "path": "client/runtime/shaders/graphics/fs_native.bin",
       "payload": {
-        "bytes": 3973,
+        "bytes": 3993,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "6ca4553e466faac52127213217fa388391840a6213b35e610307ce73bc86e4f1"
+        "sha256": "99f5e0aa696a50286d006738c1032ac2982603c93af96f8696ed5bfce4b75998"
       },
-      "sha256": "52dfb75d18ecf6d70aaea3aa940be36339c53de3da01eba7ca2b34d46c013a3c"
+      "sha256": "40bf1f91d354cae68474b3dd4f5c9854bb078a988ed79b009fa986cfa30f90dd"
     },
     {
       "bytes": 11452,
@@ -173372,15 +173372,15 @@
       "sha256": "ba5235420a281128fdef91e9da3dbf3d393d7a5ed993d050473f09b3de589923"
     },
     {
-      "bytes": 12597,
+      "bytes": 12810,
       "path": "client/runtime/shaders/graphics/opengl/fs_native.bin",
       "payload": {
-        "bytes": 4266,
+        "bytes": 4329,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "ee844f3c533efef1b6e5f20d78a6e86da578b6f29280d2d67a64b07fc81bb2cf"
+        "sha256": "0257552cc0026e12be102f00badb65b47ddea1bd2f962ece6c7c325726da1de2"
       },
-      "sha256": "b49e3580c36bb4bd71e61bd653ef70aca9e83bb116dc3316bb803ba3a5261cb9"
+      "sha256": "c000d8efb9e68606b4cbe3f7259366ef47c559eeb3233e7b7806d0d4a7101154"
     },
     {
       "bytes": 4974,
@@ -173433,9 +173433,9 @@
         "bytes": 178,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "3d400431a6f5d239a42ab8597dba16b84ab2004e9e0866ad22c40bd6e83346a2"
+        "sha256": "0f16f0852282bb2229e50312946830093ecc15c4759f3c8f4c95a0d6c2639b55"
       },
-      "sha256": "22a38f2ef394f88fd8088787eb5d1053434671f870cd555aaa39062f6916b8c6"
+      "sha256": "c448f9f7344a1bd377f6f1da6c06ef2de40681223415a8ec3fd7865f318b4d4a"
     },
     {
       "bytes": 3294,
@@ -173587,9 +173587,9 @@
         "bytes": 178,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "ff9bd5dea16131c65bc7a3c259022e8aaa5ae485a65b838745bdcd86d8d96317"
+        "sha256": "05a4b83f3ca4f098d63837d466a84a8562422fc22d8a82eabce718ada173d99e"
       },
-      "sha256": "4f079603000f53eb54fcc00ceb2f5215e8ebc6c42fd799f5e5cf8f2e76952b41"
+      "sha256": "52c8281758d9e30adfb649b4e1012c2bf74d2059421c00592fc27581991dfcc0"
     },
     {
       "bytes": 6892,
@@ -173746,15 +173746,15 @@
       "sha256": "f4468d90b1797b75ad8282718e13d5b5efef3c85ff99e21277e885b6044a3eb5"
     },
     {
-      "bytes": 17577,
+      "bytes": 17785,
       "path": "client/runtime/shaders/graphics/vulkan/fs_native.bin",
       "payload": {
-        "bytes": 6895,
+        "bytes": 6975,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "7eda291ca0285aeaedd08c0b946a93bfb3c9fe5e0c27ec331e7aceefed628b4c"
+        "sha256": "547f11d73740d1586a5f9ab47ffda80387bb077e547ac9181032c9506488a2bb"
       },
-      "sha256": "7047e850959107e83551cacbfbfe7e91c6de7e77148f0b4dd3f90adeff0b0e9e"
+      "sha256": "7b34d3b5ab4f30dd52bcdcab368e684c79fe3e68cfc0b66a01742c20b5a5abd9"
     },
     {
       "bytes": 7032,
@@ -173807,9 +173807,9 @@
         "bytes": 178,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "8466d3e9999b71555fc852b08e0592305958293ecf6a602817e91a65c33afe22"
+        "sha256": "ea6080341aa505b2f92445ee205ec949361b8d91e5c21a30de02b1f2d632d289"
       },
-      "sha256": "9eb7f737f53886f9d88e1c33a1cefa4a0ae829f474b202ee4c31262b253d9013"
+      "sha256": "ab1ef4fe822a9922d276d0775e10dfa3ffe6ab9069821c9fa6b467768577ed1f"
     },
     {
       "bytes": 6514,
@@ -174232,7 +174232,7 @@
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.16-beta.33",
+  "release_version": "0.1.16-beta.34",
   "schema": 2,
-  "version": 1797170553
+  "version": 1797193021
 }
