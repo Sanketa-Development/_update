@@ -1,7 +1,7 @@
-Sanketa Beta 0.1.16-beta.13
-
-Assets
-Rebuilt the K3 artwork, terrain, effects and client tables from the supplied beta assets.
+Sanketa 0.1.16-beta.28
 
 Interface
-The original K3 layout and controls are defined by the game.
+K2 Classic and K6PH2 each have a themed emoji picker. Emoji tiles highlight when hovered or pressed. The client also includes the latest login UI, in-game UI scaling, and chat item links.
+
+Chat
+Hover an item link to preview it. Click the link to keep the tooltip open.
