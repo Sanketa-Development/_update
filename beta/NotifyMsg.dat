@@ -1,2 +1,6 @@
-Graphics and UI
-- Improved small-text legibility and softened direct sunlight on tree foliage.
+Interface
+- Fixed K6 quickbar lock artwork, the UI Gamma slider, and the Quest Tracker checkbox and drag handle. Pending settings appear at the bottom of the screen.
+Gameplay
+- Auto-loot is disabled. Manual pickup remains available. Updated mount and Taney notices and removed repetitive attack notices.
+Graphics
+- Vulkan can render terrain and foliage with mesh shaders on supported GPUs. The indexed renderer remains available.

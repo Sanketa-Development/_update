@@ -12,15 +12,15 @@
       "sha256": "c13514157894b73676605e26d039d83c662de41d26e621d32d62db53a5b916a2"
     },
     {
-      "bytes": 13543424,
+      "bytes": 13566976,
       "path": "client/ZFLauncher.exe",
       "payload": {
-        "bytes": 6981355,
+        "bytes": 6992934,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "85ee71aa84b8ef902f50e60bd70b357a0f2ca0d877813d01119ea7229307fdea"
+        "sha256": "5fc53663433ecb37ae09bae51808420848a60ba6d8192434bfdd8aef11d8ee13"
       },
-      "sha256": "a4d1147d2cac4ec5abfe2d1f3802a2fc58e67f8d72f59fd7876fbe3882d87143"
+      "sha256": "01f2d8a7d74c356aba8d9eb2a1379f6034f7da899a5562555cc6d9d87a31c973"
     },
     {
       "bytes": 771736,
@@ -174228,11 +174228,22 @@
         "sha256": "7c8296b0dcf634f72e7281e6b46b696ece85446ec3f797c70f1b10d24c46bf5d"
       },
       "sha256": "bf534ab60e1553a5381071c5e257881ccc6fe76fb4539e2200e38c611936dd9e"
+    },
+    {
+      "bytes": 9859,
+      "path": "client/runtime/shaders/graphics/vulkan/ms_world.bin",
+      "payload": {
+        "bytes": 4026,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "22ccb71586dcaa1881bd3be691bc3d44177bf75b03c726e58d9d6ca09ca5b9f9"
+      },
+      "sha256": "8fb39369b79bd45a746e2e38ad7a3a1496fc7d099d9f579e86f59d5014955fb9"
     }
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.16-beta.34",
+  "release_version": "0.1.16-beta.35",
   "schema": 2,
-  "version": 1797193021
+  "version": 1797215454
 }
