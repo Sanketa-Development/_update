@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "bytes": 13584896,
+      "path": "client/ZFLauncher.exe",
+      "payload": {
+        "bytes": 7003488,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "8e5f36054e97902f8f9ba9ba03339be56442f526313020417da9a41bb9b93e22"
+      },
+      "sha256": "cd39ad3d9fce51b35759ce1db8a57fd3bef552d4e7d5dfeafe761164fe2ad923"
+    },
+    {
+      "bytes": 49886,
+      "path": "client/resource/fx/fxMAPnewIntroTexture.zpak",
+      "payload": {
+        "bytes": 41426,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "c675a9f81a03f180308f82bb5f50c37875fe384bd553a54f669d3069c346f76a"
+      },
+      "sha256": "079c09774fd8ed579696efeb843f0adf42784e8421b825b48a6f2a19ecf2f226"
+    }
+  ],
+  "hash_style": "sha256",
+  "package_name": "DefaultPackage",
+  "release_version": "0.1.16-beta.37",
+  "schema": 2,
+  "version": 1797244906
+}
