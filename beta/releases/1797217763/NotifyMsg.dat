@@ -4,3 +4,4 @@ Gameplay
 - Auto-loot is disabled. Manual pickup remains available. Updated mount and Taney notices and removed repetitive attack notices.
 Graphics
 - Vulkan can render terrain and foliage with mesh shaders on supported GPUs. The indexed renderer remains available.
+- Updates the first-run graphics setup helper to match the launcher and shader bundle.

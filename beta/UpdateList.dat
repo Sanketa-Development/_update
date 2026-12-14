@@ -173955,15 +173955,15 @@
       "sha256": "41aec7dbeccf709548dd2afbc15a3264ef668662faf9743df0650a08acfbcfb5"
     },
     {
-      "bytes": 5966336,
+      "bytes": 5979136,
       "path": "client/runtime/splash.exe",
       "payload": {
-        "bytes": 2976908,
+        "bytes": 2984952,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "e24ea17cb738fdcb23ecd7df96f8f1dcfbaeaea1a55d611da911b4b090c3a627"
+        "sha256": "b7cb20ec1dfd0668f9844f9940ce6948c5e1a9f472c136a8f487df91110d19ef"
       },
-      "sha256": "9820b5a68d5e1dd775bacaa8e7805b6c734e9155d3d6d49e114329b85861a005"
+      "sha256": "8f94a3a93cecb067258ecd7e0922da23f6f8ed002250fec41a4281a8560cb50b"
     },
     {
       "bytes": 2391316,
@@ -174243,7 +174243,7 @@
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.16-beta.35",
+  "release_version": "0.1.16-beta.36",
   "schema": 2,
-  "version": 1797215454
+  "version": 1797217763
 }
