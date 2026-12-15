@@ -1,6 +1,28 @@
 {
   "files": [
     {
+      "bytes": 37,
+      "path": "client/system/PreviewReport.url",
+      "payload": {
+        "bytes": 149,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "ead8ed91e5b95bf5325bf48a82e08253a7f2172ffdc87daf504c84658ea0b054"
+      },
+      "sha256": "b11a3ff0cf7599b0d61062235c51dfda00bb377208621b8fb637d85416cc86d9"
+    },
+    {
+      "bytes": 250880,
+      "path": "client/runtime/CrashReporter.exe",
+      "payload": {
+        "bytes": 177077,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "0ed1d1fd851a7612e965a33f605cfa9a4d7fe5625c9de2e3b30cf9202ef794b7"
+      },
+      "sha256": "6e11b8897bb1ab8778f934118f93ab2c9df867d79ce87720bd9bebe86299ab03"
+    },
+    {
       "bytes": 1179776,
       "path": "client/runtime/textures/DuelCountdown.dds",
       "payload": {
@@ -45,15 +67,15 @@
       "sha256": "9ad8130b598d385ee46a512dd9ad09d3100716c424f3cbaef995cf199995246b"
     },
     {
-      "bytes": 13607424,
+      "bytes": 13616640,
       "path": "client/ZFLauncher.exe",
       "payload": {
-        "bytes": 7015605,
+        "bytes": 7017149,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "90c0e0022afef1f0187f3bd0a4bf59b3f0d679a4c1e9bcb462721ad72992f258"
+        "sha256": "aed015458a9fa74bc87182af73860fb90b305a28a67d91cf10662967ced0b280"
       },
-      "sha256": "9446dc757629210d294e0bb64b720b934bdbff99809d02c8c3a7b82f4c61a439"
+      "sha256": "86697c763ac2e5e4e3464c37f4948f46c9bdb4e3bce48f94774782e9bd80f9ae"
     },
     {
       "bytes": 7441858,
@@ -80,7 +102,7 @@
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.16-beta.47",
+  "release_version": "0.1.16-beta.48",
   "schema": 2,
-  "version": 1797363272
+  "version": 1797364455
 }
