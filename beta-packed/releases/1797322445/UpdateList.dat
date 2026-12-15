@@ -1,0 +1,86 @@
+{
+  "files": [
+    {
+      "bytes": 1179776,
+      "path": "client/runtime/textures/DuelCountdown.dds",
+      "payload": {
+        "bytes": 25253,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "fa0ba571d76cf6080acc820a19cf1470078e6f6433fffc879f3fc2fac74478fd"
+      },
+      "sha256": "d9172d1671ce405e1e3fa5527b93ed2badc0422213ca83d7c523f5c8c0f47f7e"
+    },
+    {
+      "bytes": 393344,
+      "path": "client/runtime/textures/DuelResult.dds",
+      "payload": {
+        "bytes": 22694,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "4b749595d3476ac6a858f9949a652a51972ee3345c3b84af22b82d7055e46749"
+      },
+      "sha256": "c8c742ac72dddb0b1a23f842686cbf3bfa8e0694804acef982fdec5465d9175c"
+    },
+    {
+      "bytes": 1572992,
+      "path": "client/runtime/textures/DuelRound.dds",
+      "payload": {
+        "bytes": 64951,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "343480cf0af476376a370224a3fb9ab0f22da3c1d0bd0bfa899361aecb6ec27f"
+      },
+      "sha256": "ceb571c04e80cbc8f6fe7042fdbce7d692f3b04c52fceac58bfe6d67e47b558d"
+    },
+    {
+      "bytes": 196736,
+      "path": "client/runtime/textures/DuelDraw.dds",
+      "payload": {
+        "bytes": 15045,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "9037ceca9bd110bc73bfa491fbc50fbe4e0b1f3a9eb11644c576bf99fb6c0594"
+      },
+      "sha256": "9ad8130b598d385ee46a512dd9ad09d3100716c424f3cbaef995cf199995246b"
+    },
+    {
+      "bytes": 13606400,
+      "path": "client/ZFLauncher.exe",
+      "payload": {
+        "bytes": 7015419,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "70f84dc2efe469077002569dba278550666f73e8ff7b21ce84f63c0a6fce38e4"
+      },
+      "sha256": "b4b636dc99560e143ebb8de1ae0d41aeef28fcc43273348957246a308977e868"
+    },
+    {
+      "bytes": 7441858,
+      "path": "client/resource/object/PCPreviewArmor.zpak",
+      "payload": {
+        "bytes": 2631233,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "3e60b1801bb8d0c6e55cf283203a3e3a458eec332b959a63266c6f34052fc6d1"
+      },
+      "sha256": "dd73666da584b4b8efe8b53c748d8407cc9f531318cc0816cc660ff44eebe18b"
+    },
+    {
+      "bytes": 49886,
+      "path": "client/resource/fx/fxMAPnewIntroTexture.zpak",
+      "payload": {
+        "bytes": 41426,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "c675a9f81a03f180308f82bb5f50c37875fe384bd553a54f669d3069c346f76a"
+      },
+      "sha256": "079c09774fd8ed579696efeb843f0adf42784e8421b825b48a6f2a19ecf2f226"
+    }
+  ],
+  "hash_style": "sha256",
+  "package_name": "DefaultPackage",
+  "release_version": "0.1.16-beta.45",
+  "schema": 2,
+  "version": 1797322445
+}
