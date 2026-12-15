@@ -1,15 +1,26 @@
 {
   "files": [
     {
-      "bytes": 13597184,
-      "path": "client/ZFLauncher.exe",
+      "bytes": 1179776,
+      "path": "client/runtime/textures/DuelCountdown.dds",
       "payload": {
-        "bytes": 7008136,
+        "bytes": 26104,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "95da3dfe481b7f8c714e64a565ec68ae3770961e140528a1c333b8d68a443ebc"
+        "sha256": "eefbb94c383a04ee33550b317fea1d3baaf79ab5f7a687fca1db2decdc6977d9"
       },
-      "sha256": "3cbc44293431b04cb4b6bf0b8e632b8a9a499a88b55c1bdbadae54015b03cf6b"
+      "sha256": "dd885ec1f4049575cfed6df37cfdd1ec877f9120a6796857290a9f138f8a180e"
+    },
+    {
+      "bytes": 13599744,
+      "path": "client/ZFLauncher.exe",
+      "payload": {
+        "bytes": 7011297,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "0d934ce90c10c8c2dbf4a38df1161a206031d6070d32ecfa5f2b347372a57587"
+      },
+      "sha256": "2c1249ba3bfde9ef9474f79b05ab71ad333a4e25f3440aa058b37da6cb4088da"
     },
     {
       "bytes": 7441858,
@@ -36,7 +47,7 @@
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.16-beta.41",
+  "release_version": "0.1.16-beta.42",
   "schema": 2,
-  "version": 1797290602
+  "version": 1797295100
 }
