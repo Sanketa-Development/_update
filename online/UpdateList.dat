@@ -1,26 +1,26 @@
 {
   "files": [
     {
-      "bytes": 12975616,
+      "bytes": 13209088,
       "path": "client/Sanketa.exe",
       "payload": {
-        "bytes": 6672997,
+        "bytes": 6798466,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "1a3ea9c8e67bfe4963a1f0d26ad49aad4170c94d5d6eaf4385f96d3a2e8745b7"
+        "sha256": "648a632d660f0a0d718c43fec30119204895574107ab0545617a2e298f8a82e2"
       },
-      "sha256": "e915cd369c23e45b4d482ba269cf0a6213615af1bcf93e2af643d615b1f9eb55"
+      "sha256": "cb97133f7d21fe578aa9132bfcc3c8c53c86d5887f5ad20ae120f2e9865b4124"
     },
     {
-      "bytes": 12975616,
+      "bytes": 13209088,
       "path": "client/ZFLauncher.exe",
       "payload": {
-        "bytes": 6672997,
+        "bytes": 6798466,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "1a3ea9c8e67bfe4963a1f0d26ad49aad4170c94d5d6eaf4385f96d3a2e8745b7"
+        "sha256": "648a632d660f0a0d718c43fec30119204895574107ab0545617a2e298f8a82e2"
       },
-      "sha256": "e915cd369c23e45b4d482ba269cf0a6213615af1bcf93e2af643d615b1f9eb55"
+      "sha256": "cb97133f7d21fe578aa9132bfcc3c8c53c86d5887f5ad20ae120f2e9865b4124"
     },
     {
       "bytes": 27846,
@@ -2292,12 +2292,12 @@
       "bytes": 5955584,
       "path": "client/runtime/splash.exe",
       "payload": {
-        "bytes": 2971349,
+        "bytes": 2971345,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "79ecb2e025f36e923c6661e7692e41becd1fb56c7e3a9c61c3348001f141fd42"
+        "sha256": "462b9b8d7b4548c18f6d1befdf09b310b3055bd7d39f8d6ba73d3b113e5c6681"
       },
-      "sha256": "51c46747c395ea59a09e70fb12beae021d7eeff77e05a518ee4b7c8287a80829"
+      "sha256": "683024c1a46e6396cc006faccf0007b7e6b4679cecc62ff848511ccc7949f259"
     },
     {
       "bytes": 2391316,
@@ -2742,7 +2742,7 @@
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.20",
+  "release_version": "0.1.26",
   "schema": 2,
-  "version": 1796859826
+  "version": 1796891704
 }
