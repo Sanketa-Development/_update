@@ -124,7 +124,7 @@
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.16-beta.59",
+  "release_version": "0.1.16-beta.60",
   "schema": 2,
-  "version": 1797522904
+  "version": 1797523283
 }
