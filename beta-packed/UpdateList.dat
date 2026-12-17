@@ -78,15 +78,15 @@
       "sha256": "9ad8130b598d385ee46a512dd9ad09d3100716c424f3cbaef995cf199995246b"
     },
     {
-      "bytes": 13617152,
+      "bytes": 13619200,
       "path": "client/ZFLauncher.exe",
       "payload": {
-        "bytes": 7016706,
+        "bytes": 7019213,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "be76fa91a66a8a04220db3ab1c1f692d3b3228ce810cc906b2ae3d1d3e20698d"
+        "sha256": "9b492d448f736c10e392ad59d24bcb83123c42721c724e30bf286307aa68db89"
       },
-      "sha256": "4cc433c97a69b75f7081f9cb74e8caff67a721f452a1e6278a926bfed77a7f60"
+      "sha256": "e7eb28ea85ff8dd8c1db1f29daa56b3ed14837dd4a363a543fc3c9c93e2ae13a"
     },
     {
       "bytes": 7441858,
@@ -109,11 +109,22 @@
         "sha256": "c675a9f81a03f180308f82bb5f50c37875fe384bd553a54f669d3069c346f76a"
       },
       "sha256": "079c09774fd8ed579696efeb843f0adf42784e8421b825b48a6f2a19ecf2f226"
+    },
+    {
+      "bytes": 111228,
+      "path": "client/resource/object/MonsterSupplement.zpak",
+      "payload": {
+        "bytes": 29011,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "7e06c0d0dd10566b104c8bd9963b48355f20db0edac89dd79c513ad254d40e79"
+      },
+      "sha256": "463b9c95493cb47c7b7ac803feda78f81fd6dc4065ff50253d215da0b64cbbef"
     }
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.16-beta.52",
+  "release_version": "0.1.16-beta.53",
   "schema": 2,
-  "version": 1797388001
+  "version": 1797511046
 }
