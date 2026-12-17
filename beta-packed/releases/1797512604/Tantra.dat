@@ -1,0 +1,20 @@
+{
+  "key_id": "9456222cc206911b6e30a560ada5d3cceb8315e0488a620fd627578902addf3c",
+  "signature": "bc9ff502456e4c81cbc46baaaf0d378fd6f1f6829dd179c14ff349bd0ba58ce9296ae5c2d2da456a604adfe0332d4ca754581083279dea329b327b00ca6984c8",
+  "signed": {
+    "expires": 1805288604,
+    "issued": 1797512604,
+    "kind": "Tantra-B patch",
+    "list": {
+      "bytes": 4924,
+      "sha256": "af16b5474a27061686463f31fe6d3a7e60338cd1e66af2454f81af054d778228"
+    },
+    "notice": {
+      "bytes": 78,
+      "sha256": "ba2f830accfe7bdbf3402faa04ad4999f7b3802b5f8df1640be6a46cca922950"
+    },
+    "release_version": "0.1.16-beta.54",
+    "schema": 2,
+    "version": 1797512604
+  }
+}

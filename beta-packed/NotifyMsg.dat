@@ -1,1 +1,1 @@
-Fixed character creation retries, zone entry error handling, queued combat and missing monster models.
+Fixed Main HUD creation when re-entering the game after character selection.
