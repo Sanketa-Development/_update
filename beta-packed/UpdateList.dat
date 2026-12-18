@@ -56,15 +56,15 @@
       "sha256": "079c09774fd8ed579696efeb843f0adf42784e8421b825b48a6f2a19ecf2f226"
     },
     {
-      "bytes": 1828017,
+      "bytes": 1946481,
       "path": "client/resource/object/MonsterSupplement.zpak",
       "payload": {
-        "bytes": 1828193,
+        "bytes": 1946657,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "0c27107f550a5ea87743b3d707e4926b2ae26f1e4a2108d18b9860fe7776c45d"
+        "sha256": "0749cb571f21b7e4ee8b48f8d60726661ad975a17e9bfd983b8545a5503b00ef"
       },
-      "sha256": "55821bc820ff33ebfe0803f46896fa6f2089b2300c25cfdc2aa6ef296e34dd36"
+      "sha256": "424280190e3311d2db23d8bb9df3e3865e181fd527f1911f95868c17e9a32bdb"
     },
     {
       "bytes": 35236350,
@@ -135,7 +135,7 @@
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.16-beta.83",
+  "release_version": "0.1.16-beta.84",
   "schema": 2,
-  "version": 1797601205
+  "version": 1797602530
 }
