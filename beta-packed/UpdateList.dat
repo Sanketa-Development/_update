@@ -12,26 +12,26 @@
       "sha256": "b11a3ff0cf7599b0d61062235c51dfda00bb377208621b8fb637d85416cc86d9"
     },
     {
-      "bytes": 343552,
+      "bytes": 389120,
       "path": "client/runtime/CrashReporter.exe",
       "payload": {
-        "bytes": 184983,
+        "bytes": 189971,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "34314e94309977c221b72e52e127ebd67045d0abc488bec2c038c658e50e0be9"
+        "sha256": "356eef2cb30a0f36c70ac1f7cd7cb9232fbc75b12f20d41fd2ab6705e1d04fee"
       },
-      "sha256": "4b985736cb0f24123d199c72ca0bd6dd7d462dfb6f3b64ebfcc2816c5bc21de3"
+      "sha256": "30b54ed652bd873b86cc317fabc0025024870b82c7c550eb655e77f0a6548217"
     },
     {
-      "bytes": 13679104,
+      "bytes": 13872640,
       "path": "client/ZFLauncher.exe",
       "payload": {
-        "bytes": 7055997,
+        "bytes": 7066833,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "9db8d80b92152944c2049813599a868e24c036586cabf48a708e1d1f42f189c8"
+        "sha256": "6df6efb8a300513c7d1dd750b0932fba6a095eab1ad751902be9079bd643c469"
       },
-      "sha256": "96e619e75bcc67d7d8ff2af2b46d3bba1e8f4faf2d2239f9ab5f6d17045e0f99"
+      "sha256": "b85ce7999bbcd8090faadbf67040155d734850bff1dbc4512996ae155605569c"
     },
     {
       "bytes": 7441858,
@@ -89,15 +89,15 @@
       "sha256": "37347e8cb63643a3ac9a994d26dee6d4cfaa1d4d7c99897f568fa21b2a650e4d"
     },
     {
-      "bytes": 6011392,
+      "bytes": 6030336,
       "path": "client/runtime/splash.exe",
       "payload": {
-        "bytes": 2993146,
+        "bytes": 2991661,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "69817513d08d690ccbd5889b178b9c6cbacfc1470fbfa59255376ac192262a6a"
+        "sha256": "0b0ee704b8edc4a5e5c729b3dcc7301b06be932c48a984b5155d4c2f59f7d77f"
       },
-      "sha256": "f5e297905830f072b49d19a0fd7f41866ad066e227d6d87b109182e9c87b9171"
+      "sha256": "6ac380bae1e697cb93d5e1a5fbe18ca1d4489de6b5822ac4895298b323b3fd16"
     },
     {
       "bytes": 10269817,
@@ -135,7 +135,7 @@
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.16-beta.76",
+  "release_version": "0.1.16-beta.77",
   "schema": 2,
-  "version": 1797570691
+  "version": 1797571133
 }
