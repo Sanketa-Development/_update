@@ -1,20 +1,20 @@
 {
   "key_id": "9456222cc206911b6e30a560ada5d3cceb8315e0488a620fd627578902addf3c",
-  "signature": "99610c8f8967964bee6af99512ce9e8000f75f550732ad20146b63b760c38eaa8cf70c80194ae79ce9120e0e557667de4b9fd8f04c111f1e2d6bd1bb2d2f8145",
+  "signature": "da3300abc2511c4f6cd5f2fc6d5b745ec2725ab7e87b8c113e0284d763b3cc3d70231d1ffb9155bc272ee2e9570ddf9f711c75c0b874e2c18e9392bc33daa583",
   "signed": {
-    "expires": 1805376857,
-    "issued": 1797600857,
+    "expires": 1805377206,
+    "issued": 1797601206,
     "kind": "Tantra-B patch",
     "list": {
-      "bytes": 5333,
-      "sha256": "379f5a10f6f94e5a683661b8435ebc02564f8be96bda1968e393d244867e8c0a"
+      "bytes": 5336,
+      "sha256": "4493d1a58584660a8c78d42c8a27386219bfa7c1926cff2d5eceb43b03acb8d1"
     },
     "notice": {
-      "bytes": 126,
-      "sha256": "25125ea80cb28caa9dbda6942f3a3b490f312897e3eca9a0c10dcddd81a90740"
+      "bytes": 94,
+      "sha256": "77492c29224b68b59ff359672f956fff4c6a7e108d00005e4ee51102ac94683f"
     },
-    "release_version": "0.1.16-beta.82",
+    "release_version": "0.1.16-beta.83",
     "schema": 2,
-    "version": 1797600856
+    "version": 1797601205
   }
 }
