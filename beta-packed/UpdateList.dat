@@ -78,15 +78,15 @@
       "sha256": "9ad8130b598d385ee46a512dd9ad09d3100716c424f3cbaef995cf199995246b"
     },
     {
-      "bytes": 13665792,
+      "bytes": 13666304,
       "path": "client/ZFLauncher.exe",
       "payload": {
-        "bytes": 7050816,
+        "bytes": 7051185,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "89a772390f73f723a1c3ec9fdc7633b060b04de51d0101ea66dffdda0981eed3"
+        "sha256": "b865c214db4487039b967aac6a59096ac8b46adb309f9eb9b148b867f71782f9"
       },
-      "sha256": "c61e8ab01332c47b91ebf64c27e9aa53cb7da7113a5037ff79b6c57fa660378c"
+      "sha256": "b21fa01021f685a18b613b0944c7cc7dd838633877116e666601b38e60bcbaf8"
     },
     {
       "bytes": 7441858,
@@ -131,11 +131,22 @@
         "sha256": "e93d4a01a36e741e7eca6108608d529bafd180ec541fe3931827b5b80e6358ff"
       },
       "sha256": "2e6b6a921e19cd0d2398cdf6eee5c0d7022f505a16d817056c759b328967ecf2"
+    },
+    {
+      "bytes": 951508,
+      "path": "client/system/NPC.zigg",
+      "payload": {
+        "bytes": 153583,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "a914a14701cbc689e717215cd1a14a9506efdb7daecec969495cfdf30640d10b"
+      },
+      "sha256": "72f4be605ea6c80977d3b4046109117ddff57db240ef33663b2339a022e25632"
     }
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.16-beta.68",
+  "release_version": "0.1.16-beta.69",
   "schema": 2,
-  "version": 1797552200
+  "version": 1797552641
 }
