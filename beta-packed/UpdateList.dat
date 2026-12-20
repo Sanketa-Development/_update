@@ -23,15 +23,15 @@
       "sha256": "30b54ed652bd873b86cc317fabc0025024870b82c7c550eb655e77f0a6548217"
     },
     {
-      "bytes": 14878208,
+      "bytes": 14877184,
       "path": "client/ZFLauncher.exe",
       "payload": {
-        "bytes": 7866733,
+        "bytes": 7865552,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "4cabf77cda52807a201e4efc1911fbb78d0db870b3a17bb6a3bc7b5ec7eb1c33"
+        "sha256": "0060abc9ab0aa54cc48c12015c555e1bc57d45823cc738ecaa7e56d53f8ec6ef"
       },
-      "sha256": "26f043ba28200a7abfc6240307b8902abf271361fc7ca2a9b95d45125a3cf578"
+      "sha256": "59a7fd66eb1c82d5f314b867b55cbf0862df055f602a4c7cb6266bb92ae9e1eb"
     },
     {
       "bytes": 35236350,
@@ -223,7 +223,7 @@
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.16-beta.96",
+  "release_version": "0.1.16-beta.97",
   "schema": 2,
-  "version": 1797724958
+  "version": 1797727826
 }
