@@ -23,26 +23,26 @@
       "sha256": "30b54ed652bd873b86cc317fabc0025024870b82c7c550eb655e77f0a6548217"
     },
     {
-      "bytes": 14914048,
+      "bytes": 14911488,
       "path": "client/ZFLauncher.exe",
       "payload": {
-        "bytes": 7883725,
+        "bytes": 7883223,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "2013d3ae595a61309ed574c0dc75def0fc5c188d810905a7195734a4390527a0"
+        "sha256": "b367637e85228c1963604b7014becabc3865684d75f212d6332c66dc1e132051"
       },
-      "sha256": "b10a3f2014296dba46ae45fb9b1b2e516be8029f33b551a4fbeb17940198a413"
+      "sha256": "0665d5b4ebcb00af7fda2445d10936095abd13418ef9d8880846e9eef7c7e05f"
     },
     {
-      "bytes": 35236350,
+      "bytes": 39752504,
       "path": "client/resource/UI.zpak",
       "payload": {
-        "bytes": 14772854,
+        "bytes": 39754984,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "e93d4a01a36e741e7eca6108608d529bafd180ec541fe3931827b5b80e6358ff"
+        "sha256": "275efaa1eedcdba7e9da405d5b0430c0b2c66be8a4b53594936c0a217c518cf1"
       },
-      "sha256": "2e6b6a921e19cd0d2398cdf6eee5c0d7022f505a16d817056c759b328967ecf2"
+      "sha256": "f37ac013273e1fad1c0cac0ef188fcc6739dc99b2b651cd11bd82e272e2b6727"
     },
     {
       "bytes": 6048256,
@@ -219,11 +219,132 @@
         "sha256": "f582b8a7a0cf716896eb145a1223efef95e2f002b82b41dbeb52b9b0f456717c"
       },
       "sha256": "1ca5c57fb8b45cb158de71bc3daff6492e6c9856c25d9ffe56683685c2b5d7e0"
+    },
+    {
+      "bytes": 88317324,
+      "path": "client/resource/sound.zpak",
+      "payload": {
+        "bytes": 88322812,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "d3704ec2aec1681bdf4e4e461319a2fec20efa3db351c06d19ee34798638a4cf"
+      },
+      "sha256": "0e9b0ba81b43c0b9f161246d3137abeca3dd23ebda67085769c4031420c8091f"
+    },
+    {
+      "bytes": 2756488,
+      "path": "client/resource/fx/fxAni.zpak",
+      "payload": {
+        "bytes": 2756728,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "2d001512752020f084d5df4a14fa795f9c938a03ffd6a6a19c43c5302092e20c"
+      },
+      "sha256": "dcf33893a39a255baca40beb36b902f916e57eec0e92ebb3d259423f255f9376"
+    },
+    {
+      "bytes": 6277005,
+      "path": "client/resource/fx/fxData.zpak",
+      "payload": {
+        "bytes": 6277437,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "fee2b6dcec346cb2541760f9067f8cc62cb51746ee7f6737ff5f3c87f0f7154f"
+      },
+      "sha256": "1f8cc5647f5bdcdb9e5cf38aeba4f5c4b602693b34451c3a6fdfad36ae07ca2f"
+    },
+    {
+      "bytes": 6467304,
+      "path": "client/resource/fx/fxModel.zpak",
+      "payload": {
+        "bytes": 6467800,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "7b2a023ea1501b329cb97603e9fd44a3a2f50692b5113acf51984d07d54ba3be"
+      },
+      "sha256": "8ccd5fc53bce00c6f4fb563dc4c28197d96723c4892327f0a432e16e3d867f60"
+    },
+    {
+      "bytes": 4878028,
+      "path": "client/resource/fx/fxSound.zpak",
+      "payload": {
+        "bytes": 4878396,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "374c892ac8f4248d659687da8f6bbce374b37291e105f0cac4b17d50c549df70"
+      },
+      "sha256": "4711461981de735755764f3b8b0abef473a30c8a4e4e5b165248ed9027c5b6b9"
+    },
+    {
+      "bytes": 86921559,
+      "path": "client/resource/object/Map.2.zpak",
+      "payload": {
+        "bytes": 86926919,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "f1094af99d24e8c482f29716080b2d27fb5dd16aac03924f3a6ca9dc78d3cf8f"
+      },
+      "sha256": "1cb07ec9b49c0450e962b719a191b283a823a5232cf8404f95fbfe12f31139d6"
+    },
+    {
+      "bytes": 87047550,
+      "path": "client/resource/object/Map.3.zpak",
+      "payload": {
+        "bytes": 87052974,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "5a3ce0336e7691bd2d37a1d752330d1b9550705f28dc99a424accb794397a731"
+      },
+      "sha256": "b37dc713b54c721b1667f2b9cd39cdecdbef00f40dc6487f5f68585b34c37958"
+    },
+    {
+      "bytes": 87133837,
+      "path": "client/resource/object/Map.4.zpak",
+      "payload": {
+        "bytes": 87139261,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "3dac8b77c574d8980c47652dc320e0410e2ee5ee29d82b4fda0e6659abca8259"
+      },
+      "sha256": "5a6cc809e63e7e0620f302ca12289901ce107fe0c4ff1653cf2efd2ff32c6094"
+    },
+    {
+      "bytes": 46174383,
+      "path": "client/resource/object/Map.5.zpak",
+      "payload": {
+        "bytes": 46177311,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "206b16b0807e6c96ada84a10f73dd0845b8a2221b7ef18c8f1c42bce0f7e58b7"
+      },
+      "sha256": "6915716667bdb98433e34b7007f4ef02f768c8b9ab7720f74669f69bbed091e4"
+    },
+    {
+      "bytes": 86989410,
+      "path": "client/resource/object/Map.zpak",
+      "payload": {
+        "bytes": 86994770,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "63a1f37c68a8f7fe7490248fb295d2d20be057f844671382e581d7b84b8fb0f9"
+      },
+      "sha256": "dc1cb6fa9baac40f071eae5d4f73186e709888e5be801846a98f8a3ca9d2eb41"
+    },
+    {
+      "bytes": 32948492,
+      "path": "client/resource/object/NPC.zpak",
+      "payload": {
+        "bytes": 32950588,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "56cb781b178e757a97fdca6e833204dca5172fd9c56d2b5034a1632a5befcbc6"
+      },
+      "sha256": "01f303709253df5ba745911845cecbeb54a8382fc323bdc2331146b6e1ef3c9a"
     }
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.16-beta.100",
+  "release_version": "0.1.16-beta.101",
   "schema": 2,
-  "version": 1797758943
+  "version": 1797813388
 }
