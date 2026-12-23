@@ -1,0 +1,1494 @@
+{
+  "files": [
+    {
+      "bytes": 23136440,
+      "path": "client/resource/etc.zpak",
+      "payload": {
+        "bytes": 23137960,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "08173d7bf99313e0c09d6919a8ca1d83b640cd70a2667503543e1b60457c1858"
+      },
+      "sha256": "93c6928346621c5a03b6ea89e018767b7f68433cf6032675d4dc6724b02e76ce"
+    },
+    {
+      "bytes": 2051471,
+      "path": "client/resource/fx/ENVTEX.zpak",
+      "payload": {
+        "bytes": 2051647,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "b3076509ed461eef17e6d03d4a38940b7d69e5097f782d6b5407d6b3ffaa8c4e"
+      },
+      "sha256": "dcb97dcb8721850ba46cd39e684b84dcf19f15679f80ea43d535005b4f76d153"
+    },
+    {
+      "bytes": 6052968,
+      "path": "client/resource/fx/FXData.zpak",
+      "payload": {
+        "bytes": 6053400,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "b37547404281875a2a25b3a83bede3f1109b3d6e4e758f342ccf7967cc1099c9"
+      },
+      "sha256": "2435e4585d2067688a3406939c6f1d22967b551035c147cf23e1e1fe620b35e1"
+    },
+    {
+      "bytes": 33835,
+      "path": "client/resource/fx/FXEnv.zpak",
+      "payload": {
+        "bytes": 33947,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "b63804872aee30491d639093fdbefc2572dee9e35e13e81f6d9324af3d0a67a1"
+      },
+      "sha256": "15935ba75bb9e33090384f7125b8d42fb064ab35c640d3d7aba51cfdac065303"
+    },
+    {
+      "bytes": 1513789,
+      "path": "client/resource/fx/fxMAP1NagaK4Animation.zpak",
+      "payload": {
+        "bytes": 1513965,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "0b7294ca966b60b634e3708bcefabbf75e0a430558a683eb38943a71756ffcb0"
+      },
+      "sha256": "ee1ca94c560c39e98f42071d8306da6a6c720aa47ec221227fe5a7546f862d0a"
+    },
+    {
+      "bytes": 2927836,
+      "path": "client/resource/fx/fxMAP1NagaK4Model.zpak",
+      "payload": {
+        "bytes": 2928076,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "760452328141d72835e3ed7f9c86cd74f1a1e2c2fb627966620f7d3c56155730"
+      },
+      "sha256": "d6727c61a6a41fa783408f47179339d8f71683b5743df715134b065b5798a7ae"
+    },
+    {
+      "bytes": 1905216,
+      "path": "client/resource/fx/fxMAP1NagaK4Sound.zpak",
+      "payload": {
+        "bytes": 1905392,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "b57990e30a5dcce888035115675abfee3276c7899a2ac1d946fefd889d178db8"
+      },
+      "sha256": "b9438d13cc613a2e83b9e6db867127ce8ce8dc950463616fbd0350f9d98a8261"
+    },
+    {
+      "bytes": 11713496,
+      "path": "client/resource/fx/fxMAP1NagaK4Texture.zpak",
+      "payload": {
+        "bytes": 11714312,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "b86218f88eac6d649f68be4892dd92073fe0c8553b6f6a0eed0af7127aa56e61"
+      },
+      "sha256": "1d82e0a306ed7fa309be85f6162c73d09712dade374e7363a90207771f8e04cd"
+    },
+    {
+      "bytes": 76306,
+      "path": "client/resource/fx/fxMAPArenaDurgaAnimation.zpak",
+      "payload": {
+        "bytes": 76418,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "2b22b842e5e0d201d54c84e181e126c12fc12456dc79068020c850ab28bb9744"
+      },
+      "sha256": "f4b29dcd2b3574ee135ceb587d210841d6268bf790e7e6973c3540e204139061"
+    },
+    {
+      "bytes": 196952,
+      "path": "client/resource/fx/fxMAPArenaDurgaModel.zpak",
+      "payload": {
+        "bytes": 197064,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "a1f65005e13ad83c329a421dcb688478fb0904377304112c47447bf06309aea6"
+      },
+      "sha256": "dfe1d4b5d4b4d8a0c28c318ff79e07517c82ce5993001f274429a8d02920ab31"
+    },
+    {
+      "bytes": 1905219,
+      "path": "client/resource/fx/fxMAPArenaDurgaSound.zpak",
+      "payload": {
+        "bytes": 1905395,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "58c45400a280979c89c63ff7ac34559187485b51372e859985d2608c8895ee41"
+      },
+      "sha256": "c471e97b53e304c7a3e3ff737674fb5596ab032207c609f3cf08347e4a2c65b5"
+    },
+    {
+      "bytes": 168810,
+      "path": "client/resource/fx/fxMAPArenaDurgaTexture.zpak",
+      "payload": {
+        "bytes": 168922,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "fc016e2c2dbbf0e0304448fedf7eda310f15b09fb31537cc324f2af1d9e8f72f"
+      },
+      "sha256": "11fc3a15789037f7daaa0732d0b74f2cd946429aedcdae8021878555853fd66e"
+    },
+    {
+      "bytes": 180422,
+      "path": "client/resource/fx/fxMapBiryuCastleAnimation.zpak",
+      "payload": {
+        "bytes": 180534,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "f81bb34398859c271c9b9a013ae58ad25cccf92ba3f5849af0421b88f5eb7538"
+      },
+      "sha256": "3032b2370478ac92d42d07fa20aa8783b6c986f2358d4f26ecbb92be5b57437f"
+    },
+    {
+      "bytes": 311921,
+      "path": "client/resource/fx/fxMapBiryuCastleModel.zpak",
+      "payload": {
+        "bytes": 312033,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "1791149704c5c18e4b51ad11ec9c7ed2d2beb53375e4523b91fdc929feb6fa1a"
+      },
+      "sha256": "1b6e3c36d4db40d9e0c45164e2319bff3ced5df4daf3f4a964358e8dd16255d9"
+    },
+    {
+      "bytes": 1905220,
+      "path": "client/resource/fx/fxMapBiryuCastleSound.zpak",
+      "payload": {
+        "bytes": 1905396,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "034810c8f41695aa3f139f90b7e19a530979d30d720943b734b7a79beb5943ac"
+      },
+      "sha256": "2f8b77eed87b86ed6aa909e30bb307c415dc28f3736fa6a9f805125e771a047d"
+    },
+    {
+      "bytes": 115135,
+      "path": "client/resource/fx/fxMapBiryuCastleTexture.zpak",
+      "payload": {
+        "bytes": 115247,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "3dd59ddf090063ebaee4203dcb73fa32efce79552f957b7514718ffdb0e3eec3"
+      },
+      "sha256": "fca62b1428498e4fca760a950dbfc989ac24aec780e6780a811ee27c58b63956"
+    },
+    {
+      "bytes": 3340,
+      "path": "client/resource/fx/fxMAPIntroAnimation.zpak",
+      "payload": {
+        "bytes": 3452,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "62052e7402a4b09e99ff923d4fbe03982fc596f5211537f2a8505ded95f6395d"
+      },
+      "sha256": "ba99f2e3a1beee692e369441446a2f3a431d3fab672d2ea412d46830ec9d22ec"
+    },
+    {
+      "bytes": 26303,
+      "path": "client/resource/fx/fxMAPIntroModel.zpak",
+      "payload": {
+        "bytes": 26415,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "cb870fc36da66e266c50a2763439e3ad0e748ee1c267a5883699f69f495d93fe"
+      },
+      "sha256": "c3235961ca355dad7dcd8301ce53907b2a66676968b39b4241e133eb0c3bc3ed"
+    },
+    {
+      "bytes": 69941,
+      "path": "client/resource/fx/fxMAPIntroSound.zpak",
+      "payload": {
+        "bytes": 70053,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "47e72c12a57f508269f3d7b6abdf55d054368a28696fbdb3ea2af2c5051d030d"
+      },
+      "sha256": "fef5d1cd8f01cb6206b67f945e92329d5be533b066aa8b9815c5f3e89fa6fa75"
+    },
+    {
+      "bytes": 361547,
+      "path": "client/resource/fx/fxMAPIntroTexture.zpak",
+      "payload": {
+        "bytes": 361659,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "67601dc545010be5222666c8e2b7f6befe5cdccae3eccf537fde2a552491c842"
+      },
+      "sha256": "24390554ce143d3e96991d5927ef2680ccfc623b7011dd44e6bcbd248cae2b70"
+    },
+    {
+      "bytes": 176618,
+      "path": "client/resource/fx/fxMAPJina1stAnimation.zpak",
+      "payload": {
+        "bytes": 176730,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "cef699e1238ba45bbddefdc7e896f9c01443e3884fe863b6c8d0899710d39494"
+      },
+      "sha256": "5bc7ffe261e54e956e36a6cfd557ba6a35ddeff656976d0a0c1e95e1063f5500"
+    },
+    {
+      "bytes": 1244866,
+      "path": "client/resource/fx/fxMAPJina1stModel.zpak",
+      "payload": {
+        "bytes": 1245042,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "3b785b013d30c8ae532ddc2ba9d023e467dbc6c2796740855ba806db10e3170f"
+      },
+      "sha256": "2387a136a6400babc2dc8a225b14c3c73945c30cab3e1da9da6697f78623009c"
+    },
+    {
+      "bytes": 1391660,
+      "path": "client/resource/fx/fxMAPJina1stSound.zpak",
+      "payload": {
+        "bytes": 1391836,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "55ea274f7b40ee1e4a0b09b6eb4fc286a40fe63d706d2f28b411f8cf5766ab4e"
+      },
+      "sha256": "5aa8cc0acdb133885b9d60a1b274b3df1af1a7480d10dd6cd99bd91957e6b5ab"
+    },
+    {
+      "bytes": 428386,
+      "path": "client/resource/fx/fxMAPJina1stTexture.zpak",
+      "payload": {
+        "bytes": 428498,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "bb4bc5593a36d432fbb285ea2f3148d6f038a1a493a32526f9da79bd7f3a621c"
+      },
+      "sha256": "36961aa39e75a92f7c07b25d445782a3a81a9c462469b138f3dc1a3059e548c0"
+    },
+    {
+      "bytes": 409193,
+      "path": "client/resource/fx/fxMAPJina2ndAnimation.zpak",
+      "payload": {
+        "bytes": 409305,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "a7eaaf5adae67f4b1f204a5cb9a92feb3efeb546d78d44f6e12e028b3567447a"
+      },
+      "sha256": "5d4e4e0dfd284983d48f3df935a6c7058ff7bb18afa02adb529e718f066502f4"
+    },
+    {
+      "bytes": 1615593,
+      "path": "client/resource/fx/fxMAPJina2ndModel.zpak",
+      "payload": {
+        "bytes": 1615769,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "948ceadf070eac5e4ca83082b2474db619468897739a183f185555be942df8ca"
+      },
+      "sha256": "222ab0e2623c4da40f33b97063df741f26356238148c12f35b1cd4ecff445365"
+    },
+    {
+      "bytes": 1391660,
+      "path": "client/resource/fx/fxMAPJina2ndSound.zpak",
+      "payload": {
+        "bytes": 1391836,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "edb30b5eaa40303e6ff8a43b32dde8ffdc43b3b1c855317593f3ca7a9ac49667"
+      },
+      "sha256": "7e162a503d71d67d70416d4a2d4358bbd44af72f93504494d9fa70cb1a29c6f2"
+    },
+    {
+      "bytes": 733626,
+      "path": "client/resource/fx/fxMAPJina2ndTexture.zpak",
+      "payload": {
+        "bytes": 733738,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "e637c1e1ef5f1e76fd38672e27f36bcd3b2bff5042d85603ee40179646cbb5f6"
+      },
+      "sha256": "f4d02b75918da309d7365df2839576b86cd2a229e4bdb15b94d6a93815de6f28"
+    },
+    {
+      "bytes": 230880,
+      "path": "client/resource/fx/fxMAPJina3rdAnimation.zpak",
+      "payload": {
+        "bytes": 230992,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "256f052828a034bc9877912faa3b86d63c7acf8730c1dc316841769e4484c6b0"
+      },
+      "sha256": "da32d790c0a5a1b865efb6e559d35a3c86a36221190512bdcb7f27ab0b3d609b"
+    },
+    {
+      "bytes": 268996,
+      "path": "client/resource/fx/fxMAPJina3rdModel.zpak",
+      "payload": {
+        "bytes": 269108,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "be94b3a0dca82198be902859aac06ad5f6a47370890a14de2c83b447147ae442"
+      },
+      "sha256": "2cf127e161a3f5fd46b3e688049221de36f051c7b414eaa3463d2cb4d2e738ea"
+    },
+    {
+      "bytes": 1391660,
+      "path": "client/resource/fx/fxMAPJina3rdSound.zpak",
+      "payload": {
+        "bytes": 1391836,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "364bd62970de364b534143b4995d884192d1a4db9dd1390a9d5aba5b9b5254d1"
+      },
+      "sha256": "d8caabfd2ac27f7f046b7d748e1e69bb165f3ff1f7ac9a59edda253eb9cd55e6"
+    },
+    {
+      "bytes": 674149,
+      "path": "client/resource/fx/fxMAPJina3rdTexture.zpak",
+      "payload": {
+        "bytes": 674261,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "ddc97e2c8ad43e0712ad527f75ef2a123abd93454da9285cdcb18e35e73c780c"
+      },
+      "sha256": "909f5df08a16c84384e907e8053af3a7a4188bb9d07b759d51f22c183f196c41"
+    },
+    {
+      "bytes": 189089,
+      "path": "client/resource/fx/fxMAPJina4thAnimation.zpak",
+      "payload": {
+        "bytes": 189201,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "13dee9d17d1c034cecb9f2644687b7e329ab19ce6be8d7e679e89c3609a69192"
+      },
+      "sha256": "95af6eaa2e7e2ad1800e62ca3f519e72b484b8cb0e39a21e62290666a9dfe6c1"
+    },
+    {
+      "bytes": 1156171,
+      "path": "client/resource/fx/fxMAPJina4thModel.zpak",
+      "payload": {
+        "bytes": 1156347,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "ccaf7f535ea4d2a804d96d3e50d3844d12c46e627dee8fae0daf7cf68cccd101"
+      },
+      "sha256": "2ec85f84a778c58353b25ece3964791923090225dbf3801fba8bca7a0620a78c"
+    },
+    {
+      "bytes": 1391660,
+      "path": "client/resource/fx/fxMAPJina4thSound.zpak",
+      "payload": {
+        "bytes": 1391836,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "080924b636b926e9d3849e27ada7229c029c004d54feaa2172a0ed4e3d20540e"
+      },
+      "sha256": "75f42550675d9b20d8bdd7c3b06427f0ebc1a581553ccd5176ec835e382d399c"
+    },
+    {
+      "bytes": 572025,
+      "path": "client/resource/fx/fxMAPJina4thTexture.zpak",
+      "payload": {
+        "bytes": 572137,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "cbb5a5c1a798df7741042f934d4d8bda9e3235c0c346cd922973450de5753ecb"
+      },
+      "sha256": "e280da71a5568b1a05bd4a8dadea7d55eb35c2f22f9e0ea19ac4114e4c096609"
+    },
+    {
+      "bytes": 46228,
+      "path": "client/resource/fx/fxMAPJina5thAnimation.zpak",
+      "payload": {
+        "bytes": 46340,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "ba83c97f74a60854b9f704d918ff870f74dd0eca72060dc18ffd51ace311827f"
+      },
+      "sha256": "b84354c15881a91d2f27c168e1a9967130d3b6c0a517d063c4ced36025ab9f87"
+    },
+    {
+      "bytes": 135955,
+      "path": "client/resource/fx/fxMAPJina5thModel.zpak",
+      "payload": {
+        "bytes": 136067,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "28a431b3eebec2718696a62d765f1f90a2bad1d564ac4008ffd5ff4d84a89623"
+      },
+      "sha256": "0e1e47a18ca8a0158794a9b2180117ad42ee208dd42246747c75c780a4c372e1"
+    },
+    {
+      "bytes": 1391660,
+      "path": "client/resource/fx/fxMAPJina5thSound.zpak",
+      "payload": {
+        "bytes": 1391836,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "f1d17fc042cad674f71099c6ce180820423c3d362a1b24f3b46194265af2d95b"
+      },
+      "sha256": "19396dae771e82388cc3c3762c4af77b2b631780291474a152521550a48f5d0c"
+    },
+    {
+      "bytes": 160456,
+      "path": "client/resource/fx/fxMAPJina5thTexture.zpak",
+      "payload": {
+        "bytes": 160568,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "952d61a1ba7820f2f8d0e88c60b9c439b31e19302ac8da12e49f8564ebcd18ff"
+      },
+      "sha256": "a2e1c49d315a8edf5ed744f56b79b1e2b27413145e2cfbdc02a19851be15baeb"
+    },
+    {
+      "bytes": 313264,
+      "path": "client/resource/fx/fxMAPJina7thCaveAnimation.zpak",
+      "payload": {
+        "bytes": 313376,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "44f1ba2950c1f0f2b3ef2cbfda0cd05150ca52dc8df8d86f7b1da9d32ddb3c7f"
+      },
+      "sha256": "e9c836a0c895cd4735eabb543183e8f79514fb5ebbbace4d67c3c8c932d7c29a"
+    },
+    {
+      "bytes": 369520,
+      "path": "client/resource/fx/fxMAPJina7thCaveModel.zpak",
+      "payload": {
+        "bytes": 369632,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "cee023cd7f7d21badba53cb704b82e66535b881b03d25504fe678a47f3bc97b0"
+      },
+      "sha256": "3fb62373495642bab49572b36638185249203e2173dc73370dde3abd0f3d8dc3"
+    },
+    {
+      "bytes": 1905220,
+      "path": "client/resource/fx/fxMAPJina7thCaveSound.zpak",
+      "payload": {
+        "bytes": 1905396,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "e0333a555bad5b582ea7067d4e340ce057739de22464531702f40d8994435fc9"
+      },
+      "sha256": "6191942bfd6f6ffcbaad9a09cc2df8b8ec7344f6ae4b05a7783c141d80247b09"
+    },
+    {
+      "bytes": 239729,
+      "path": "client/resource/fx/fxMAPJina7thCaveTexture.zpak",
+      "payload": {
+        "bytes": 239841,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "691dabd711c2049c4a0c17d2ce9176e3acd20d222ba6093fef11c2415b2b0bcf"
+      },
+      "sha256": "a1e53e121ee0003d76d8139d78ee949787308da5fba57ee9c1eaa6965a7d6f81"
+    },
+    {
+      "bytes": 123271,
+      "path": "client/resource/fx/fxMAPJina8thCaveAnimation.zpak",
+      "payload": {
+        "bytes": 123383,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "4abedd55840c05b7d2f3cadb6d49eb6fe9e91929d50beb9c59c718a6a3188072"
+      },
+      "sha256": "8430daaa24e5c1ed96ddd35b8ee4da45621bc21452c6b6d59698c7817340abc8"
+    },
+    {
+      "bytes": 1081429,
+      "path": "client/resource/fx/fxMAPJina8thCaveModel.zpak",
+      "payload": {
+        "bytes": 1081605,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "9e8646ac1c34d41ccfa0cf8a964878edec95980f24458bb756687dac294efd39"
+      },
+      "sha256": "03bbb33b1f86f712225d1cb37fa86afd470f859e1a565a7d47a76b0dbb9b6fab"
+    },
+    {
+      "bytes": 1391664,
+      "path": "client/resource/fx/fxMAPJina8thCaveSound.zpak",
+      "payload": {
+        "bytes": 1391840,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "a78b1191bd7765a4a0c6b679f3b2ded9b96262442474201e487349fb56baea76"
+      },
+      "sha256": "3edf60defe05c42396f3cb0aaf1276f6aab5a93b0d456a15c5e40b9eed250c5a"
+    },
+    {
+      "bytes": 493925,
+      "path": "client/resource/fx/fxMAPJina8thCaveTexture.zpak",
+      "payload": {
+        "bytes": 494037,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "8afb394f2ae5d441705e810501dab1da457b6e5c82559ebd290385864e006d77"
+      },
+      "sha256": "b47cb2503be4823282d62d5e3f915f7dda413c05eb340bdc620b314da09bacd1"
+    },
+    {
+      "bytes": 296604,
+      "path": "client/resource/fx/fxMAPK4CaveAnimation.zpak",
+      "payload": {
+        "bytes": 296716,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "4adb8caecc8830174aad671716557976c2263f70921f28fd84eb2fb0eb3a5af6"
+      },
+      "sha256": "e51f72116e5be223eabb182158db134b6fbc1ef317a1bae9fbf49b127444431a"
+    },
+    {
+      "bytes": 1524597,
+      "path": "client/resource/fx/fxMAPK4CaveModel.zpak",
+      "payload": {
+        "bytes": 1524773,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "747b20b5646616577e62236d0694f6caf2595f0ad328b679fdf94fb3510edd78"
+      },
+      "sha256": "706039e232369aa63019f846a550498792be588d1422f133110f9672d5f7e5aa"
+    },
+    {
+      "bytes": 1391659,
+      "path": "client/resource/fx/fxMAPK4CaveSound.zpak",
+      "payload": {
+        "bytes": 1391835,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "fb8be1f88a92261ad60646aac4eb3e1c4be061f76f70975253506e78d384c12b"
+      },
+      "sha256": "e3200544ea43642bb6fd09a347e6ac0ed9b8e1a8808088e756bcd5a9e8338520"
+    },
+    {
+      "bytes": 379102,
+      "path": "client/resource/fx/fxMAPK4CaveTexture.zpak",
+      "payload": {
+        "bytes": 379214,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "03f84081aa99a94e7a131c520e42f531e944bffa4383fdc784cf152579267ead"
+      },
+      "sha256": "6fcc4d9d1962117227af5ce8f09852a29b4dec4819277ed527cf2a88437dec2e"
+    },
+    {
+      "bytes": 188169,
+      "path": "client/resource/fx/fxMAPMandara1stAnimation.zpak",
+      "payload": {
+        "bytes": 188281,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "1a669b49d3d80812dfc9bee3799a2d8e49fbbc88d46c0a9ad5ad63f68cb44185"
+      },
+      "sha256": "97e02dcdd1cec5d460f1d48b85cc951631c35dd382f6c98c79b40d334e1116a9"
+    },
+    {
+      "bytes": 1282983,
+      "path": "client/resource/fx/fxMAPMandara1stModel.zpak",
+      "payload": {
+        "bytes": 1283159,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "aba6aa7b611556157488232b397e710abd3c77021524e6b2d2a4ecbc98c1a568"
+      },
+      "sha256": "66d12dcb7bee70c57572cf334eaed22da8b36797db6291ee50150c2d6143120a"
+    },
+    {
+      "bytes": 1391663,
+      "path": "client/resource/fx/fxMAPMandara1stSound.zpak",
+      "payload": {
+        "bytes": 1391839,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "3a36c6995931483fc7498fe48a6a8e09d5bee26080ba47f70f16ba114a2c3824"
+      },
+      "sha256": "43b93e6c15e0d77538eb05ad275b97b6c33b78e2e890218296ab509ac2517624"
+    },
+    {
+      "bytes": 379106,
+      "path": "client/resource/fx/fxMAPMandara1stTexture.zpak",
+      "payload": {
+        "bytes": 379218,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "4f1da41930d07349ee02d3d3b8f55a668871987195c6ef71725061e69d03ce58"
+      },
+      "sha256": "7a1473a2a52d931a01a1005b2f86f4fe09fd1bc4664e94ea1143f5051a4bc03b"
+    },
+    {
+      "bytes": 141646,
+      "path": "client/resource/fx/fxMAPMandara2ndAnimation.zpak",
+      "payload": {
+        "bytes": 141758,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "4b096701aaa9cb22beb72fc8412f57ec39c0153eca4c94377fa2bc6a3e9ef27d"
+      },
+      "sha256": "c7439d643eebb37bd87c0eba9c025e4fedebf548a90e7ca37ea72353567dc1e5"
+    },
+    {
+      "bytes": 1088785,
+      "path": "client/resource/fx/fxMAPMandara2ndModel.zpak",
+      "payload": {
+        "bytes": 1088961,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "0a245ef957fe846c516962c98ab7a57d750f781224d1c21a063a8aeae26793aa"
+      },
+      "sha256": "bb82a9eb4527749d22367b6729354d85f444bf769e6f77044b471ad5b0e40c68"
+    },
+    {
+      "bytes": 2062034,
+      "path": "client/resource/fx/fxMAPMandara2ndSound.zpak",
+      "payload": {
+        "bytes": 2062210,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "c9d76622a28c657a6cfbee90fffb7bda9cca9b2b7792cc14dba398d2596e3b2d"
+      },
+      "sha256": "c518949d1ffadfa64f3bec8dde8d0edbefafb4c1e1d2b1f78ac1b5662ffff799"
+    },
+    {
+      "bytes": 83511,
+      "path": "client/resource/fx/fxMAPMandara2ndTexture.zpak",
+      "payload": {
+        "bytes": 83623,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "93183ecffd39d2004c158238c7fe03c2bfc9264f8b30798d0abcbeb70847d231"
+      },
+      "sha256": "994ebe5ee423c427d0eb408b3bac771a5c870a02ee7fe2e1545bed7d63a41a2a"
+    },
+    {
+      "bytes": 43647,
+      "path": "client/resource/fx/fxMAPMandaraCave1stAnimation.zpak",
+      "payload": {
+        "bytes": 43759,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "c71379a71a30874c8ba4ddca3bb7b74657f9a32ce93b017b31a44d36ee7cf74f"
+      },
+      "sha256": "aa72585721513e5789a6ae6908350d02337e6e2dc47e84ec769697cd93c6d2ae"
+    },
+    {
+      "bytes": 67617,
+      "path": "client/resource/fx/fxMAPMandaraCave1stModel.zpak",
+      "payload": {
+        "bytes": 67729,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "331f8b44024df9dd0df47e52cdeac6242391e71c1156abed6adff2ddbfb9f4e5"
+      },
+      "sha256": "f38054b45ab32d7ee2bd44c6c29a06f248458386ed2f099498a6a470f85fc6e8"
+    },
+    {
+      "bytes": 2162475,
+      "path": "client/resource/fx/fxMAPMandaraCave1stSound.zpak",
+      "payload": {
+        "bytes": 2162715,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "614441ed1bea4ecb6b7b6ee6715b17368f3fd9a22c034ac378e0b32ec5d58415"
+      },
+      "sha256": "474cde995c8a1cc9740aa59f7c47a9a0bc4d692c63e44c377629a06dc230a8a4"
+    },
+    {
+      "bytes": 59282,
+      "path": "client/resource/fx/fxMAPMandaraCave2ndAnimation.zpak",
+      "payload": {
+        "bytes": 59394,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "af11ee69ad34a71f8acc29fd3798d25b7c0ca71c1b41083930707e7b2183ef04"
+      },
+      "sha256": "6b3d729609a03024f1134f66ebf13989e795acd640e4ef30588931b6b8f19b01"
+    },
+    {
+      "bytes": 154150,
+      "path": "client/resource/fx/fxMAPMandaraCave2ndModel.zpak",
+      "payload": {
+        "bytes": 154262,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "067e4a8a16df1d8df4855936739956b017c178e709f286477fae82accc016351"
+      },
+      "sha256": "1c8d6df78b681e441a9599444f889eb31bf6fcba84c96232d0d0decbb45194ab"
+    },
+    {
+      "bytes": 2252899,
+      "path": "client/resource/fx/fxMAPMandaraCave2ndSound.zpak",
+      "payload": {
+        "bytes": 2253139,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "ef772f1ec823603783a9d91b1ed3daac6d8d22ff836226687633c6ba2d1c233a"
+      },
+      "sha256": "14cab495c9a8147e61dbd12d8bc640b11aa1ea7aa19b01236b7cbe7e9f89800f"
+    },
+    {
+      "bytes": 55967,
+      "path": "client/resource/fx/fxMAPMandaraCave3rdAnimation.zpak",
+      "payload": {
+        "bytes": 56079,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "bbacf8093ec0b1af05b726271ce5fdc8a02c40f91ef57897565c639dd809232b"
+      },
+      "sha256": "756f412e02143225c9e8551142b5df913165929cd8ab88297e3992895e58e68b"
+    },
+    {
+      "bytes": 100785,
+      "path": "client/resource/fx/fxMAPMandaraCave3rdModel.zpak",
+      "payload": {
+        "bytes": 100897,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "0f42030074093b12d73aad08c4f6462b58df317a115897d4d207c74165e1461e"
+      },
+      "sha256": "06376fbffba6b2d87f7df90349ae10bdc25ea6bf82a32614112392885c567f80"
+    },
+    {
+      "bytes": 2380987,
+      "path": "client/resource/fx/fxMAPMandaraCave3rdSound.zpak",
+      "payload": {
+        "bytes": 2381227,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "66d3d243078d6108747b198d3c25f9c8da2c32b79c1cd9103570d86e8b8b48b4"
+      },
+      "sha256": "952c371443a1a3209c3dcb6c93140401f5d93b371fce2878a442322dcbcab017"
+    },
+    {
+      "bytes": 99146,
+      "path": "client/resource/fx/fxMAPMandaraCave3rdTexture.zpak",
+      "payload": {
+        "bytes": 99258,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "1620ef6b4914ae4784af585dbfb265e37c6e5d54c7ebd464c6b1e05e06d1d8d6"
+      },
+      "sha256": "ed22ea886df068366a1a1c8e7ebc97da72defb67df466d19a7577197500d21b3"
+    },
+    {
+      "bytes": 42701,
+      "path": "client/resource/fx/fxMAPMandaraCave4thAnimation.zpak",
+      "payload": {
+        "bytes": 42813,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "8725552bdf73f3881e67cce222f4a7e5a34313630be10eeb8a0d80a875b9b9b1"
+      },
+      "sha256": "81f201d2010008c65d208c2aa4c99a8eff61e169d7562b99c009e297f4cd5754"
+    },
+    {
+      "bytes": 64825,
+      "path": "client/resource/fx/fxMAPMandaraCave4thModel.zpak",
+      "payload": {
+        "bytes": 64937,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "0fa2ee752dbebae5b21bfb4cb2e4037ee82f411471a4bed98ba1c1066c82a916"
+      },
+      "sha256": "32f6f44da59bc12bef2d6bf94fb8513145ebd11ae279bc064757ed3e7e7235c3"
+    },
+    {
+      "bytes": 2162475,
+      "path": "client/resource/fx/fxMAPMandaraCave4thSound.zpak",
+      "payload": {
+        "bytes": 2162715,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "c252de302190f27bc5867040ebea8b786c0428348b1f172c0e7a8d9b38376973"
+      },
+      "sha256": "e365d960d87a32c81e7c6a6332528e2be974051f088e5322cd0b21e7ecea0b77"
+    },
+    {
+      "bytes": 65836,
+      "path": "client/resource/fx/fxMAPMandaraCave4thTexture.zpak",
+      "payload": {
+        "bytes": 65948,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "79a563dc4ea8480d435e528a14caace990491af00505f76608293fa68dc0eff4"
+      },
+      "sha256": "944743d6d197a6f5e399df0489e79e87498a838e3a23eb12c9e9801e4cd8f275"
+    },
+    {
+      "bytes": 296604,
+      "path": "client/resource/fx/fxMAPMaranaAnimation.zpak",
+      "payload": {
+        "bytes": 296716,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "705b22602ad6b641bde86580e0539f5b07bc98c92a08bbf65f731d7952844f3a"
+      },
+      "sha256": "41b854257fb5aa39c3bee6bc8aa58120206098f6b6d02d1369903941bd936299"
+    },
+    {
+      "bytes": 1568502,
+      "path": "client/resource/fx/fxMAPMaranaModel.zpak",
+      "payload": {
+        "bytes": 1568678,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "cf3a9840a2c2d8e9ab473e38b3ed4312129aed80edde2683fc6814a2cbd9e0a2"
+      },
+      "sha256": "2449269488003a429657b14e859b3807452dd692c816889123b6131f7409baec"
+    },
+    {
+      "bytes": 1391659,
+      "path": "client/resource/fx/fxMAPMaranaSound.zpak",
+      "payload": {
+        "bytes": 1391835,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "c21bc9816c2bcc2c3568460a393427f5618c8ee5d3b5a45a128811fd6912bb68"
+      },
+      "sha256": "524fe7a9617ed42da45c6247a1c13814f952f21c147d739cc2b1af7e6cfc1a73"
+    },
+    {
+      "bytes": 379102,
+      "path": "client/resource/fx/fxMAPMaranaTexture.zpak",
+      "payload": {
+        "bytes": 379214,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "1cab2b24457bb3c182220582903a8fb20b6383553812b68d1881fad50cec359f"
+      },
+      "sha256": "6a023f1983a9564fa88d037e71b08b1aade20323a3e2a861739c02572494cc5d"
+    },
+    {
+      "bytes": 467047,
+      "path": "client/resource/fx/fxMapmForgeAnimation.zpak",
+      "payload": {
+        "bytes": 467159,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "763ef5fb48b9094bdbd1488d2252b516fc23393e80cbc024b3f2584419059961"
+      },
+      "sha256": "b07e431995a6f7627ebec8b63f1cbab490e4c4ad963d66b5b1647c65c3e85019"
+    },
+    {
+      "bytes": 562647,
+      "path": "client/resource/fx/fxMapmForgeModel.zpak",
+      "payload": {
+        "bytes": 562759,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "1f173368c78d45354a72858458bd9ba4773a693532a82a60b29d473cefafd66a"
+      },
+      "sha256": "5483c9103fda54a1f32d759900aa48dd9c4fd9fe8efe1c440f84d542e50082d3"
+    },
+    {
+      "bytes": 1905215,
+      "path": "client/resource/fx/fxMapmForgeSound.zpak",
+      "payload": {
+        "bytes": 1905391,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "4c4d2c08224ddbbdc6a3c173018f588e936dcee0c174bddfa8177bec684d9a83"
+      },
+      "sha256": "e6e772332c6786716f3703f484a0987901dc5377cbb139494495c9b3bdebaebc"
+    },
+    {
+      "bytes": 247167,
+      "path": "client/resource/fx/fxMapmForgeTexture.zpak",
+      "payload": {
+        "bytes": 247279,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "3a5287b37dc98d8d0ff3b37fff9d2ce4a145b3e696b389a1a6c624ecd7627d63"
+      },
+      "sha256": "a6727527eb5e56f7010700bd5e3ccc32763e3fa5fb1cc13c874b84f6a41e2131"
+    },
+    {
+      "bytes": 182692,
+      "path": "client/resource/fx/fxMapmUDhaAnimation.zpak",
+      "payload": {
+        "bytes": 182804,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "d6dc2dbbfe6076b16bfd555411b4e627b28d172dca97ccdb366d72cd7be713aa"
+      },
+      "sha256": "c803fbd32191c5b43d9700ff3d6b99eea197c2164b0c1c6b8906fa81b6569372"
+    },
+    {
+      "bytes": 316849,
+      "path": "client/resource/fx/fxMapmUDhaModel.zpak",
+      "payload": {
+        "bytes": 316961,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "4d4472bc244e1c286e243155ee33540abc6d3fb74fe5ee2b3ca0bfa9d3f16d65"
+      },
+      "sha256": "611439c48f1e7f029aa465497709e9d2c50db6ede4e35d37d02d1b535d2d667a"
+    },
+    {
+      "bytes": 1905214,
+      "path": "client/resource/fx/fxMapmUDhaSound.zpak",
+      "payload": {
+        "bytes": 1905390,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "57b013d8f10e5234d91a9ff2173d63ccb7556f57f8ce771f59027c73b5a0d52e"
+      },
+      "sha256": "628791bac97404dc4db63b0c20d5bb13be3a88a5b6ebd3a2615311f3bda978b1"
+    },
+    {
+      "bytes": 197271,
+      "path": "client/resource/fx/fxMapmUDhaTexture.zpak",
+      "payload": {
+        "bytes": 197383,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "e647e8cd7d85cf959f68cf0bc52ed9995339a05417d0c23cfe837fd82bd74420"
+      },
+      "sha256": "8ebc217058d85de4ad8fbce29d87a1ba5121f85e9bd13c874501ca24f4c800aa"
+    },
+    {
+      "bytes": 1573058,
+      "path": "client/resource/fx/fxMAPnewIntroAnimation.zpak",
+      "payload": {
+        "bytes": 1573234,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "96d68d19f64a59d0e12d73c188b97b6d83805582d3ef9acef7a51879591e6ac4"
+      },
+      "sha256": "f17ad50cb68237888d8c961a51485d8fc54271117b88da4c96c44f91a1d34365"
+    },
+    {
+      "bytes": 3405469,
+      "path": "client/resource/fx/fxMAPnewIntroModel.zpak",
+      "payload": {
+        "bytes": 3405773,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "8b6b43acc6cacdf34718e92c0035a96172c9ddc4f38d23b7fd56a91175b61393"
+      },
+      "sha256": "5daaf4a2c1a96f09ea288f2849628fab988d81517d8aa7c7f497cbd932d0e4c3"
+    },
+    {
+      "bytes": 1905217,
+      "path": "client/resource/fx/fxMAPnewIntroSound.zpak",
+      "payload": {
+        "bytes": 1905393,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "227d0e57c2376bbd03d6c23a655e1cd026bb1d84f45db0a4cdb6f963caf4cc10"
+      },
+      "sha256": "fbe2abf2f2f2b9067e384fa3a30a45ba780e284a0884555e8b288ca811ef3bee"
+    },
+    {
+      "bytes": 11713497,
+      "path": "client/resource/fx/fxMAPnewIntroTexture.zpak",
+      "payload": {
+        "bytes": 11714313,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "fe44ca6a880ea2a0e9eac0969ea91651fb4cdf4f3b9cfd694a23138cdc880106"
+      },
+      "sha256": "f9774838f99d8c064b2a2f178577940a959c1d5b223db1a37c333bfc5a7bb718"
+    },
+    {
+      "bytes": 304014,
+      "path": "client/resource/fx/fxMAPParoksya2Animation.zpak",
+      "payload": {
+        "bytes": 304126,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "1e4ee34aa9621256ada875cc6797c8d86dab079dbb2cc98c827ff8b9ee2c9883"
+      },
+      "sha256": "701b91dbc347209bc967658e9f6b474185f797a263567b85e8cb4452ed39104c"
+    },
+    {
+      "bytes": 3323721,
+      "path": "client/resource/fx/fxMAPParoksya2Model.zpak",
+      "payload": {
+        "bytes": 3324025,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "b96e8e202fd3b131601ad533781d7fc48b283d95d7ad65cd51270e8a6d02e166"
+      },
+      "sha256": "ddb44eb5fdc84a3aa6ddd405628ceeddd860d53a36f95a68db8b3bde3ec18bb8"
+    },
+    {
+      "bytes": 1536443,
+      "path": "client/resource/fx/fxMAPParoksya2Sound.zpak",
+      "payload": {
+        "bytes": 1536619,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "a0e9833af0b66cdee60860e6c091b95edb9be96cdd5c535c20ea17884e490868"
+      },
+      "sha256": "d4b40a6261bf98d6b605e3d8c9b10486bc142b34845857b9c0f8994beac99370"
+    },
+    {
+      "bytes": 296606,
+      "path": "client/resource/fx/fxMAPParoksyaAnimation.zpak",
+      "payload": {
+        "bytes": 296718,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "1366cd8709ed8e93e874a469dfc4f9bf5d0a3e73d38e0ea4db7feb4a63c6cbdd"
+      },
+      "sha256": "c1f067319f987c281611d3742633da250e8971b9a21b2a91d0d9ff4e14d47108"
+    },
+    {
+      "bytes": 3323719,
+      "path": "client/resource/fx/fxMAPParoksyaModel.zpak",
+      "payload": {
+        "bytes": 3324023,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "f83c0466e39b1df231b5db8768f0df8e57c0baefdc8cd9fc7ed1f0b4c7d53572"
+      },
+      "sha256": "be0848004f164d2a48d4641f69c6132415927ed17f00c0cf1cea144fd9d2676d"
+    },
+    {
+      "bytes": 1391661,
+      "path": "client/resource/fx/fxMAPParoksyaSound.zpak",
+      "payload": {
+        "bytes": 1391837,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "2a3f471974f8d3e75cc12a92bb9b6e27325464791b688fe66d70cf493593c85e"
+      },
+      "sha256": "e9c37452be4f8c26a0dd5b24ab8a554ceee73ce5e8656504a182ed5b814ea5a2"
+    },
+    {
+      "bytes": 379104,
+      "path": "client/resource/fx/fxMAPParoksyaTexture.zpak",
+      "payload": {
+        "bytes": 379216,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "a8d93e35aa09ca62993c4508296e51cfbb5f31c65d5b7cef2f27acea0f4446ae"
+      },
+      "sha256": "bb9324f7f17a838d9757570433c114e7c4be17b2acee3f6bfe82c04cd712c066"
+    },
+    {
+      "bytes": 1513786,
+      "path": "client/resource/fx/fxMAPRuinAnimation.zpak",
+      "payload": {
+        "bytes": 1513962,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "43ed6270fb8b86385da32c6df6dc74e6cccbca99e4ab3856b201e28e5234c072"
+      },
+      "sha256": "1844cdd3cc178ca43552fd3138d5a53eb9ce972ce2b1fc8803c08a5d979ba683"
+    },
+    {
+      "bytes": 2927833,
+      "path": "client/resource/fx/fxMAPRuinModel.zpak",
+      "payload": {
+        "bytes": 2928073,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "f4049572a04ebe658c90bf34bd897b7c2142bbf19040ed5ba6f7c31e7674c22e"
+      },
+      "sha256": "00d404da532093586d8c8204355199cc2d69010e18dc4c6a97b7a9d516edc253"
+    },
+    {
+      "bytes": 1905213,
+      "path": "client/resource/fx/fxMAPRuinSound.zpak",
+      "payload": {
+        "bytes": 1905389,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "bb5e53d700b1c3f37b8cf30a22b193694cf2d6a640f58b63b4fc4e5ad42803b8"
+      },
+      "sha256": "4b62a9b84530706e44717cb0d5a149b9cd2d5b61119e6bff8fef1adfce09e611"
+    },
+    {
+      "bytes": 11713493,
+      "path": "client/resource/fx/fxMAPRuinTexture.zpak",
+      "payload": {
+        "bytes": 11714309,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "e192563b496a067f5f90908b46ddea63179b0d30a6dd2a431bbbdc3b16d9db7e"
+      },
+      "sha256": "cf2beb463d9f9197594b0ad502e61a4bf35e8441ded130c27ccc3cee422e9c71"
+    },
+    {
+      "bytes": 1296753,
+      "path": "client/resource/fx/fxPCAnimation.zpak",
+      "payload": {
+        "bytes": 1296929,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "e4d1d70e7b72048aa7ae5d7824d6f2536cdedb4e77aef064eb670c8c15a76c97"
+      },
+      "sha256": "a2fcba72c658b3b5c92cb5639172f4472d93856b749120dd2ea8a6fa8b81fcba"
+    },
+    {
+      "bytes": 1094369,
+      "path": "client/resource/fx/fxPCAnimationB.zpak",
+      "payload": {
+        "bytes": 1094545,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "2a96094f5bee4d468f48c0fe0bfea863b9311be55b37119914bca2de5233ea45"
+      },
+      "sha256": "d27f1511f67ef010d52fc191f5bbb23283cd9f20b142019071c2778f4fff0fa3"
+    },
+    {
+      "bytes": 2815117,
+      "path": "client/resource/fx/fxPCModel.zpak",
+      "payload": {
+        "bytes": 2815357,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "9489f54abd4c2e861c53b78f877995429a791f46d70129e34c1572d48c0bfa39"
+      },
+      "sha256": "edd25f9719717627b31bdf47b38d626854be9feb8de6116ae8c106afb9a13ae5"
+    },
+    {
+      "bytes": 2550576,
+      "path": "client/resource/fx/fxPCModelB.zpak",
+      "payload": {
+        "bytes": 2550816,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "181f50c7f3f3c98be58b46fe99be2e0e5dd7977a3810fbd0b9af0c7f727bd848"
+      },
+      "sha256": "c9dc20a505c3c7d88d574c8c1c45d67a8e0848b1ec27a2b3c56310c52a0f44ba"
+    },
+    {
+      "bytes": 2241982,
+      "path": "client/resource/fx/fxPCSound.zpak",
+      "payload": {
+        "bytes": 2242222,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "c83a5ced80046bdfa7bfcb7ec16053598bf7a2f7eba32b7c85b22db1192f23f5"
+      },
+      "sha256": "fcc941ef2343a482b6ac1645f008095856b951b9aad577482415f20c5ea56918"
+    },
+    {
+      "bytes": 11829046,
+      "path": "client/resource/fx/fxPCTexture.zpak",
+      "payload": {
+        "bytes": 11829862,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "47dba8a4f84402dd900eeb2865832a8a48f9583b7e0e40019396ac9e65508eea"
+      },
+      "sha256": "c0f978b5d428894966c50d0dc51db35cda71b530bbd03deed0cccd669e146aa1"
+    },
+    {
+      "bytes": 4291058,
+      "path": "client/resource/fx/FXTex.zpak",
+      "payload": {
+        "bytes": 4291426,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "4c0dbca085b1400fe0a599f3d49c7a7597c851501627fabc6c38e27483afbe25"
+      },
+      "sha256": "6a85fa776033ffedf4b4e3415825a7dabbea6e552972c18ff2b2ae55266658f8"
+    },
+    {
+      "bytes": 85363825,
+      "path": "client/resource/map.2.zpak",
+      "payload": {
+        "bytes": 85369121,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "6514cef64425786298c8b27ebe0e3c9b7fa6fa06e6690e6c2d7893f7fe171776"
+      },
+      "sha256": "67bbb14662f256147f82c26d6a55a0c1d65394a4c3f025a40a2e05a27507c813"
+    },
+    {
+      "bytes": 85068510,
+      "path": "client/resource/map.3.zpak",
+      "payload": {
+        "bytes": 85073806,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "4f565e0cac5d7648826c324053d60c3e6116315c33ae6a84b17709c597353d9c"
+      },
+      "sha256": "7a7a7f56321b6064363c71efeb8420c8d07c58e55a3652b5d9fd9ee2e7fb6dd5"
+    },
+    {
+      "bytes": 85545725,
+      "path": "client/resource/map.4.zpak",
+      "payload": {
+        "bytes": 85551021,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "e40a4ee8b02b98954cff33667e008b3c3f8658aeac04b9258976713bd14a23f5"
+      },
+      "sha256": "b36888395dbba95aefc9e7c8ba4b4e477ce2536d1a20a23b2023e67db37d2193"
+    },
+    {
+      "bytes": 85922698,
+      "path": "client/resource/map.5.zpak",
+      "payload": {
+        "bytes": 85927994,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "f0b56cef647477f90107359bb020da4efb4c79825aeeb7f5bd888aa6682a2d2f"
+      },
+      "sha256": "3078056450098cd8972c1112b4b1fb07152bf8d35643f57e505c5bb67abe76ad"
+    },
+    {
+      "bytes": 42056643,
+      "path": "client/resource/map.6.zpak",
+      "payload": {
+        "bytes": 42059315,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "0d3ac32198f15f004267c5d3d747403bbc29f07d7d193626c769d0c28012dc45"
+      },
+      "sha256": "3f011772cd4c71ade9076ba38737542b8a12940b6b85fba8c53c324236d4970b"
+    },
+    {
+      "bytes": 85976024,
+      "path": "client/resource/map.zpak",
+      "payload": {
+        "bytes": 85981320,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "f7731bb3e77d78a23c6b20a1e987bb6200e1b93241d55d9a8dd08851055c4b22"
+      },
+      "sha256": "858b2d04f31bb916df15ccb7ff6621c1c1c33de05094f5ac833f60fe55d6a7ff"
+    },
+    {
+      "bytes": 11764653,
+      "path": "client/resource/object/Item.zpak",
+      "payload": {
+        "bytes": 11765469,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "55e75cfdf1db73dcd2f29fa4f6f1e75085a632f082abba47273af20df86f9a84"
+      },
+      "sha256": "4064176070dc0f6581e685b0e16b576f5c663b9dd6fc91d1f23e095828a30f30"
+    },
+    {
+      "bytes": 85786015,
+      "path": "client/resource/object/Map.2.zpak",
+      "payload": {
+        "bytes": 85791311,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "22e77eab0eb0e1cc50514921769f489356e6476e4e2696218fa290303a569b45"
+      },
+      "sha256": "a0ed0fd8824205e0de6467b340a04068280da1f50d4573c0144898ead509368f"
+    },
+    {
+      "bytes": 85892314,
+      "path": "client/resource/object/Map.3.zpak",
+      "payload": {
+        "bytes": 85897610,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "0c83a18dd3e06d047d0de850def7860f619febcc6eb227aba8aaeefee7f8a5d7"
+      },
+      "sha256": "6397023136da5d191712fa2d897a09bc40b27e6c430e56fc902bda4c270710f9"
+    },
+    {
+      "bytes": 85943958,
+      "path": "client/resource/object/Map.4.zpak",
+      "payload": {
+        "bytes": 85949254,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "c716be96e383f9e657cc70a46183c2451c114e4228eaf4c0bd381a75339b743d"
+      },
+      "sha256": "35e316f0d59d58044eb38f2c8fc87e7ae1e54834d5bff387f0c9514942877ab1"
+    },
+    {
+      "bytes": 85944790,
+      "path": "client/resource/object/Map.5.zpak",
+      "payload": {
+        "bytes": 85950086,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "d61c493c9bfef3161ed5f0a4aa7e4fffe5f8760ac2b99d089132202e6dfd9155"
+      },
+      "sha256": "0a2ab83d9f6e7ddbb9535d7d7ec5d8ee5f284097369acf90be994016b3a289b3"
+    },
+    {
+      "bytes": 58697820,
+      "path": "client/resource/object/Map.6.zpak",
+      "payload": {
+        "bytes": 58701452,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "51d33589bf01386756301f5839f87fdd8452d3d723f8deae82f7cbaca99dc0a7"
+      },
+      "sha256": "e91228577ed5e46f472f57cde331a5de550ac7489afd816e948d9b4195ff34b8"
+    },
+    {
+      "bytes": 85903616,
+      "path": "client/resource/object/Map.zpak",
+      "payload": {
+        "bytes": 85908912,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "9be15ba652673a8361983e7791420feae2f0765c8f916f3c3441b61f3a7eb4b8"
+      },
+      "sha256": "8476d0fddde43de5a622f5e3758a6047c92fd630f18ea352a0b7736f4e6e8612"
+    },
+    {
+      "bytes": 82163392,
+      "path": "client/resource/object/Monster.2.zpak",
+      "payload": {
+        "bytes": 82168496,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "242f4e93664e9370bd2c47880ad7ee85adbbd5f9007f31c4325d6abe9ea6f510"
+      },
+      "sha256": "d057065bd45c09c2972534b631612023aee867c8f714e62c1806c0448579e139"
+    },
+    {
+      "bytes": 85935939,
+      "path": "client/resource/object/Monster.zpak",
+      "payload": {
+        "bytes": 85941235,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "62cba27170ad5a7c61e2cd92d63c9f26569ce26a122ac49066fafeee4b06cfdb"
+      },
+      "sha256": "71b78a6622726b01834bed79ca4c74a9deaa707a7fab7c88813f8a611e60fdad"
+    },
+    {
+      "bytes": 32948492,
+      "path": "client/resource/object/NPC.zpak",
+      "payload": {
+        "bytes": 32950588,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "56cb781b178e757a97fdca6e833204dca5172fd9c56d2b5034a1632a5befcbc6"
+      },
+      "sha256": "01f303709253df5ba745911845cecbeb54a8382fc323bdc2331146b6e1ef3c9a"
+    },
+    {
+      "bytes": 33459443,
+      "path": "client/resource/object/PC.2.zpak",
+      "payload": {
+        "bytes": 33461539,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "e0cf49914867615c1bd8f02b7cff862c7774ad182324c1f21a968c273f737555"
+      },
+      "sha256": "2cfcd8e780649c77d4ed832eb258aa4b88f41f5fe57d4c79a49d72ef0615ce3a"
+    },
+    {
+      "bytes": 85898616,
+      "path": "client/resource/object/PC.zpak",
+      "payload": {
+        "bytes": 85903912,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "1ac32854f0c9a28307e547a3e771962097c0da5848334c552d82b26e9c6bca2a"
+      },
+      "sha256": "9c7d8662b6beb44d5c68ff96a73c8c93d9bd0c8d027fc05c7c14e670b413dccd"
+    },
+    {
+      "bytes": 2417942,
+      "path": "client/resource/sound.2.zpak",
+      "payload": {
+        "bytes": 2418182,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "01e912fefe7a5270a13a51432c5d85e2f6204c0c55b0720c1c3f5ec288f089bb"
+      },
+      "sha256": "de83fcf7d3b4f7cf18258cbeba0d45805f372cfb011d946425b3af618c1e1090"
+    },
+    {
+      "bytes": 85899458,
+      "path": "client/resource/sound.zpak",
+      "payload": {
+        "bytes": 85904754,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "c1293906eafdeac2765f2d3b8ef3bf0164ec5f37744ad64ede82c15ecdbe451f"
+      },
+      "sha256": "010b93878dae1a5215d8419b57ba1101987d4a465adc8745bc81ce07a41f6d06"
+    },
+    {
+      "bytes": 39877655,
+      "path": "client/resource/UI.zpak",
+      "payload": {
+        "bytes": 39880199,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "0a5c75a348790a410883c36896db033a31ee2619f9bb1c2a52b6d36b287451d3"
+      },
+      "sha256": "e18e3b94796ebaa376d57abd1d1b3aa07e65c59c2f5df7a8cfda82bca2b5e023"
+    },
+    {
+      "bytes": 239616,
+      "path": "client/runtime/CrashReporter.exe",
+      "payload": {
+        "bytes": 171177,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "059e5dc1a1258b3f4a15afbdc7554b32faad5765db5c6056a2dbe7731b9ab11a"
+      },
+      "sha256": "69cadd4206d8eadb8acece8d0a6b8e7853c0082ed19d486ad73729f7c95a0918"
+    },
+    {
+      "bytes": 3754924,
+      "path": "client/runtime/shaders.zpak",
+      "payload": {
+        "bytes": 3755228,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "78d23bb2987bd4af6e2c8914baa3ebfaaa58a9001827091ab27875c295dec9b1"
+      },
+      "sha256": "30d3f6814b18fbce5dae53fb7153495bd5e9fbcf67716097972cff272d09c976"
+    },
+    {
+      "bytes": 5966336,
+      "path": "client/runtime/splash.exe",
+      "payload": {
+        "bytes": 2976908,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "dce413363f302eab477e053e6be593d072c42e71f430e880c212598d83f3b0e8"
+      },
+      "sha256": "9820b5a68d5e1dd775bacaa8e7805b6c734e9155d3d6d49e114329b85861a005"
+    },
+    {
+      "bytes": 37,
+      "path": "client/system/PreviewReport.url",
+      "payload": {
+        "bytes": 149,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "ead8ed91e5b95bf5325bf48a82e08253a7f2172ffdc87daf504c84658ea0b054"
+      },
+      "sha256": "b11a3ff0cf7599b0d61062235c51dfda00bb377208621b8fb637d85416cc86d9"
+    },
+    {
+      "bytes": 12005421,
+      "path": "client/system/system.zpak",
+      "payload": {
+        "bytes": 12006237,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "171c4967b25972a617e9f1ef0386848ed7e4c05470a30f74cb7199c78521a64e"
+      },
+      "sha256": "cfa252e78909d4d09471d6cee1c47aee006dd33dc24a9e92ed8fa7cdd3111a24"
+    },
+    {
+      "bytes": 14878720,
+      "path": "client/ZFLauncher.exe",
+      "payload": {
+        "bytes": 7866837,
+        "format": "sanketa-seal-v2",
+        "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
+        "sha256": "12f0f68afe7c15892fd0df8cdab4cae779b849b26fa8d5426f5f5fe8c1137ece"
+      },
+      "sha256": "8b7d72c31460f98304344c320a082d0b5588f37c1cb136afda0a3f000c4d2617"
+    }
+  ],
+  "hash_style": "sha256",
+  "package_name": "DefaultPackage",
+  "release_version": "0.1.16-beta.104",
+  "schema": 2,
+  "version": 1797984034
+}

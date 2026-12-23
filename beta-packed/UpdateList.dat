@@ -1464,15 +1464,15 @@
       "sha256": "b11a3ff0cf7599b0d61062235c51dfda00bb377208621b8fb637d85416cc86d9"
     },
     {
-      "bytes": 12005422,
+      "bytes": 12005421,
       "path": "client/system/system.zpak",
       "payload": {
-        "bytes": 12006238,
+        "bytes": 12006237,
         "format": "sanketa-seal-v2",
         "key_id": "a8cc1b1fcfaa9727b215ff93b03b576ddce38cd55067c9a9ccd28b1b50e184ef",
-        "sha256": "8dffb02f8d539b3c1ade920451502279339148aa4238d4ebd4351152fd841c46"
+        "sha256": "171c4967b25972a617e9f1ef0386848ed7e4c05470a30f74cb7199c78521a64e"
       },
-      "sha256": "59273b374fcaa057c10efee55dca6d648644e0684723ccb90abb29ce19ce0f45"
+      "sha256": "cfa252e78909d4d09471d6cee1c47aee006dd33dc24a9e92ed8fa7cdd3111a24"
     },
     {
       "bytes": 14878720,
@@ -1488,7 +1488,7 @@
   ],
   "hash_style": "sha256",
   "package_name": "DefaultPackage",
-  "release_version": "0.1.16-beta.103",
+  "release_version": "0.1.16-beta.104",
   "schema": 2,
-  "version": 1797966016
+  "version": 1797984034
 }
